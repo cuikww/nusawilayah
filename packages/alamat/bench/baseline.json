@@ -1,9 +1,16 @@
 {
   "sekolah": {
-    "cases": 300,
+    "cases": 1007,
     "kabkota": 1,
-    "kecamatan": 0.98,
+    "kecamatan": 0.9860973187686196,
     "kelurahan": null,
+    "confidentlyWrong": 0.0009930486593843098
+  },
+  "jakarta": {
+    "cases": 266,
+    "kabkota": 1,
+    "kecamatan": 1,
+    "kelurahan": 0.9924812030075187,
     "confidentlyWrong": 0
   },
   "cases": {

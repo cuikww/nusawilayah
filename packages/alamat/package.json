@@ -30,7 +30,8 @@
     "kodepos-prefix": "node scripts/kodepos-prefix.mjs",
     "bench:update": "vitest run --mode baseline --coverage.enabled=false",
     "test:runtimes": "bun scripts/smoke.mjs && deno run --allow-read scripts/smoke.mjs",
-    "bench:sekolah": "node scripts/bench-sekolah.mjs"
+    "bench:sekolah": "node scripts/bench-sekolah.mjs",
+    "bench:jakarta": "node scripts/bench-jakarta.mjs"
   },
   "devDependencies": {
     "@nusawilayah/data": "workspace:*",

@@ -37,8 +37,8 @@ const kecamatan = (kab) => {
   return kecOf.get(kab);
 };
 
-// PRD: all provinsi, more weight on Jawa, Bali and Sumatra. 7 x 15 + 10 x 9 + 21 x 5 = 300.
-const quota = (prov) => (/^3[1-6]$|^51$/.test(prov) ? 15 : /^1[1-9]$|^21$/.test(prov) ? 9 : 5);
+// PRD: all provinsi, more weight on Jawa, Bali and Sumatra. 7 x 50 + 10 x 30 + 21 x 17 = 1007 (v0.3: 1,000).
+const quota = (prov) => (/^3[1-6]$|^51$/.test(prov) ? 50 : /^1[1-9]$|^21$/.test(prov) ? 30 : 17);
 
 // Small deterministic hash, so the sample does not follow the file order.
 const hash = (s) => {

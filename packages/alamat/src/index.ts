@@ -66,7 +66,7 @@ export const DEFAULT_BASE_URL = 'https://cdn.jsdelivr.net/npm/@nusawilayah/data@
 type Method = 'exact' | 'alias' | 'fuzzy';
 interface Region { kode: string; nama: string; level: number; kota: boolean; keys: string[] }
 interface Token { t: string; seg: number; marker?: Marker }
-interface Cand { r: Region; i: number; j: number; sim: number; method: Method; pts: number }
+interface Cand { r: Region; i: number; j: number; sim: number; method: Method; pts: number; marked: boolean }
 interface Chain { path: Region[]; ev: (Cand | null)[]; score: number; postalOk: boolean; postalChecked: boolean }
 
 const LEVEL_OF_MARKER: Partial<Record<Marker, number>> = { provinsi: 0, kabupaten: 1, kecamatan: 2, desa: 3 };
@@ -74,6 +74,10 @@ const LEVEL_OF_MARKER: Partial<Record<Marker, number>> = { provinsi: 0, kabupate
 const WEIGHT = [1, 2, 2, 2];
 const MAX_SPAN = 5;
 const FUZZY_MIN = 0.8;
+const CONTRADICTED = 1.5;
+// Score of a name that matches only when spaces are ignored.
+const SPACING_SIM = 0.95;
+const CONTRADICTED_SIBLING = 1;
 
 export const normalize = (s: string) =>
   s.normalize('NFD').replace(/[̀-ͯ'`’]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
@@ -140,6 +144,8 @@ export async function createParser({ provinces, baseUrl = DEFAULT_BASE_URL, fetc
 
   const regions = new Map<string, Region>();
   const index = new Map<string, { r: Region; method: Method }[]>();
+  // The same names without spaces: "Bagansinembah" is written "Bagan Sinembah", "Gunung Putri" "Gunungputri".
+  const compact = new Map<string, Region[]>();
   const children = new Map<string, Region[]>();
   for (const [kode, nama, ...alias] of [...nasional.filter((r) => inScope(r[0])), ...desaRows.flat()]) {
     const level = kode.split('.').length - 1;
@@ -151,6 +157,8 @@ export async function createParser({ provinces, baseUrl = DEFAULT_BASE_URL, fetc
         const list = index.get(k) ?? [];
         list.push({ r, method: i ? 'alias' : 'exact' });
         index.set(k, list);
+        const c = k.replace(/ /g, '');
+        if (!compact.get(c)?.includes(r)) compact.set(c, [...(compact.get(c) ?? []), r]);
       }
     });
     regions.set(kode, r);
@@ -222,9 +230,14 @@ export async function createParser({ provinces, baseUrl = DEFAULT_BASE_URL, fetc
       if (lvl !== undefined) adj = lvl === r.level && !(lvl === 1 && r.kota) ? 0.5 : -1;
       else if (before?.t === 'kota' && r.level === 1 && !r.kota) adj = -1;
       if (adj < 0 && method === 'fuzzy') return; // a near-miss that also contradicts its marker is noise
-      cands.push({ r, i, j, sim, method, pts: WEIGHT[r.level] * sim + adj + 0.01 * (j - i) });
+      cands.push({ r, i, j, sim, method, pts: WEIGHT[r.level] * sim + adj + 0.01 * (j - i), marked: adj > 0 });
     };
-    for (const [i, j] of spans) for (const k of index.get(text(i, j)) ?? []) add(k.r, i, j, 1, k.method);
+    for (const [i, j] of spans) {
+      const exact = index.get(text(i, j)) ?? [];
+      for (const k of exact) add(k.r, i, j, 1, k.method);
+      for (const r of compact.get(text(i, j).replace(/ /g, '')) ?? [])
+        if (!exact.some((k) => k.r === r)) add(r, i, j, SPACING_SIM, 'fuzzy');
+    }
     // Longest match wins: "kuta" inside "kuta utara" is not a separate name.
     const inside = (i: number, j: number) => cands.some((c) => c.i <= i && j <= c.j && c.j - c.i > j - i);
     for (let k = cands.length - 1; k >= 0; k--) if (inside(cands[k].i, cands[k].j)) cands.splice(k, 1);
@@ -298,6 +311,7 @@ export async function createParser({ provinces, baseUrl = DEFAULT_BASE_URL, fetc
       if (p) deepest.add(p);
     }
 
+    const markedSpans = [...new Map(live.filter((c) => c.marked).map((c) => [`${c.i},${c.j}`, [c.i, c.j] as const])).values()];
     const evaluate = (kode: string): Chain => {
       const path: Region[] = [];
       for (let k = kode; k; k = parentOf(k)) path.unshift(regions.get(k)!);
@@ -312,6 +326,14 @@ export async function createParser({ provinces, baseUrl = DEFAULT_BASE_URL, fetc
         ev[l] = best;
       }
       let score = taken.reduce((a, c) => a + c.pts, 0);
+      // A name the text labels explicitly ("kec. X") that this reading leaves unused speaks against it.
+      // So does an unused kecamatan name from the same kabupaten: the text names two different kecamatan.
+      const unused = (c: Cand) => !taken.some((t) => c.i < t.j && t.i < c.j);
+      for (const [i, j] of markedSpans) if (!taken.some((t) => i < t.j && t.i < j)) score -= CONTRADICTED;
+      const siblings = new Set(
+        live.filter((c) => !c.marked && c.r.level === 2 && path[2] && c.r !== path[2] && parentOf(c.r.kode) === path[1].kode && unused(c)).map((c) => `${c.i},${c.j}`),
+      );
+      score -= siblings.size * CONTRADICTED_SIBLING;
       let postalOk = false;
       if (postalDesa) {
         const fits = (r: Region) => postalDesa.some((k) => k === r.kode || k.startsWith(`${r.kode}.`));

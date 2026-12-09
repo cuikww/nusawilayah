@@ -1,6 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { beforeAll, describe, expect, it } from 'vitest';
 import cases from '../bench/cases.json';
+import jakarta from '../bench/jakarta.json';
 import sekolah from '../bench/sekolah.json';
 import { createParser, format, type Parser } from './index.ts';
 import KODEPOS_PREFIX from './kodepos-prefix.ts';
@@ -58,6 +59,11 @@ describe('regions', () => {
     expect(r.warnings.map((w) => w.code)).toContain('POSTAL_CODE_MISMATCH');
   });
 
+  it('matches names written with or without spaces', () => {
+    expect(p.parse('Kec. Bagan Sinembah, Kab. Rokan Hilir').kecamatan).toMatchObject({ code: '14.07.05', method: 'fuzzy', score: 0.95 });
+    expect(p.parse('Gunung Putri, Kab. Bogor').kecamatan?.code).toBe('32.01.02');
+  });
+
   it('accepts the former kecamatan of a desa that moved in 2025', () => {
     const r = p.parse('Desa Tohitisari, Kec. Toili, Kab. Banggai');
     expect(r.kelurahan?.code).toBe('72.01.24.2007');
@@ -90,11 +96,11 @@ it('kodepos-prefix.ts matches the data (run `pnpm kodepos-prefix` if not)', asyn
   for (const [prov, prefixes] of Object.entries(want)) expect(KODEPOS_PREFIX[prov]).toEqual([...prefixes].sort());
 });
 
-// Accuracy gate on two labeled sets: bench/sekolah.json (300 public school addresses, Dapodik) and bench/cases.json
-// (hand-written, with desa/kelurahan labels). Each must meet the PRD's v0.1 targets and stay within 1 point of
+// Accuracy gate on three labeled sets: bench/sekolah.json (1,007 public school addresses, Dapodik), bench/jakarta.json
+// (266 Jakarta schools, one per kelurahan, with kelurahan labels) and bench/cases.json (hand-written). Each must meet the PRD's v0.3 targets and stay within 1 point of
 // bench/baseline.json. After an intended change: `pnpm bench:update` rewrites the baseline and the table in README.md.
 type Case = { input: string; kab: string; kec?: string; kel?: string };
-const SETS: Record<string, Case[]> = { sekolah, cases };
+const SETS: Record<string, Case[]> = { sekolah, jakarta, cases };
 type Report = { cases: number; kabkota: number; kecamatan: number; kelurahan: number | null; confidentlyWrong: number };
 
 function measure(set: Case[]): Report {
@@ -120,15 +126,16 @@ it('meets the accuracy targets on the labeled sets', async () => {
   if ((import.meta as ImportMeta & { env: { MODE: string } }).env.MODE === 'baseline') {
     await writeFile(baselineUrl, `${JSON.stringify(reports, null, 2)}\n`);
     const pct = (x: number | null) => (x === null ? 'not labeled' : `${Math.round(x * 1000) / 10}%`);
-    const { sekolah: s, cases: c } = reports;
+    const sets = [reports.sekolah, reports.jakarta, reports.cases];
+    const row = (label: string, f: (r: Report) => string, target: string) => `| ${label} | ${sets.map(f).join(' | ')} | ${target} |`;
     const table = [
-      '| Metric | [Public school addresses](bench/sekolah.json) | [Hand-written](bench/cases.json) | v0.1 target |',
-      '| --- | --- | --- | --- |',
-      `| Addresses | ${s.cases} | ${c.cases} | 300 |`,
-      `| kabupaten/kota | ${pct(s.kabkota)} | ${pct(c.kabkota)} | ≥ 95% |`,
-      `| kecamatan | ${pct(s.kecamatan)} | ${pct(c.kecamatan)} | ≥ 85% |`,
-      `| desa/kelurahan | ${pct(s.kelurahan)} | ${pct(c.kelurahan)} | not measured yet |`,
-      `| confidently wrong (confidence ≥ 0.9 but wrong) | ${pct(s.confidentlyWrong)} | ${pct(c.confidentlyWrong)} | ≤ 3% |`,
+      '| Metric | [Public schools, Indonesia](bench/sekolah.json) | [Public schools, Jakarta](bench/jakarta.json) | [Hand-written](bench/cases.json) | v0.3 target |',
+      '| --- | --- | --- | --- | --- |',
+      row('Addresses', (r) => String(r.cases), '1,000'),
+      row('kabupaten/kota', (r) => pct(r.kabkota), '≥ 97%'),
+      row('kecamatan', (r) => pct(r.kecamatan), '≥ 92%'),
+      row('desa/kelurahan', (r) => pct(r.kelurahan), '≥ 80%'),
+      row('confidently wrong (confidence ≥ 0.9 but wrong)', (r) => pct(r.confidentlyWrong), '≤ 1%'),
     ].join('\n');
     const readme = await readFile(readmeUrl, 'utf8');
     await writeFile(readmeUrl, readme.replace(/(<!-- bench:start -->)[\s\S]*?(<!-- bench:end -->)/, `$1\n${table}\n$2`));
@@ -136,21 +143,24 @@ it('meets the accuracy targets on the labeled sets', async () => {
   const baseline = JSON.parse(await readFile(baselineUrl, 'utf8')) as Record<string, Report>;
   console.log(reports);
   for (const [name, report] of Object.entries(reports)) {
-    expect(report.kabkota, `${name} kabkota`).toBeGreaterThanOrEqual(0.95);
-    expect(report.kecamatan, `${name} kecamatan`).toBeGreaterThanOrEqual(0.85);
-    expect(report.confidentlyWrong, `${name} confidentlyWrong`).toBeLessThanOrEqual(0.03);
+    expect(report.kabkota, `${name} kabkota`).toBeGreaterThanOrEqual(0.97);
+    expect(report.kecamatan, `${name} kecamatan`).toBeGreaterThanOrEqual(0.92);
+    if (report.kelurahan !== null) expect(report.kelurahan, `${name} kelurahan`).toBeGreaterThanOrEqual(0.8);
+    expect(report.confidentlyWrong, `${name} confidentlyWrong`).toBeLessThanOrEqual(0.01);
     for (const k of ['kabkota', 'kecamatan', 'kelurahan'] as const)
       if (report[k] !== null) expect(report[k], `${name} ${k}`).toBeGreaterThanOrEqual(baseline[name][k]! - 0.01);
     expect(report.confidentlyWrong, `${name} confidentlyWrong`).toBeLessThanOrEqual(baseline[name].confidentlyWrong + 0.01);
   }
 });
 
-it('parses in under 5 ms per address', () => {
+it('parses in under 2 ms per address (PRD v0.3)', () => {
   const inputs = [...sekolah, ...cases].map((c) => c.input);
   const t = performance.now();
-  for (let k = 0; k < 10; k++) p.parseMany(inputs);
-  expect((performance.now() - t) / (10 * inputs.length)).toBeLessThan(5);
-});
+  p.parseMany(inputs);
+  const ms = (performance.now() - t) / inputs.length;
+  console.log('ms per address', ms.toFixed(3));
+  expect(ms).toBeLessThan(2);
+}, 30_000);
 
 // PRD: building one provinsi's index < 100 ms in the browser. Measured here in Node with the files already in memory.
 it('builds the index of the largest provinsi in under 100 ms', async () => {
