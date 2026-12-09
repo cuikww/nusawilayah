@@ -36,7 +36,7 @@ parser.parse('depok', { hint: { provinsi: '34' } }) // favor a provinsi, e.g. th
 | `phone` | A phone number in the text, kept out of the address |
 | `confidence` | 0 to 1 |
 | `alternatives` | Up to 3 other readings, best first |
-| `warnings` | `AMBIGUOUS_REGION`, `POSTAL_CODE_MISMATCH` |
+| `warnings` | `AMBIGUOUS_REGION`, `POSTAL_CODE_MISMATCH`, `REGION_MOVED` (the text names the kecamatan a desa belonged to before Kepmendagri 2025) |
 
 A field that is not found is `null`; nothing is guessed. Low-confidence results are still returned: whether to accept them or send them to review is up to your app. As a starting point, review anything below `0.9`.
 
@@ -72,7 +72,7 @@ const dist = new URL('dist/', pathToFileURL(createRequire(import.meta.url).resol
 const parser = await createParser({ fetcher: async (p) => JSON.parse(await readFile(new URL(p, dist), 'utf8')) })
 
 createParser({ baseUrl: '/wilayah' })    // a copy of node_modules/@nusawilayah/data/dist on your server
-createParser({ provinces: ['51'] })      // only Bali: ~70 KB gzip (national index ~59 KB + Bali's desa and postal codes)
+createParser({ provinces: ['51'] })      // only Bali: ~100 KB gzip (national index ~59 KB, 2025 changes ~27 KB, Bali's desa and postal codes)
 ```
 
 ## Accuracy
@@ -95,7 +95,7 @@ Most misses on this set are kecamatan that have since been split: Dapodik still 
 
 **Hand-written** ([`bench/cases.json`](bench/cases.json)): 44 synthetic addresses over real region names, written alongside the parser, so its numbers are optimistic. It is the only set with desa/kelurahan labels.
 
-Failing addresses are welcome as issues: add the input and the correct codes to `bench/cases.json`.
+Failing addresses are welcome: [open an issue](https://github.com/cuikww/nusawilayah/issues/new?template=alamat-gagal.yml), or add the input and the correct codes to `bench/cases.json` in a PR.
 
 Tested in Node (unit tests, 90% coverage enforced), Bun and Deno (`pnpm test:runtimes`, in CI) and a real browser (the demo page). The code uses no Node APIs, which a test checks; it has not been run in Cloudflare Workers or Vercel Edge.
 

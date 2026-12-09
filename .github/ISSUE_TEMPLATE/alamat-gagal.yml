@@ -1,0 +1,35 @@
+name: Alamat salah diurai (@nusawilayah/alamat)
+description: Alamat yang hasilnya salah atau kosong. Kasusnya akan masuk ke test set.
+title: 'alamat: '
+labels: [alamat, test-case]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Jangan kirim alamat pribadi orang lain. Ganti nama, nomor rumah dan nomor HP; nama wilayahnya saja yang penting.
+  - type: textarea
+    id: input
+    attributes:
+      label: Alamat (input)
+      description: Persis seperti yang diberikan ke parse(), satu alamat per baris.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: hasil
+    attributes:
+      label: Hasil sekarang
+      description: Kode dan nama yang keluar, plus confidence. Halaman https://cuikww.github.io/nusawilayah/alamat.html bisa dipakai.
+    validations:
+      required: true
+  - type: textarea
+    id: benar
+    attributes:
+      label: Yang benar
+      description: Kode Kemendagri yang benar, setidaknya kabupaten/kota dan kecamatan, misalnya 51.71.03 (Denpasar Barat).
+    validations:
+      required: true
+  - type: input
+    id: versi
+    attributes:
+      label: Versi @nusawilayah/alamat
