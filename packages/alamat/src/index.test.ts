@@ -58,6 +58,14 @@ describe('regions', () => {
     expect(r.warnings.map((w) => w.code)).toContain('POSTAL_CODE_MISMATCH');
   });
 
+  it('accepts the former kecamatan of a desa that moved in 2025', () => {
+    const r = p.parse('Desa Tohitisari, Kec. Toili, Kab. Banggai');
+    expect(r.kelurahan?.code).toBe('72.01.24.2007');
+    expect(r.kecamatan).toMatchObject({ code: '72.01.24', name: 'Toili Jaya', matchedText: 'toili', method: 'alias' });
+    expect(r.warnings.map((w) => w.code)).toEqual(['REGION_MOVED']);
+    expect(r.confidence).toBeGreaterThanOrEqual(0.9);
+  });
+
   it('uses the hint for an ambiguous name', () => {
     expect(p.parse('depok').kabkota?.code).toBe('32.76');
     expect(p.parse('depok', { hint: { provinsi: '34' } }).provinsi?.code).toBe('34');

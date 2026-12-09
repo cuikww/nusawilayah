@@ -1,6 +1,6 @@
 {
   "name": "@nusawilayah/alamat",
-  "version": "0.1.0",
+  "version": "0.0.0",
   "description": "Parse free-text Indonesian addresses into provinsi, kabupaten/kota, kecamatan, desa/kelurahan with Kemendagri codes, offline",
   "license": "MIT",
   "type": "module",

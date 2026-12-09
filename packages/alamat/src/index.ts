@@ -34,7 +34,7 @@ export interface RegionMatch {
 }
 
 export interface Warning {
-  code: 'AMBIGUOUS_REGION' | 'POSTAL_CODE_MISMATCH';
+  code: 'AMBIGUOUS_REGION' | 'POSTAL_CODE_MISMATCH' | 'REGION_MOVED';
   message: string;
 }
 
@@ -131,9 +131,11 @@ export async function createParser({ provinces, baseUrl = DEFAULT_BASE_URL, fetc
   const provs = provinces ?? nasional.filter((r) => r[0].length === 2).map((r) => r[0]);
   const inScope = (kode: string) => provs.includes(kode.slice(0, 2));
   const prefixes = [...new Set(provs.flatMap((p) => KODEPOS_PREFIX[p] ?? []))];
-  const [desaRows, kodepos] = await Promise.all([
+  const [desaRows, kodepos, changes] = await Promise.all([
     Promise.all(provs.map((p) => load(`search/${p}.json`) as Promise<Row[]>)),
     Promise.all(prefixes.map((p) => load(`kodepos/${p}.json`) as Promise<Record<string, [string, string][]>>)),
+    // Desa that moved to another kecamatan in the current decree; optional, so a fetcher without it still works.
+    (load('changes.json') as Promise<{ pindah?: [string, string, string][] }>).catch(() => ({ pindah: [] })),
   ]);
 
   const regions = new Map<string, Region>();
@@ -163,6 +165,8 @@ export async function createParser({ provinces, baseUrl = DEFAULT_BASE_URL, fetc
       const codes = rows.map(([k]) => k).filter((k) => regions.has(k));
       if (codes.length) desaByPostal.set(pc, [...(desaByPostal.get(pc) ?? []), ...codes]);
     }
+  // desa kode -> the kecamatan it belonged to under the previous decree, for addresses that still name the old one
+  const formerKec = new Map((changes.pindah ?? []).filter(([, now]) => regions.has(now)).map(([was, now]) => [now, was.slice(0, 8)]));
   const descendants = (kode: string, level: number): Region[] =>
     (children.get(kode) ?? []).flatMap((c) => (c.level === level ? [c] : descendants(c.kode, level)));
 
@@ -301,8 +305,9 @@ export async function createParser({ provinces, baseUrl = DEFAULT_BASE_URL, fetc
       const taken: Cand[] = [];
       for (let l = path.length - 1; l >= 0; l--) {
         let best: Cand | null = null;
+        const former = l === 2 && path[3] ? formerKec.get(path[3].kode) : undefined;
         for (const c of live)
-          if (c.r === path[l] && !taken.some((t) => c.i < t.j && t.i < c.j) && (!best || c.pts > best.pts)) best = c;
+          if ((c.r === path[l] || c.r.kode === former) && !taken.some((t) => c.i < t.j && t.i < c.j) && (!best || c.pts > best.pts)) best = c;
         if (best) taken.push(best);
         ev[l] = best;
       }
@@ -366,13 +371,16 @@ export async function createParser({ provinces, baseUrl = DEFAULT_BASE_URL, fetc
         warnings.push({ code: 'AMBIGUOUS_REGION', message: 'Another reading of the regions is almost as likely; see alternatives' });
       } else if (margin < 2) confidence *= 0.9;
       confidence = round(confidence);
+      const moved = c.ev[2] && c.ev[2].r !== c.path[2] ? c.ev[2].r : undefined;
+      if (moved)
+        warnings.push({ code: 'REGION_MOVED', message: `${c.path[3].nama} moved from kecamatan ${moved.nama} to ${c.path[2].nama} (Kepmendagri 2025)` });
       const spent = new Set(evs.flatMap((e) => Array.from({ length: e.j - e.i }, (_, k) => e.i + k)));
       const match = (l: number): RegionMatch | null => {
         const r = c.path[l];
         if (!r) return null;
         const e = c.ev[l];
         return e
-          ? { code: r.kode, name: r.nama, matchedText: text(e.i, e.j), method: e.method, score: round(e.sim) }
+          ? { code: r.kode, name: r.nama, matchedText: text(e.i, e.j), method: e.r === r ? e.method : 'alias', score: round(e.sim) }
           : { code: r.kode, name: r.nama, matchedText: '', method: 'inferred', score: confidence };
       };
       return {
