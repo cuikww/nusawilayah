@@ -54,6 +54,132 @@
   "npsn": "69949243"
  },
  {
+  "input": "jalan banda aceh meulaboh kec. teunom kab. aceh jaya",
+  "kab": "11.14",
+  "kec": "11.14.01",
+  "npsn": "10108246"
+ },
+ {
+  "input": "Kab. Simeulue, Kec. Teupah Selatan, JL. SINABANG-LABUHAN JAYA",
+  "kab": "11.09",
+  "kec": "11.09.07",
+  "npsn": "10111949"
+ },
+ {
+  "input": "SD N.SERBAGUNA KEC. DARUL MAKMUR KAB. NAGAN RAYA",
+  "kab": "11.15",
+  "kec": "11.15.05",
+  "npsn": "10104631"
+ },
+ {
+  "input": "Jl.teripa Bawah, Kec. TripaM akmur, Kab. Nagan Raya",
+  "kab": "11.15",
+  "kec": "11.15.09",
+  "npsn": "10104625"
+ },
+ {
+  "input": "JLN. PENDIDIKAN KEC. LANGSA BARO KOTA LANGSA",
+  "kab": "11.74",
+  "kec": "11.74.05",
+  "npsn": "10105795"
+ },
+ {
+  "input": "desa teu dayah kec. kuta malaka kab. aceh besar",
+  "kab": "11.06",
+  "kec": "11.06.17",
+  "npsn": "10107465"
+ },
+ {
+  "input": "Desa Neusok, Darul Kamal, Aceh Besar, Aceh",
+  "kab": "11.06",
+  "kec": "11.06.19",
+  "npsn": "10107439"
+ },
+ {
+  "input": "desa lamkleing kec. kuta cot glie kab. aceh besar",
+  "kab": "11.06",
+  "kec": "11.06.16",
+  "npsn": "10107401"
+ },
+ {
+  "input": "Jalan Lapang Desa Asan AB, Lhoksukon, Aceh Utara, Aceh",
+  "kab": "11.08",
+  "kec": "11.08.04",
+  "npsn": "10101630"
+ },
+ {
+  "input": "Makam Teungku panglima polem, Kec. Kuta Cot Glie, Kab. Aceh Besar, Aceh",
+  "kab": "11.06",
+  "kec": "11.06.16",
+  "npsn": "10107415"
+ },
+ {
+  "input": "Jl. Rancong Sp. IV Batuphat Lhokseumawe, Kec. Muara Satu, Kota Lhokseumawe, Aceh",
+  "kab": "11.73",
+  "kec": "11.73.04",
+  "npsn": "10105613"
+ },
+ {
+  "input": "Desa Lawe Serke, Semadam, Aceh Tenggara, Aceh",
+  "kab": "11.02",
+  "kec": "11.02.10",
+  "npsn": "10103070"
+ },
+ {
+  "input": "jalan ahmad yani kec. kota jantho kab. aceh besar",
+  "kab": "11.06",
+  "kec": "11.06.15",
+  "npsn": "10111330"
+ },
+ {
+  "input": "Kab. Aceh Tenggara, Kec. Bukit Tusam, Maha Singkil",
+  "kab": "11.02",
+  "kec": "11.02.09",
+  "npsn": "10103046"
+ },
+ {
+  "input": "DESA BLANG MUKO KEC. KUALA KAB. NAGAN RAYA",
+  "kab": "11.15",
+  "kec": "11.15.01",
+  "npsn": "10104746"
+ },
+ {
+  "input": "Kab. Aceh Utara, Kec. Kuta Makmur, Alue Potroe Manoe",
+  "kab": "11.08",
+  "kec": "11.08.03",
+  "npsn": "10105908"
+ },
+ {
+  "input": "Jln. Nasional, Kec. Tanga-nTangan, Kab. Aceh Barat Daya",
+  "kab": "11.12",
+  "kec": "11.12.02",
+  "npsn": "10104786"
+ },
+ {
+  "input": "jl. tgk chik ditunong kec. tanah jambo aye kab. aceh utara",
+  "kab": "11.08",
+  "kec": "11.08.14",
+  "npsn": "10106226"
+ },
+ {
+  "input": "Jln. Matang Sijuek-Trieng Pantang, Lhoksukon, Aceh Utara, Aceh",
+  "kab": "11.08",
+  "kec": "11.08.04",
+  "npsn": "10106246"
+ },
+ {
+  "input": "Jln.Lingkar Simeulue Lr. Mesjid, Kec. Simeuleu Barat, Kab. Simeulue",
+  "kab": "11.09",
+  "kec": "11.09.06",
+  "npsn": "10103303"
+ },
+ {
+  "input": "SD NEGERI PADANG PANYANG Jl.Keuchik Intan Padang Panyang Kec. Kuala Pesisir Kab. Nagan Raya (depan masjid)",
+  "kab": "11.15",
+  "kec": "11.15.07",
+  "npsn": "10104624"
+ },
+ {
   "input": "SD NEGERI 013834 AEK BAMBAN Aek Bamban Kec. Aek Songsongan Kab. Asahan (depan masjid)",
   "kab": "12.09",
   "kec": "12.09.21",
@@ -106,6 +232,132 @@
   "kab": "12.18",
   "kec": "12.18.02",
   "npsn": "10209273"
+ },
+ {
+  "input": "Kab. Serdang Bedagai, Kec. Tebing Tinggi, Dusun VI Kuta Baru",
+  "kab": "12.18",
+  "kec": "12.18.13",
+  "npsn": "10209223"
+ },
+ {
+  "input": "Kab. Deli Serdang, Kec. Sunggal, Jalan Besar Desa Tanjung Selamat",
+  "kab": "12.07",
+  "kec": "12.07.23",
+  "npsn": "10213258"
+ },
+ {
+  "input": "Jl.maka Dame Raya Perumnas Batu Vi, Kec. Siantar, Kab. Simalungun, Sumatera Utara",
+  "kab": "12.08",
+  "kec": "12.08.01",
+  "npsn": "10202319"
+ },
+ {
+  "input": "Jl.letjen Jamin Ginting, Medan Baru, Medan, Sumatera Utara",
+  "kab": "12.71",
+  "kec": "12.71.17",
+  "npsn": "10259151"
+ },
+ {
+  "input": "JALAN BATANG KUIS KOMPLEK PTPN II KEC. TANJUNG MORAWA KAB. DELI SERDANG",
+  "kab": "12.07",
+  "kec": "12.07.02",
+  "npsn": "10214983"
+ },
+ {
+  "input": "Jl.Pangkalan Berandan, Kec. Pangkalan Susu, Kab. Langkat, Sumatera Utara",
+  "kab": "12.05",
+  "kec": "12.05.15",
+  "npsn": "10201146"
+ },
+ {
+  "input": "Desa Kota Tengah, Kec. Dolok Masihul, Kab. Serdang Bedagai, Sumatera Utara",
+  "kab": "12.18",
+  "kec": "12.18.09",
+  "npsn": "10209384"
+ },
+ {
+  "input": "bajak i komp asrama widuri kec. medan amplas kota medan",
+  "kab": "12.71",
+  "kec": "12.71.09",
+  "npsn": "10210499"
+ },
+ {
+  "input": "hatonduhan kec. hatonduhan kab. simalungun",
+  "kab": "12.08",
+  "kec": "12.08.12",
+  "npsn": "10203290"
+ },
+ {
+  "input": "Kab. Langkat, Kec. Sei Lepan, Jln.parlan Petani Jaya",
+  "kab": "12.05",
+  "kec": "12.05.17",
+  "npsn": "10201126"
+ },
+ {
+  "input": "DESA UJUNG BATU JAE, Kec. Simagnambat, Kab. Padang Lawas utara",
+  "kab": "12.20",
+  "kec": "12.20.08",
+  "npsn": "10261803"
+ },
+ {
+  "input": "jalan sawit seberang dusun gardu kec. padang tualang kab. langkat",
+  "kab": "12.05",
+  "kec": "12.05.12",
+  "npsn": "10201134"
+ },
+ {
+  "input": "DATUK UMAR PELANGKI NO.08 TANAH MERAH INDRAPURA, Air Putih, Batubara, Sumatera Utara",
+  "kab": "12.19",
+  "kec": "12.19.03",
+  "npsn": "10204030"
+ },
+ {
+  "input": "perhutaan silau kec. pulo bandring kab. asahan",
+  "kab": "12.09",
+  "kec": "12.09.30",
+  "npsn": "10204006"
+ },
+ {
+  "input": "Jln.klambir Lima Gg.samirujuk, Kec. Medan eHlvetia, Kota Medan",
+  "kab": "12.71",
+  "kec": "12.71.03",
+  "npsn": "10210991"
+ },
+ {
+  "input": "Sitoluhuta, Kec. Pangururan, Kab. Samosir, Sumatera Utara",
+  "kab": "12.17",
+  "kec": "12.17.08",
+  "npsn": "10208978"
+ },
+ {
+  "input": "jl. ikan tenggiri no. 21 kec. binjai timur kota binjai",
+  "kab": "12.75",
+  "kec": "12.75.04",
+  "npsn": "10211353"
+ },
+ {
+  "input": "Lawira II, Kec. Lotu, Kab. Nias Utara",
+  "kab": "12.24",
+  "kec": "12.24.01",
+  "npsn": "10258864"
+ },
+ {
+  "input": "Jl. Let Umar Baki, Kec. Binjai Barat, Kota Binjai, Sumatera Utara",
+  "kab": "12.75",
+  "kec": "12.75.03",
+  "npsn": "10211343"
+ },
+ {
+  "input": "Jl. Kongsi No.1 Desa Sei Semayang, Kec. Sunggal, Kab. Deli Serdang, Sumatera Utara",
+  "kab": "12.07",
+  "kec": "12.07.23",
+  "npsn": "10257548"
+ },
+ {
+  "input": "Kab. Padang Lawas utara, Kec. Padang Bolak Julu, DESA PADANG BUJUR",
+  "kab": "12.20",
+  "kec": "12.20.05",
+  "npsn": "10257564"
  },
  {
   "input": "Jambu Lipo, Lubuk Tarok, Sijunjung, Sumatera Barat",
@@ -162,6 +414,132 @@
   "npsn": "10301460"
  },
  {
+  "input": "Kab. Solok, Kec. Gunung Talang, Batang Barus",
+  "kab": "13.02",
+  "kec": "13.02.07",
+  "npsn": "10301476"
+ },
+ {
+  "input": "SD NEGERI 18 KOTO TANGAH Jln. Dt. Rangkayo Basa Jorong Uba Kec. Tilatang Kamang Kab. Agam (depan masjid)",
+  "kab": "13.06",
+  "kec": "13.06.09",
+  "npsn": "10300163"
+ },
+ {
+  "input": "Kubu Anau, Kec. Banuhampu, Kab. Agam, Sumatera Barat",
+  "kab": "13.06",
+  "kec": "13.06.06",
+  "npsn": "10300133"
+ },
+ {
+  "input": "JL. JATI ADABIAH NO. 1 PADANG, Kec. Padan gTimur, Kota Padang",
+  "kab": "13.71",
+  "kec": "13.71.02",
+  "npsn": "10310898"
+ },
+ {
+  "input": "Halalang, Kec. Kamang Magek, Kab. Agam, Sumatera Barat",
+  "kab": "13.06",
+  "kec": "13.06.15",
+  "npsn": "10300193"
+ },
+ {
+  "input": "JL. ST SARIPADA NO 17 KEC. RANAH BATAHAN KAB. PASAMAN BARAT",
+  "kab": "13.12",
+  "kec": "13.12.07",
+  "npsn": "10306086"
+ },
+ {
+  "input": "Jln. Sutan Alam Bagagarsyah, Tanjung Emas, Tanah Datar, Sumatera Barat",
+  "kab": "13.04",
+  "kec": "13.04.05",
+  "npsn": "10302353"
+ },
+ {
+  "input": "jalan bantiang kec. malalak kab. agam",
+  "kab": "13.06",
+  "kec": "13.06.16",
+  "npsn": "10308447"
+ },
+ {
+  "input": "BATU BASA KEC. PARIANGAN KAB. TANAH DATAR",
+  "kab": "13.04",
+  "kec": "13.04.09",
+  "npsn": "10302323"
+ },
+ {
+  "input": "jorong taratak betung kec. hiliran gumanti kab. solok",
+  "kab": "13.02",
+  "kec": "13.02.17",
+  "npsn": "69946825"
+ },
+ {
+  "input": "Kota Padang, Kec. Padang Timur, Jl. Aur Duri I No.14 A",
+  "kab": "13.71",
+  "kec": "13.71.02",
+  "npsn": "10304014"
+ },
+ {
+  "input": "SD IT NURUL ILMI Komplek Mesjid An-nur Kec. Pariaman Utara Kota Pariaman (depan masjid)",
+  "kab": "13.77",
+  "kec": "13.77.02",
+  "npsn": "10307422"
+ },
+ {
+  "input": "SDN 13 BATU GADANG Jln Bukit Ngalau Kec. Lubuk Kilangan Kota Padang (depan masjid)",
+  "kab": "13.71",
+  "kec": "13.71.07",
+  "npsn": "10304046"
+ },
+ {
+  "input": "jl sawah baruah nagari tarung-tarung kec. ix koto sungai lasi kab. solok",
+  "kab": "13.02",
+  "kec": "13.02.09",
+  "npsn": "10301582"
+ },
+ {
+  "input": "jorong bandar kec. gunung tuleh kab. pasaman barat",
+  "kab": "13.12",
+  "kec": "13.12.06",
+  "npsn": "10305695"
+ },
+ {
+  "input": "PADANG LAWEH, Kec. Kot oVII, Kab. Sijunjung",
+  "kab": "13.03",
+  "kec": "13.03.08",
+  "npsn": "10305609"
+ },
+ {
+  "input": "SUNGAI PANDAHAN KEC. LUBUK SIKAPING KAB. PASAMAN",
+  "kab": "13.08",
+  "kec": "13.08.05",
+  "npsn": "10300897"
+ },
+ {
+  "input": "jl. syahruddin kec. lubuk sikaping kab. pasaman",
+  "kab": "13.08",
+  "kec": "13.08.05",
+  "npsn": "10300847"
+ },
+ {
+  "input": "PASAMAN TIMUR KEC. LUBUK SIKAPING KAB. PASAMAN",
+  "kab": "13.08",
+  "kec": "13.08.05",
+  "npsn": "10300837"
+ },
+ {
+  "input": "LINTAS PADANG SAWAH-KUMPULAN, Kec. TigoN agari, Kab. Pasaman",
+  "kab": "13.08",
+  "kec": "13.08.13",
+  "npsn": "10300827"
+ },
+ {
+  "input": "jorong durian simpai kec. sembilan koto kab. dharmasraya",
+  "kab": "13.10",
+  "kec": "13.10.05",
+  "npsn": "10303269"
+ },
+ {
   "input": "Desa Pesajian, Kec. BatangP eranap, Kab. Indragiri Hulu",
   "kab": "14.02",
   "kec": "14.02.14",
@@ -214,6 +592,132 @@
   "kab": "14.71",
   "kec": "14.71.01",
   "npsn": "10404414"
+ },
+ {
+  "input": "Kijang Jaya, Kec. Tapung Hilir, Kab. Kampar, Riau",
+  "kab": "14.01",
+  "kec": "14.01.11",
+  "npsn": "10400329"
+ },
+ {
+  "input": "Jl. Melati No. 49, Kec. Sukajadi, Kota Pekanbaru, Riau",
+  "kab": "14.71",
+  "kec": "14.71.01",
+  "npsn": "10404422"
+ },
+ {
+  "input": "JL. AL-IMAN KEC. KUOK KAB. KAMPAR",
+  "kab": "14.01",
+  "kec": "14.01.05",
+  "npsn": "10400351"
+ },
+ {
+  "input": "Jl. Sudirman Komplek Perkantoran Sudirman Squre Blok C, Kec. Marpoyna Damai, Kota Pekanbaru",
+  "kab": "14.71",
+  "kec": "14.71.09",
+  "npsn": "60730215"
+ },
+ {
+  "input": "Jalan Trans Sako, Kec. Pangean, Kab. Kuantan Singingi, Riau",
+  "kab": "14.09",
+  "kec": "14.09.09",
+  "npsn": "10494529"
+ },
+ {
+  "input": "Batang Gansal, Kec. Batan gGansal, Kab. Indragiri Hulu",
+  "kab": "14.02",
+  "kec": "14.02.08",
+  "npsn": "10493984"
+ },
+ {
+  "input": "JL. DIPONEGORO KM.2 PASIR PENGARAIAN, Kec. Rambah, Kab. Rokan Hulu, Riau",
+  "kab": "14.06",
+  "kec": "14.06.03",
+  "npsn": "10403002"
+ },
+ {
+  "input": "JL. HANGTUAH DESA MAKMUR PANGKALAN KERINCI KEC. PANGKALAN KERINCI KAB. PELALAWAN",
+  "kab": "14.05",
+  "kec": "14.05.02",
+  "npsn": "10497537"
+ },
+ {
+  "input": "Balam Sempurna, Kec. Bagan iSnembah, Kab. Rokan Hilir",
+  "kab": "14.07",
+  "kec": "14.07.05",
+  "npsn": "10497527"
+ },
+ {
+  "input": "SMAN 5 BAGAN SINEMBAH JL. MELATI Kec. Bagan Sinembah Kab. Rokan Hilir (depan masjid)",
+  "kab": "14.07",
+  "kec": "14.07.05",
+  "npsn": "69894224"
+ },
+ {
+  "input": "bagan batu kec. bagan sinembah kab. rokan hilir",
+  "kab": "14.07",
+  "kec": "14.07.05",
+  "npsn": "10405432"
+ },
+ {
+  "input": "Jl. Jend Sudirman Po.box, Pasir Penyu, Indragiri Hulu, Riau",
+  "kab": "14.02",
+  "kec": "14.02.04",
+  "npsn": "10494293"
+ },
+ {
+  "input": "Kab. Indragiri Hulu, Kec. Batang Peranap, Jl. Kayu Batu",
+  "kab": "14.02",
+  "kec": "14.02.14",
+  "npsn": "10494273"
+ },
+ {
+  "input": "JLN.HANGTUAH DESA MAKMUR SP VI PANGKALAN KERINCI, Kec. Pangkalan Kerinci, Kab. Pelalawan, Riau",
+  "kab": "14.05",
+  "kec": "14.05.02",
+  "npsn": "10494319"
+ },
+ {
+  "input": "SMP NEGERI 2 HULU KUANTAN Jln. Tengku Kuantan Kec. Hulu Kuantan Kab. Kuantan Singingi (depan masjid)",
+  "kab": "14.09",
+  "kec": "14.09.12",
+  "npsn": "10494361"
+ },
+ {
+  "input": "Jl. Kolim Bukit Raya, Singingi Hilir, Kuantan Singingi, Riau",
+  "kab": "14.09",
+  "kec": "14.09.08",
+  "npsn": "10494375"
+ },
+ {
+  "input": "jl. mt. haryono sialang sakti kec. dayun kab. siak",
+  "kab": "14.08",
+  "kec": "14.08.06",
+  "npsn": "10403376"
+ },
+ {
+  "input": "Kab. Bengkalis, Kec. Mandau, Jl. Jawa",
+  "kab": "14.03",
+  "kec": "14.03.09",
+  "npsn": "10401326"
+ },
+ {
+  "input": "Jl. Bunga Tanjung Penyembal, Kec. Sungai Sembilan, Kota Dumai, Riau",
+  "kab": "14.72",
+  "kec": "14.72.04",
+  "npsn": "10495073"
+ },
+ {
+  "input": "Kota Pekanbaru, Kec. Pekanbaru Kota, Jl. Jend. Ahmad Yani 89 Pekanbaru",
+  "kab": "14.71",
+  "kec": "14.71.02",
+  "npsn": "10404423"
+ },
+ {
+  "input": "SMA NEGERI 1 KAMPAR KIRI TENGAH Jl. Karya Maju No. 2 Kec. Kampar Kiri Tengah Kab. Kampar (depan masjid)",
+  "kab": "14.01",
+  "kec": "14.01.19",
+  "npsn": "10400344"
  },
  {
   "input": "desa arang-arang kec. kumpeh ulu kab. muaro jambi",
@@ -270,6 +774,132 @@
   "npsn": "10503007"
  },
  {
+  "input": "SMAN 9 TANJUNG JABUNG TIMUR JL. LINTAS LAGAN NO.01 KAMPUNG LAUT Kec. Kuala Jambi Kab. Tanjung Jabung Timur (depan masjid)",
+  "kab": "15.07",
+  "kec": "15.07.08",
+  "npsn": "10505165"
+ },
+ {
+  "input": "Lubuk Mandarsah, Tengah Ilir, Tebo, Jambi",
+  "kab": "15.09",
+  "kec": "15.09.09",
+  "npsn": "10505155"
+ },
+ {
+  "input": "jln. jambi suak kandis km. 23 kec. kumpeh ulu kab. muaro jambi",
+  "kab": "15.05",
+  "kec": "15.05.06",
+  "npsn": "10503047"
+ },
+ {
+  "input": "Kab. Tanjung Jabung Barat, Kec. Tungkal Ilir, Jl. Prof. Dr. Sri Sudewi Maskun Sofwan,SH",
+  "kab": "15.06",
+  "kec": "15.06.02",
+  "npsn": "10505115"
+ },
+ {
+  "input": "Jl. Rangkayo Hitam Komplek Islamic Center, Kec. Rimbo Tengah, Kab. Bungo, Jambi",
+  "kab": "15.08",
+  "kec": "15.08.13",
+  "npsn": "10505101"
+ },
+ {
+  "input": "jl. prabu siliwangi rt. 22 kec. jambi timur kota jambi",
+  "kab": "15.71",
+  "kec": "15.71.03",
+  "npsn": "10504430"
+ },
+ {
+  "input": "Jl. Sultan Agung Lrg. Telaga RT.10, Telanai Pura, Jambi, Jambi",
+  "kab": "15.71",
+  "kec": "15.71.01",
+  "npsn": "10504462"
+ },
+ {
+  "input": "Desa Jumbak, Jujuhan, Bungo, Jambi",
+  "kab": "15.08",
+  "kec": "15.08.04",
+  "npsn": "10500968"
+ },
+ {
+  "input": "jln. napal putih kec. rantau pandan kab. bungo",
+  "kab": "15.08",
+  "kec": "15.08.02",
+  "npsn": "10500976"
+ },
+ {
+  "input": "Kota Jambi, Kec. Jambi Selatan, JL. BARAU - BARAU I",
+  "kab": "15.71",
+  "kec": "15.71.02",
+  "npsn": "10504559"
+ },
+ {
+  "input": "SD NEGERI 093IV JAMBI Jl. Syailendra Rt 12 Kec. Kota Baru Kota Jambi (depan masjid)",
+  "kab": "15.71",
+  "kec": "15.71.07",
+  "npsn": "10504861"
+ },
+ {
+  "input": "SDS ARRAYAN Jln.pesantren Kec. Kumpeh Ulu Kab. Muaro Jambi (depan masjid)",
+  "kab": "15.05",
+  "kec": "15.05.06",
+  "npsn": "69787806"
+ },
+ {
+  "input": "Kab. Batang Hari, Kec. Maro Sebo Ulu, Jln. Amd Teluk Leban",
+  "kab": "15.04",
+  "kec": "15.04.06",
+  "npsn": "10500260"
+ },
+ {
+  "input": "Dusun Mudo Rt.02, Kec. Tama nRajo, Kab. Muaro Jambi",
+  "kab": "15.05",
+  "kec": "15.05.11",
+  "npsn": "10502664"
+ },
+ {
+  "input": "Kab. Kerinci, Kec. Bukit Kerman, LOLO KECIL",
+  "kab": "15.01",
+  "kec": "15.01.20",
+  "npsn": "10502616"
+ },
+ {
+  "input": "Desa Baru Pulau Sangkar, Kec. Batang Merangin, Kab. Kerinci, Jambi",
+  "kab": "15.01",
+  "kec": "15.01.07",
+  "npsn": "10502608"
+ },
+ {
+  "input": "SD NEGERI 060IX SEMBUBUK Jl. Kemerdekaan Rt.04 Kec. Jambi Luar Kota Kab. Muaro Jambi (depan masjid)",
+  "kab": "15.05",
+  "kec": "15.05.01",
+  "npsn": "10503036"
+ },
+ {
+  "input": "Desa Sungai Bertam Kec Jambi Luar Kota, Jambi Luar Kota, Muaro Jambi, Jambi",
+  "kab": "15.05",
+  "kec": "15.05.01",
+  "npsn": "10503004"
+ },
+ {
+  "input": "jln. pelabuhan baru talang duku kec. taman rajo kab. muaro jambi",
+  "kab": "15.05",
+  "kec": "15.05.11",
+  "npsn": "10503044"
+ },
+ {
+  "input": "JL. DEPATI PURBO RT.16 KEC. TELANAI PURA KOTA JAMBI",
+  "kab": "15.71",
+  "kec": "15.71.01",
+  "npsn": "10504431"
+ },
+ {
+  "input": "Jln.Arjuna. 37,1 KM, Tabir Selatan, Merangin, Jambi",
+  "kab": "15.02",
+  "kec": "15.02.08",
+  "npsn": "10501330"
+ },
+ {
   "input": "Ds. Tihang, Kec. Lenkgiti, Kab. Ogan Komering Ulu",
   "kab": "16.01",
   "kec": "16.01.28",
@@ -322,6 +952,132 @@
   "kab": "16.07",
   "kec": "16.07.03",
   "npsn": "10602910"
+ },
+ {
+  "input": "Jalan Makam, Kec. Sembawa, Kab. Banyuasin, Sumatera Selatan",
+  "kab": "16.07",
+  "kec": "16.07.17",
+  "npsn": "10602942"
+ },
+ {
+  "input": "Kab. Lahat, Kec. Gumay Ulu, Desa Tanjung Aur Kec.Gumay Ulu Kab.Lahat",
+  "kab": "16.04",
+  "kec": "16.04.25",
+  "npsn": "10601086"
+ },
+ {
+  "input": "JL. LIMAS KM. 20, Kec. Talan gKelapa, Kab. Banyuasin",
+  "kab": "16.07",
+  "kec": "16.07.10",
+  "npsn": "10602895"
+ },
+ {
+  "input": "Jend. Sudirman Pasar Ilir, Kec. Muaardua, Kab. Ogan Komering Ulu Selatan",
+  "kab": "16.09",
+  "kec": "16.09.01",
+  "npsn": "10610280"
+ },
+ {
+  "input": "Tanjung Raya, Semende Darat Tengah, Muara Enim, Sumatera Selatan",
+  "kab": "16.03",
+  "kec": "16.03.09",
+  "npsn": "10645791"
+ },
+ {
+  "input": "Kab. Ogan Komering Ulu Timur, Kec. Belitang Mulya, Rejo Sari",
+  "kab": "16.08",
+  "kec": "16.08.19",
+  "npsn": "69872310"
+ },
+ {
+  "input": "DUSUN DUA BULU KURING KEC. TALANG UBI KAB. PENUKAL ABAB LEMATANG ILIR",
+  "kab": "16.12",
+  "kec": "16.12.01",
+  "npsn": "10645721"
+ },
+ {
+  "input": "JL. HM. NURDIN PANDJI NO 10 KM 7, Alang-Alang Lebar, Palembang, Sumatera Selatan",
+  "kab": "16.71",
+  "kec": "16.71.15",
+  "npsn": "69830701"
+ },
+ {
+  "input": "JLN. LINTAS SUMATERA KM. 46 DESA TANJUNG AUR, Kikim Tengah, Lahat, Sumatera Selatan",
+  "kab": "16.04",
+  "kec": "16.04.18",
+  "npsn": "10645759"
+ },
+ {
+  "input": "Saung Dadi, Kec. Buay Pemuka Peliung, Kab. Ogan Komering Ulu Timur, Sumatera Selatan",
+  "kab": "16.08",
+  "kec": "16.08.05",
+  "npsn": "10608194"
+ },
+ {
+  "input": "JLN.LINTAS SUMATERA KEC. PENGANDONAN KAB. OGAN KOMERING ULU",
+  "kab": "16.01",
+  "kec": "16.01.08",
+  "npsn": "10604883"
+ },
+ {
+  "input": "Kab. Ogan Komering Ulu Timur, Kec. Buay Madang, Jl. Pondok Darussalam Muda Sentosa",
+  "kab": "16.08",
+  "kec": "16.08.02",
+  "npsn": "10606056"
+ },
+ {
+  "input": "Jl. Veteran Bukit Mulyo, Kec. Martapura, Kab. Ogan Komering Ulu Timur, Sumatera Selatan",
+  "kab": "16.08",
+  "kec": "16.08.01",
+  "npsn": "10606064"
+ },
+ {
+  "input": "Jl. Raya Bta-muaradua, Lengkiti, Ogan Komering Ulu, Sumatera Selatan",
+  "kab": "16.01",
+  "kec": "16.01.28",
+  "npsn": "10604853"
+ },
+ {
+  "input": "jl reformasi desa tegal rejo kec. tugu mulyo kab. musi rawas",
+  "kab": "16.05",
+  "kec": "16.05.01",
+  "npsn": "10602257"
+ },
+ {
+  "input": "JL. SEKOLAH NO. 01 KELURAHAN BABAT KECAMATAN BABAT TOMAN KAB. MUSI BANYUASIN KEC. BABAT TOMAN KAB. MUSI BANYUASIN",
+  "kab": "16.06",
+  "kec": "16.06.06",
+  "npsn": "10600240"
+ },
+ {
+  "input": "Kab. Musi Rawas, Kec. Muara Lakitan, Jl Simpang Trans Desa Semeteh",
+  "kab": "16.05",
+  "kec": "16.05.02",
+  "npsn": "10602287"
+ },
+ {
+  "input": "Kab. Musi Banyuasin, Kec. Batanghari Leko, Jl. Desa Tanjung Bali",
+  "kab": "16.06",
+  "kec": "16.06.04",
+  "npsn": "10605429"
+ },
+ {
+  "input": "SMPN 7 MESUJI Jl. Krio Hamid Kec. Mesuji Kab. Ogan Komering Ilir (depan masjid)",
+  "kab": "16.02",
+  "kec": "16.02.04",
+  "npsn": "10647801"
+ },
+ {
+  "input": "JL. TANJUNG API - API KM. 43 KECAMATAN TANJUNG LAGO KEC. TANJUNG LAGO KAB. BANYUASIN",
+  "kab": "16.07",
+  "kec": "16.07.12",
+  "npsn": "10645910"
+ },
+ {
+  "input": "Dusun V Desa Padang Bindu, Kec. Beankat, Kab. Muara Enim",
+  "kab": "16.03",
+  "kec": "16.03.19",
+  "npsn": "10645926"
  },
  {
   "input": "Kab. Kaur, Kec. Kelam Tengah, Rigangan III",
@@ -378,6 +1134,132 @@
   "npsn": "10701423"
  },
  {
+  "input": "jalan Trans Pagar Agung, Kec. Ulu Talo, Kab. Seluma, Bengkulu",
+  "kab": "17.05",
+  "kec": "17.05.13",
+  "npsn": "10701433"
+ },
+ {
+  "input": "Desa Bunga Tanjung, Kec. Teramnag Jaya, Kab. Muko-muko",
+  "kab": "17.06",
+  "kec": "17.06.08",
+  "npsn": "69881815"
+ },
+ {
+  "input": "Kota Bengkulu, Kec. Selebar, Jl. H. Adam Malik",
+  "kab": "17.71",
+  "kec": "17.71.01",
+  "npsn": "10702623"
+ },
+ {
+  "input": "SDN 3 KAUR Simpang Tiga Kec. Kaur Utara Kab. Kaur (depan masjid)",
+  "kab": "17.04",
+  "kec": "17.04.03",
+  "npsn": "10702756"
+ },
+ {
+  "input": "JALAN PEMBANGUNAN KEC. LAIS KAB. BENGKULU UTARA",
+  "kab": "17.03",
+  "kec": "17.03.10",
+  "npsn": "10700284"
+ },
+ {
+  "input": "SMAN 6 MUKOMUKO JL. RAYA TERAS TERUNJAM Kec. Teras Terunjam Kab. Muko-muko (depan masjid)",
+  "kab": "17.06",
+  "kec": "17.06.03",
+  "npsn": "10702736"
+ },
+ {
+  "input": "Cahaya Batin, Kec. Semidang Gumay, Kab. Kaur, Bengkulu",
+  "kab": "17.04",
+  "kec": "17.04.08",
+  "npsn": "10702780"
+ },
+ {
+  "input": "SDN 13 KAUR PADANG BINJAI Kec.Tetap Kab. Kaur (depan masjid)",
+  "kab": "17.04",
+  "kec": "17.04.12",
+  "npsn": "10702796"
+ },
+ {
+  "input": "DESA JAMBU KEC. MERIGI KELINDANG KAB. BENGKULU TENGAH",
+  "kab": "17.09",
+  "kec": "17.09.07",
+  "npsn": "10700244"
+ },
+ {
+  "input": "SMP NEGERI 19 SELUMA Ds. Ketapang Baru Kec. Semidang Alas Maras Kab. Seluma (depan masjid)",
+  "kab": "17.05",
+  "kec": "17.05.05",
+  "npsn": "10701488"
+ },
+ {
+  "input": "talang tais kec. sukaraja kab. seluma",
+  "kab": "17.05",
+  "kec": "17.05.01",
+  "npsn": "10701432"
+ },
+ {
+  "input": "Kota Bengkulu, Kec. Kampung Melayu, Jl RE. MARTADINATA",
+  "kab": "17.71",
+  "kec": "17.71.05",
+  "npsn": "10702622"
+ },
+ {
+  "input": "Ds. Sukarami, Bermani Ulu, Rejang Lebong, Bengkulu",
+  "kab": "17.02",
+  "kec": "17.02.10",
+  "npsn": "10700590"
+ },
+ {
+  "input": "JALAN RAYA DESA PADANG LEBAN KEC. TANJUNG KEMUNING KAB. KAUR",
+  "kab": "17.04",
+  "kec": "17.04.02",
+  "npsn": "10702755"
+ },
+ {
+  "input": "SMP NEGERI 23 MUKOMUKO Talang Buai Kec. Selagan Raya Kab. Muko-muko (depan masjid)",
+  "kab": "17.06",
+  "kec": "17.06.09",
+  "npsn": "10702731"
+ },
+ {
+  "input": "Tanjung Iman, Kec. Tanjung Kemuning, Kab. Kaur, Bengkulu",
+  "kab": "17.04",
+  "kec": "17.04.02",
+  "npsn": "10702781"
+ },
+ {
+  "input": "SDN 55 KAUR Tanjung Beringin Kec. Maje Kab. Kaur (depan masjid)",
+  "kab": "17.04",
+  "kec": "17.04.06",
+  "npsn": "10702795"
+ },
+ {
+  "input": "Jalan Raya Bengkulu-Tais Km. 44, Kec. Lubu kSandi, Kab. Seluma",
+  "kab": "17.05",
+  "kec": "17.05.07",
+  "npsn": "10701489"
+ },
+ {
+  "input": "Solok Babatan, Kec. Sukaraja, Kab. Seluma, Bengkulu",
+  "kab": "17.05",
+  "kec": "17.05.01",
+  "npsn": "10701431"
+ },
+ {
+  "input": "DESA PASAR PEDATI KM.12, Kec. Pondok Kelapa, Kab. Bengkulu Tengah, Bengkulu",
+  "kab": "17.09",
+  "kec": "17.09.03",
+  "npsn": "10703784"
+ },
+ {
+  "input": "Kota Bengkulu, Kec. Selebar, Jalan Raya Padang Kemiling Kota Bengkulu",
+  "kab": "17.71",
+  "kec": "17.71.01",
+  "npsn": "10702621"
+ },
+ {
   "input": "Margodadi, Way Lima, Pesawaran, Lampung",
   "kab": "18.09",
   "kec": "18.09.04",
@@ -430,6 +1312,132 @@
   "kab": "18.06",
   "kec": "18.06.01",
   "npsn": "10805058"
+ },
+ {
+  "input": "Jl. Raya PTPN VII Tangkit Serdang Pugung, Kec. Pugung, Kab. Tanggamus, Lampung",
+  "kab": "18.06",
+  "kec": "18.06.11",
+  "npsn": "69824946"
+ },
+ {
+  "input": "jl. za. pagar alam no. 43 kec. rajabasa kota bandar lampung",
+  "kab": "18.71",
+  "kec": "18.71.10",
+  "npsn": "10807350"
+ },
+ {
+  "input": "Jln. Raya Pancasila Dusun I RT. 01 RW. 01, Kec. Natar, Kab. Lampung Selatan",
+  "kab": "18.01",
+  "kec": "18.01.04",
+  "npsn": "10800459"
+ },
+ {
+  "input": "JL. PUSKESMAS KEC. BEKRI KAB. LAMPUNG TENGAH",
+  "kab": "18.02",
+  "kec": "18.02.15",
+  "npsn": "10813378"
+ },
+ {
+  "input": "sendang asri kec. sendang agung kab. lampung tengah",
+  "kab": "18.02",
+  "kec": "18.02.22",
+  "npsn": "10802554"
+ },
+ {
+  "input": "DUSUN 03 RT. 12 RK. 06 KEC. TRIMURJO KAB. LAMPUNG TENGAH",
+  "kab": "18.02",
+  "kec": "18.02.05",
+  "npsn": "10802542"
+ },
+ {
+  "input": "payung batu kec. pubian kab. lampung tengah",
+  "kab": "18.02",
+  "kec": "18.02.19",
+  "npsn": "10802530"
+ },
+ {
+  "input": "SDN 1 KIBANG Jl. 2 Kibang Kel. Menggala Tengah Kec. Menggala Kab. Tulang Bawang (depan masjid)",
+  "kab": "18.05",
+  "kec": "18.05.02",
+  "npsn": "69856692"
+ },
+ {
+  "input": "SDN  13 WAY KHILAU Gunung Sari Kec Kedondong Kabupaten Pesawaran Kec. Way Khilau Kab. Pesawaran (depan masjid)",
+  "kab": "18.09",
+  "kec": "18.09.09",
+  "npsn": "10801324"
+ },
+ {
+  "input": "rawa subur padang cermin kec. padang cermin kab. pesawaran",
+  "kab": "18.09",
+  "kec": "18.09.05",
+  "npsn": "10800313"
+ },
+ {
+  "input": "Gilih Sukanegeri, Kec. Abung Selatan, Kab. Lampung Utara, Lampung",
+  "kab": "18.03",
+  "kec": "18.03.07",
+  "npsn": "10803047"
+ },
+ {
+  "input": "SDN 11  WAY LIMA Jl Raya Cimanuk Kec. Way Lima Kab. Pesawaran (depan masjid)",
+  "kab": "18.09",
+  "kec": "18.09.04",
+  "npsn": "10801336"
+ },
+ {
+  "input": "jl. pematang awi kec. marga punduh kab. pesawaran",
+  "kab": "18.09",
+  "kec": "18.09.08",
+  "npsn": "10800303"
+ },
+ {
+  "input": "JL. Ki Hajar Dewantara NO: 01 Tanah Abang, Kec. Bunga Mayang, Kab. Lampung Utara, Lampung",
+  "kab": "18.03",
+  "kec": "18.03.16",
+  "npsn": "10803037"
+ },
+ {
+  "input": "Jln Sungkai Rt 02 Rw 01, Kec. Bunga Mayang, Kab. Lampung Utara, Lampung",
+  "kab": "18.03",
+  "kec": "18.03.16",
+  "npsn": "10803087"
+ },
+ {
+  "input": "SD N 6 MULYA ASRI Mulya Asri Kec. Tulang Bawang Tengah Kab. Tulang Bawang Barat (depan masjid)",
+  "kab": "18.12",
+  "kec": "18.12.01",
+  "npsn": "10808169"
+ },
+ {
+  "input": "Mulyo Asri, Kec. Tulang Bawang Tengah, Kab. Tulang Bawang Barat, Lampung",
+  "kab": "18.12",
+  "kec": "18.12.01",
+  "npsn": "10808119"
+ },
+ {
+  "input": "SMP PG BUNGAMAYANG Jl. Pendidikan PG Bunga Mayang Kec. Bunga Mayang Kab. Lampung Utara (depan masjid)",
+  "kab": "18.03",
+  "kec": "18.03.16",
+  "npsn": "10802893"
+ },
+ {
+  "input": "tegal rejo kec. menggala kab. tulang bawang",
+  "kab": "18.05",
+  "kec": "18.05.02",
+  "npsn": "10808199"
+ },
+ {
+  "input": "Purwodadi, Way Sulan, Lampung Selatan, Lampung",
+  "kab": "18.01",
+  "kec": "18.01.23",
+  "npsn": "10810394"
+ },
+ {
+  "input": "Jl Raya Tanjung Bintang, Kec. Tanjung Bintang, Kab. Lampung Selatan, Lampung",
+  "kab": "18.01",
+  "kec": "18.01.05",
+  "npsn": "10800299"
  },
  {
   "input": "JL. TANJUNG PESONA DESA RAMBAK KEC. SUNGAILIAT KAB. BANGKA",
@@ -486,6 +1494,132 @@
   "npsn": "10900674"
  },
  {
+  "input": "SD Bakti Parittiga Jl. Kantor Pos Dan Giro Kec. Parittiga Kab. Bangka Barat (depan masjid)",
+  "kab": "19.05",
+  "kec": "19.05.06",
+  "npsn": "10900675"
+ },
+ {
+  "input": "JL. K.H AHMAD DAHLAN, Kec. Pangkaaln Baru, Kab. Bangka Tengah",
+  "kab": "19.04",
+  "kec": "19.04.02",
+  "npsn": "69949156"
+ },
+ {
+  "input": "JL. KAMPUNG MELAYU No. 301, Gerunggang, Pangkalpinang, Bangka Belitung",
+  "kab": "19.71",
+  "kec": "19.71.05",
+  "npsn": "10901099"
+ },
+ {
+  "input": "Kota Pangkalpinang, Kec. Rangkui, JL. KH AHMAD DAHLAN",
+  "kab": "19.71",
+  "kec": "19.71.04",
+  "npsn": "10901098"
+ },
+ {
+  "input": "Jl. Raya belinyu Desa Cit, Kec. RiauS ilip, Kab. Bangka",
+  "kab": "19.01",
+  "kec": "19.01.07",
+  "npsn": "69786878"
+ },
+ {
+  "input": "SMP Negeri 1 Simpang Teritip Jl. Lintas Pangkalpinang Simpang Teritip Muntok Bangka Barat 33366 Kec. Simpang Teritip Kab. Bangka Barat (depan masjid)",
+  "kab": "19.05",
+  "kec": "19.05.02",
+  "npsn": "10900609"
+ },
+ {
+  "input": "jalan payung-air bara kec. payung kab. bangka selatan",
+  "kab": "19.03",
+  "kec": "19.03.05",
+  "npsn": "69767592"
+ },
+ {
+  "input": "SMP Negeri 2 Jebus Jl. Sungai Buluh No.291 Jebus Kec. Jebus Kab. Bangka Barat (depan masjid)",
+  "kab": "19.05",
+  "kec": "19.05.03",
+  "npsn": "10900608"
+ },
+ {
+  "input": "dusun tambang 10.rindik kec. toboali kab. bangka selatan",
+  "kab": "19.03",
+  "kec": "19.03.01",
+  "npsn": "69767593"
+ },
+ {
+  "input": "Kab. Bangka Barat, Kec. Parittiga, Jl. Air Kuang",
+  "kab": "19.05",
+  "kec": "19.05.06",
+  "npsn": "10900673"
+ },
+ {
+  "input": "JL. Yang Zubaidah (Kp. Bintang), Kec. Rangkui, Kota Pangkalpinang, Bangka Belitung",
+  "kab": "19.71",
+  "kec": "19.71.04",
+  "npsn": "69787009"
+ },
+ {
+  "input": "JL. RAYA DESA IRAT KEC. PAYUNG KAB. BANGKA SELATAN",
+  "kab": "19.03",
+  "kec": "19.03.05",
+  "npsn": "10901761"
+ },
+ {
+  "input": "Jalan Sekolah, Kec. Kelap aKampit, Kab. Belitung Timur",
+  "kab": "19.06",
+  "kec": "19.06.04",
+  "npsn": "10901799"
+ },
+ {
+  "input": "SD NEGERI 10 DENDANG Dusun Bentaian Kec. Dendang Kab. Belitung Timur (depan masjid)",
+  "kab": "19.06",
+  "kec": "19.06.03",
+  "npsn": "10905010"
+ },
+ {
+  "input": "JLN. RAYA PENYAMPAK KEC. TEMPILANG KAB. BANGKA BARAT",
+  "kab": "19.05",
+  "kec": "19.05.05",
+  "npsn": "69760810"
+ },
+ {
+  "input": "Jalan Pering, Kelapa Kampit, Belitung Timur, Bangka Belitung",
+  "kab": "19.06",
+  "kec": "19.06.04",
+  "npsn": "10901807"
+ },
+ {
+  "input": "jl. air ketekok rt.11/03 tanjungpandan belitung kec. tanjung pandan kab. belitung",
+  "kab": "19.02",
+  "kec": "19.02.01",
+  "npsn": "10901778"
+ },
+ {
+  "input": "SMP KALAM KUDUS Jl. Basuki Rachmat No. 189 Kec. Girimaya Kota Pangkalpinang (depan masjid)",
+  "kab": "19.71",
+  "kec": "19.71.07",
+  "npsn": "10901950"
+ },
+ {
+  "input": "Pangkal Beras, Kelapa, Bangka Barat, Bangka Belitung",
+  "kab": "19.05",
+  "kec": "19.05.04",
+  "npsn": "10900653"
+ },
+ {
+  "input": "JL. SOEKARNO HATTA, Pangkalan Baru, Bangka Tengah, Bangka Belitung",
+  "kab": "19.04",
+  "kec": "19.04.02",
+  "npsn": "69954754"
+ },
+ {
+  "input": "Komplek Pt Kobatin, Kec. Koba, Kab. Bangka Tengah, Bangka Belitung",
+  "kab": "19.04",
+  "kec": "19.04.01",
+  "npsn": "10900780"
+ },
+ {
   "input": "SETONGGENG KEC. MORO KAB. KARIMUN",
   "kab": "21.02",
   "kec": "21.02.01",
@@ -538,6 +1672,132 @@
   "kab": "21.71",
   "kec": "21.71.10",
   "npsn": "11002164"
+ },
+ {
+  "input": "Jln. Darat Kabung, Kec. Belat, Kab. Karimun, Kepulauan Riau",
+  "kab": "21.02",
+  "kec": "21.02.12",
+  "npsn": "11001140"
+ },
+ {
+  "input": "Jl Kartini III No.28 Sei Harapan, Sekupang, Batam, Kepulauan Riau",
+  "kab": "21.71",
+  "kec": "21.71.03",
+  "npsn": "11002179"
+ },
+ {
+  "input": "SMAS KARTINI JL. BUDI KEMULIAAN NO. 1, SERAYA Kec. Lubuk Baja Kota Batam (depan masjid)",
+  "kab": "21.71",
+  "kec": "21.71.06",
+  "npsn": "11002189"
+ },
+ {
+  "input": "SD NEGERI 013 KARIMUN Jl. Teluk Air No.02 Tg.Balai Karimun Kec. Karimun Kab. Karimun (depan masjid)",
+  "kab": "21.02",
+  "kec": "21.02.03",
+  "npsn": "11000294"
+ },
+ {
+  "input": "Jl. Tanjung Uban Km. 44 Lome, Toapaya, Bintan, Kepulauan Riau",
+  "kab": "21.01",
+  "kec": "21.01.12",
+  "npsn": "11001924"
+ },
+ {
+  "input": "villa pesona asri blok b no 2 kec. batam kota kota batam",
+  "kab": "21.71",
+  "kec": "21.71.10",
+  "npsn": "11002166"
+ },
+ {
+  "input": "KAVLING SENJULUNG KABIL KEC. NONGSA KOTA BATAM",
+  "kab": "21.71",
+  "kec": "21.71.04",
+  "npsn": "11002178"
+ },
+ {
+  "input": "jl. ranai no. 11 bengkong polisi kec. bengkong kota batam",
+  "kab": "21.71",
+  "kec": "21.71.09",
+  "npsn": "11002186"
+ },
+ {
+  "input": "JL. PENDIDIKAN KEC. BURU KAB. KARIMUN",
+  "kab": "21.02",
+  "kec": "21.02.06",
+  "npsn": "11000279"
+ },
+ {
+  "input": "JL. TANJUNG UBAN KM 46 SUMPAT KEC. TELUK SEBONG KAB. BINTAN",
+  "kab": "21.01",
+  "kec": "21.01.10",
+  "npsn": "11001927"
+ },
+ {
+  "input": "Jl.Sawang Km 8 Tanjungbatu Barat, Kec. Kundur, Kab. Karimun, Kepulauan Riau",
+  "kab": "21.02",
+  "kec": "21.02.02",
+  "npsn": "11001079"
+ },
+ {
+  "input": "Kota Batam, Kec. Batam Kota, Perum. Anggrek Sari",
+  "kab": "21.71",
+  "kec": "21.71.10",
+  "npsn": "11002177"
+ },
+ {
+  "input": "KOMP. NAGA JAYA, Kec. Bat uAji, Kota Batam",
+  "kab": "21.71",
+  "kec": "21.71.12",
+  "npsn": "11002187"
+ },
+ {
+  "input": "PARIT KARIMUN KEC. KARIMUN KAB. KARIMUN",
+  "kab": "21.02",
+  "kec": "21.02.03",
+  "npsn": "11000312"
+ },
+ {
+  "input": "Kab. Bintan, Kec. Bintan Timur, Jl. Nusantara Km. 17",
+  "kab": "21.01",
+  "kec": "21.01.06",
+  "npsn": "11001926"
+ },
+ {
+  "input": "Parit Lapis, Meral, Karimun, Kepulauan Riau",
+  "kab": "21.02",
+  "kec": "21.02.04",
+  "npsn": "11001078"
+ },
+ {
+  "input": "jl. tiban v depan perm pajak sekupang kec. sekupang kota batam",
+  "kab": "21.71",
+  "kec": "21.71.03",
+  "npsn": "11002160"
+ },
+ {
+  "input": "BENGKONG SADAI KEC. BENGKONG KOTA BATAM",
+  "kab": "21.71",
+  "kec": "21.71.09",
+  "npsn": "11002176"
+ },
+ {
+  "input": "komp. anggrek mas batam centre kec. batam kota kota batam",
+  "kab": "21.71",
+  "kec": "21.71.10",
+  "npsn": "11002184"
+ },
+ {
+  "input": "SD NEGERI 011 KARIMUN Jl. Pemasyarakatan Teluk Air Kec. Karimun Kab. Karimun (depan masjid)",
+  "kab": "21.02",
+  "kec": "21.02.03",
+  "npsn": "11000287"
+ },
+ {
+  "input": "Jalan Besar Kundur Km. 24, Kec. Kundu rBarat, Kab. Karimun",
+  "kab": "21.02",
+  "kec": "21.02.08",
+  "npsn": "11000315"
  },
  {
   "input": "Kota Jakarta Utara, Kec. Cilincing, Semper Timur",
@@ -630,6 +1890,216 @@
   "npsn": "20104674"
  },
  {
+  "input": "jl. sekolah tangki no. 141 kec. taman sari kota jakarta barat",
+  "kab": "31.73",
+  "kec": "31.73.03",
+  "npsn": "20105393"
+ },
+ {
+  "input": "jl. muara karang blok b - ix no.129-131 kec. penjaringan kota jakarta utara",
+  "kab": "31.72",
+  "kec": "31.72.01",
+  "npsn": "20109486"
+ },
+ {
+  "input": "Jl. Anyer No. 7, Kec. Menteng, Kota Jakarta Pusat, D.K.I. Jakarta",
+  "kab": "31.71",
+  "kec": "31.71.06",
+  "npsn": "20106443"
+ },
+ {
+  "input": "Kota Jakarta Timur, Kec. Pulo Gadung, Jl. Perhubungan Raya",
+  "kab": "31.75",
+  "kec": "31.75.02",
+  "npsn": "20104170"
+ },
+ {
+  "input": "Jl. Kwini I No. 1 Jakarta Pusat, Kec. Senen, Kota Jakarta Pusat, D.K.I. Jakarta",
+  "kab": "31.71",
+  "kec": "31.71.04",
+  "npsn": "20106423"
+ },
+ {
+  "input": "SDN Kebon Pala 14 Pg. Jl. SD Inpres Kec. Makasar Kota Jakarta Timur (depan masjid)",
+  "kab": "31.75",
+  "kec": "31.75.08",
+  "npsn": "20104122"
+ },
+ {
+  "input": "Kota Jakarta Timur, Kec. Ciracas, Jl Raya Malaka No. 1D Munjul Cipayung",
+  "kab": "31.75",
+  "kec": "31.75.09",
+  "npsn": "20107187"
+ },
+ {
+  "input": "Jl. Balai Pustaka Baru 1, Kec. PuloG adung, Kota Jakarta Timur",
+  "kab": "31.75",
+  "kec": "31.75.02",
+  "npsn": "20107157"
+ },
+ {
+  "input": "Kota Jakarta Timur, Kec. Cakung, Jl. Raya Pulo Gebang No.99",
+  "kab": "31.75",
+  "kec": "31.75.06",
+  "npsn": "20107127"
+ },
+ {
+  "input": "Jl. Jend. A. Yani Kav. 98, Kec. Pulo Gadung, Kota Jakarta Timur, D.K.I. Jakarta",
+  "kab": "31.75",
+  "kec": "31.75.02",
+  "npsn": "20107137"
+ },
+ {
+  "input": "JL. GADANG NO. 77 KEC. TANJUNG PRIOK KOTA JAKARTA UTARA",
+  "kab": "31.72",
+  "kec": "31.72.02",
+  "npsn": "20105026"
+ },
+ {
+  "input": "Jl. Kali Baru Barat Rt. 05/10, Kec. Cilnicing, Kota Jakarta Utara",
+  "kab": "31.72",
+  "kec": "31.72.04",
+  "npsn": "20105014"
+ },
+ {
+  "input": "jl. surilang no. 8 kec. pasar rebo kota jakarta timur",
+  "kab": "31.75",
+  "kec": "31.75.05",
+  "npsn": "20108822"
+ },
+ {
+  "input": "JL. LAGOA Gg. III NO.1-3-5, Koja, Jakarta Utara, D.K.I. Jakarta",
+  "kab": "31.72",
+  "kec": "31.72.03",
+  "npsn": "20105054"
+ },
+ {
+  "input": "muara bahari gg. bak air ii/29 rt.002/013 kec. tanjung priok kota jakarta utara",
+  "kab": "31.72",
+  "kec": "31.72.02",
+  "npsn": "20105046"
+ },
+ {
+  "input": "Jl. Lapangan Tembak, Kec. Ciarcas, Kota Jakarta Timur",
+  "kab": "31.75",
+  "kec": "31.75.09",
+  "npsn": "20104099"
+ },
+ {
+  "input": "Kota Jakarta Selatan, Kec. Kebayoran Baru, JL. MASJID DARUSSALAM",
+  "kab": "31.74",
+  "kec": "31.74.07",
+  "npsn": "20102210"
+ },
+ {
+  "input": "Kota Jakarta Timur, Kec. Ciracas, Jl. Raya Bogor Km. 25",
+  "kab": "31.75",
+  "kec": "31.75.09",
+  "npsn": "20108696"
+ },
+ {
+  "input": "jalan tebet timur if no. 14 a kec. tebet kota jakarta selatan",
+  "kab": "31.74",
+  "kec": "31.74.01",
+  "npsn": "20102258"
+ },
+ {
+  "input": "jl. robusta p. 5 kec. duren sawit kota jakarta timur",
+  "kab": "31.75",
+  "kec": "31.75.07",
+  "npsn": "20108656"
+ },
+ {
+  "input": "Kota Jakarta Selatan, Kec. Kebayoran Lama, Jl. Raya Kebayoran Lama Pos Pengumben",
+  "kab": "31.74",
+  "kec": "31.74.05",
+  "npsn": "20105918"
+ },
+ {
+  "input": "Kota Jakarta Barat, Kec. Kembangan, Jl. Amd Joglo Rt 11/6",
+  "kab": "31.73",
+  "kec": "31.73.08",
+  "npsn": "20108940"
+ },
+ {
+  "input": "jl. dharma komp. pomad kec. pancoran kota jakarta selatan",
+  "kab": "31.74",
+  "kec": "31.74.08",
+  "npsn": "20105950"
+ },
+ {
+  "input": "Jl. Ciledug Raya No.56, Kebayoran Lama, Jakarta Selatan, D.K.I. Jakarta",
+  "kab": "31.74",
+  "kec": "31.74.05",
+  "npsn": "20102946"
+ },
+ {
+  "input": "SD NEGERI KEBON MELATI 01 PG Jl. Sabeni No. 12 Kec. Tanah Abang Kota Jakarta Pusat (depan masjid)",
+  "kab": "31.71",
+  "kec": "31.71.07",
+  "npsn": "20104607"
+ },
+ {
+  "input": "Jl. Kepu Dalam Gg. X, Kec. Kemayoran, Kota Jakarta Pusat, D.K.I. Jakarta",
+  "kab": "31.71",
+  "kec": "31.71.03",
+  "npsn": "20104627"
+ },
+ {
+  "input": "SMP AL WATHONIYAH 43 Jl. Raya Rorotan No.1 Rt. 01/10 Kec. Cilincing Kota Jakarta Utara (depan masjid)",
+  "kab": "31.72",
+  "kec": "31.72.04",
+  "npsn": "20106452"
+ },
+ {
+  "input": "Jl. Mardani Raya 12 A, Kec. Johar Baru, Kota Jakarta Pusat, D.K.I. Jakarta",
+  "kab": "31.71",
+  "kec": "31.71.08",
+  "npsn": "20106420"
+ },
+ {
+  "input": "Kota Jakarta Utara, Kec. Tanjung Priok, Jl. Agung Utara No. 13",
+  "kab": "31.72",
+  "kec": "31.72.02",
+  "npsn": "20100580"
+ },
+ {
+  "input": "Jl. Dewi Sartika No.200 Cawang, Kramat Jati, Jakarta Timur, D.K.I. Jakarta",
+  "kab": "31.75",
+  "kec": "31.75.04",
+  "npsn": "20107156"
+ },
+ {
+  "input": "jl. kh. a. dahlan no. 20 kec. matraman kota jakarta timur",
+  "kab": "31.75",
+  "kec": "31.75.01",
+  "npsn": "20107120"
+ },
+ {
+  "input": "JL. CIPINANG MUARA NO.12 KEC. JATINEGARA KOTA JAKARTA TIMUR",
+  "kab": "31.75",
+  "kec": "31.75.03",
+  "npsn": "20107136"
+ },
+ {
+  "input": "SDS Dua Harapan Jl. Tipar Timur Kec. Cilincing Kota Jakarta Utara (depan masjid)",
+  "kab": "31.72",
+  "kec": "31.72.04",
+  "npsn": "20105025"
+ },
+ {
+  "input": "Jl. Bahari V No. 56-57, Tanjung Priok, Jakarta Utara, D.K.I. Jakarta",
+  "kab": "31.72",
+  "kec": "31.72.02",
+  "npsn": "20105015"
+ },
+ {
+  "input": "SD SWASTA KARTIKA VIII-7 Jl. Lagoa Kanal Komp. TNI AD Kec. Tanjung Priok Kota Jakarta Utara (depan masjid)",
+  "kab": "31.72",
+  "kec": "31.72.02",
+  "npsn": "20105041"
+ },
+ {
   "input": "Jl. Riung Bakti 1, Kec. Gedbeage, Kota Bandung",
   "kab": "32.73",
   "kec": "32.73.27",
@@ -718,6 +2188,216 @@
   "kab": "32.11",
   "kec": "32.11.11",
   "npsn": "20208822"
+ },
+ {
+  "input": "Jl. Terusan Teuku Umar No. 87, Kec. Colbong, Kota Bandung",
+  "kab": "32.73",
+  "kec": "32.73.02",
+  "npsn": "20245589"
+ },
+ {
+  "input": "Kp. Situ Daun, Tenjolaya, Bogor, Jawa Barat",
+  "kab": "32.01",
+  "kec": "32.01.40",
+  "npsn": "20200708"
+ },
+ {
+  "input": "KP. CIBULU KEC. KARANGPAWITAN KAB. GARUT",
+  "kab": "32.05",
+  "kec": "32.05.02",
+  "npsn": "20225898"
+ },
+ {
+  "input": "Kp. Karyamandala, Kec. Salopa, Kab. Tasikmalaya, Jawa Barat",
+  "kab": "32.06",
+  "kec": "32.06.18",
+  "npsn": "20210167"
+ },
+ {
+  "input": "Kab. Garut, Kec. Sukawening, Kp. Tegal Awi",
+  "kab": "32.05",
+  "kec": "32.05.15",
+  "npsn": "20226949"
+ },
+ {
+  "input": "Kp. Pamorotan, Kec. Talegong, Kab. Garut, Jawa Barat",
+  "kab": "32.05",
+  "kec": "32.05.37",
+  "npsn": "20226955"
+ },
+ {
+  "input": "Kab. Bogor, Kec. Sukamakmur, Kp. Jawa",
+  "kab": "32.01",
+  "kec": "32.01.09",
+  "npsn": "20200756"
+ },
+ {
+  "input": "Kp. Cihareuday, Pakenjeng, Garut, Jawa Barat",
+  "kab": "32.05",
+  "kec": "32.05.33",
+  "npsn": "20226449"
+ },
+ {
+  "input": "DESA SUKARESIK KEC. SINDANGKASIH, Kec. Sindangkasih, Kab. Ciamis, Jawa Barat",
+  "kab": "32.07",
+  "kec": "32.07.31",
+  "npsn": "69727385"
+ },
+ {
+  "input": "Jl Margawati Kp.Sukanegla, Garut Kota, Garut, Jawa Barat",
+  "kab": "32.05",
+  "kec": "32.05.01",
+  "npsn": "20226981"
+ },
+ {
+  "input": "kp. bojong gede kec. leles kab. garut",
+  "kab": "32.05",
+  "kec": "32.05.09",
+  "npsn": "20226995"
+ },
+ {
+  "input": "JL. RAYA KERTAJATI - JATITUJUH KEC. KERTAJATI KAB. MAJALENGKA",
+  "kab": "32.10",
+  "kec": "32.10.14",
+  "npsn": "20263964"
+ },
+ {
+  "input": "Kab. Bogor, Kec. Parungpanjang, Kmp. Ciheulang RT 04/04",
+  "kab": "32.01",
+  "kec": "32.01.20",
+  "npsn": "20201823"
+ },
+ {
+  "input": "SDK PA VAN DER STEUR Jl. Raya Pasar Kecapi No. 26 Kec. Pondok Melati Kota Bekasi (depan masjid)",
+  "kab": "32.75",
+  "kec": "32.75.12",
+  "npsn": "20231604"
+ },
+ {
+  "input": "JL.IBNU SABIL KP.PANGKALAN RT 02/08 SUKAMEKAR SUKAWANGI, Kec. Sukwaangi, Kab. Bekasi",
+  "kab": "32.16",
+  "kec": "32.16.03",
+  "npsn": "20246383"
+ },
+ {
+  "input": "Kp. sirnajaya Rt.03 Rw.07, Arjasari, Bandung, Jawa Barat",
+  "kab": "32.04",
+  "kec": "32.04.16",
+  "npsn": "20206459"
+ },
+ {
+  "input": "JL. RAYA KH.NOER ALI JEMBATAN III JATIMULYA BEKASI, Tambun Selatan, Bekasi, Jawa Barat",
+  "kab": "32.16",
+  "kec": "32.16.06",
+  "npsn": "20252323"
+ },
+ {
+  "input": "JL. CARINGIN MUSTIKASARI, Kec. Mustiak Jaya, Kota Bekasi",
+  "kab": "32.75",
+  "kec": "32.75.11",
+  "npsn": "20231696"
+ },
+ {
+  "input": "kp.pamahan kec. jatiasih kota bekasi",
+  "kab": "32.75",
+  "kec": "32.75.09",
+  "npsn": "20222800"
+ },
+ {
+  "input": "SDIT Al Mukrom Jl. Ahmad Yani Gg. Periwatas No. 156 Kec. Tawang Kota Tasikmalaya (depan masjid)",
+  "kab": "32.78",
+  "kec": "32.78.03",
+  "npsn": "20254348"
+ },
+ {
+  "input": "jl. setiabudi no. 10 kec. kesambi kota cirebon",
+  "kab": "32.74",
+  "kec": "32.74.05",
+  "npsn": "60726457"
+ },
+ {
+  "input": "Kab. Purwakarta, Kec. Plered, Gg. Sakola",
+  "kab": "32.14",
+  "kec": "32.14.04",
+  "npsn": "20217208"
+ },
+ {
+  "input": "JL. SUKAMANAH PASEH KEC. PASEH KAB. BANDUNG",
+  "kab": "32.04",
+  "kec": "32.04.35",
+  "npsn": "20206491"
+ },
+ {
+  "input": "NYALINDUNG KEC. NYALINDUNG KEC. NYALINDUNG KAB. SUKABUMI",
+  "kab": "32.02",
+  "kec": "32.02.39",
+  "npsn": "20203093"
+ },
+ {
+  "input": "SD NEGERI SUKAMAJU Blok Sukamaju Kec. Batujajar Kab. Bandung Barat (depan masjid)",
+  "kab": "32.17",
+  "kec": "32.17.09",
+  "npsn": "20206485"
+ },
+ {
+  "input": "Jl Mt Haryono No. 71, Kec. Subang, Kab. Subang, Jawa Barat",
+  "kab": "32.13",
+  "kec": "32.13.03",
+  "npsn": "20232671"
+ },
+ {
+  "input": "SMK TAUFIQ MUBAROK Jl. Raya Sidaraja Dusun Pahing RT. 09 RW. 02 Kec. Ciawigebang Kab. Kuningan (depan masjid)",
+  "kab": "32.08",
+  "kec": "32.08.10",
+  "npsn": "20279826"
+ },
+ {
+  "input": "DUSUN TANJUNG MULYA KEC. CIKAUM KAB. SUBANG",
+  "kab": "32.13",
+  "kec": "32.13.22",
+  "npsn": "20232609"
+ },
+ {
+  "input": "Jalan Raya Cijelag RT 03 RW 03, Kec. Tomo, Kab. Sumedang, Jawa Barat",
+  "kab": "32.11",
+  "kec": "32.11.24",
+  "npsn": "20208601"
+ },
+ {
+  "input": "jl. gunungtanjung manonjaya kec. manonjaya kab. tasikmalaya",
+  "kab": "32.06",
+  "kec": "32.06.22",
+  "npsn": "20210801"
+ },
+ {
+  "input": "Kab. Karawang, Kec. Banyusari, Dusun Malebar II RT/RW 16/08",
+  "kab": "32.15",
+  "kec": "32.15.24",
+  "npsn": "20235992"
+ },
+ {
+  "input": "Kab. Cirebon, Kec. Talun, Jl. Kramat Talun",
+  "kab": "32.09",
+  "kec": "32.09.14",
+  "npsn": "20215144"
+ },
+ {
+  "input": "Kab. Sukabumi, Kec. Bojong Genteng, Kp. Bojongkopi",
+  "kab": "32.02",
+  "kec": "32.02.14",
+  "npsn": "20202844"
+ },
+ {
+  "input": "Jl. Guntur No. 180, Garut Kota, Garut, Jawa Barat",
+  "kab": "32.05",
+  "kec": "32.05.01",
+  "npsn": "20226213"
+ },
+ {
+  "input": "SD ISLAM AL AZHAR 26 CISOLOK Jl. Raya Cisolok, Km. 02 Kec. Cisolok Kab. Sukabumi (depan masjid)",
+  "kab": "32.02",
+  "kec": "32.02.05",
+  "npsn": "20202828"
  },
  {
   "input": "JL RAYA KARANGGAYAM KEC. KARANGGAYAM KAB. KEBUMEN",
@@ -810,6 +2490,216 @@
   "npsn": "20317343"
  },
  {
+  "input": "Kab. Semarang, Kec. Tengaran, Tegalrejo",
+  "kab": "33.22",
+  "kec": "33.22.02",
+  "npsn": "20320340"
+ },
+ {
+  "input": "Kab. Pemalang, Kec. Petarukan, Jl Proklamasi No. 1",
+  "kab": "33.27",
+  "kec": "33.27.10",
+  "npsn": "69775693"
+ },
+ {
+  "input": "SD NEGERI BENDUNGAN 5 NGADIREJO Kec. Kedawung Kab. Sragen (depan masjid)",
+  "kab": "33.14",
+  "kec": "33.14.04",
+  "npsn": "20313098"
+ },
+ {
+  "input": "Kab. Demak, Kec. Mranggen, JL. RAYA MRANGGEN NO. 89",
+  "kab": "33.21",
+  "kec": "33.21.01",
+  "npsn": "20319324"
+ },
+ {
+  "input": "Jl. Raya Wonosari Wedung Km. 06, Kec. Bonang, Kab. Demak, Jawa Tengah",
+  "kab": "33.21",
+  "kec": "33.21.12",
+  "npsn": "20319312"
+ },
+ {
+  "input": "JL. RAYA GANDRUNGMANGU, Kec. Gandrungmangu, Kab. Cilacap, Jawa Tengah",
+  "kab": "33.01",
+  "kec": "33.01.10",
+  "npsn": "20300622"
+ },
+ {
+  "input": "SD NEGERI KURIPAN KIDUL 02 Jl. Gerilya No.181 Kec. Kesugihan Kab. Cilacap (depan masjid)",
+  "kab": "33.01",
+  "kec": "33.01.02",
+  "npsn": "20300634"
+ },
+ {
+  "input": "kaliurang wetan wonorejo kec. karanganyar kab. kebumen",
+  "kab": "33.05",
+  "kec": "33.05.20",
+  "npsn": "20304937"
+ },
+ {
+  "input": "Kalisalak, Kec. Wadasilntang, Kab. Wonosobo",
+  "kab": "33.07",
+  "kec": "33.07.01",
+  "npsn": "20306586"
+ },
+ {
+  "input": "Waluyorejo, Puring, Kebumen, Kec. Puring, Kab. Kebumen, Jawa Tengah",
+  "kab": "33.05",
+  "kec": "33.05.03",
+  "npsn": "20304927"
+ },
+ {
+  "input": "SD N 3 KARANGANYAR Gg Sindoro No 26 Kec. Karanganyar Kab. Kebumen (depan masjid)",
+  "kab": "33.05",
+  "kec": "33.05.20",
+  "npsn": "20304917"
+ },
+ {
+  "input": "JL. COKROKEMBANG NO. 7 KEC. SEMARANG BARAT KOTA SEMARANG",
+  "kab": "33.74",
+  "kec": "33.74.13",
+  "npsn": "20329272"
+ },
+ {
+  "input": "DESA LUMPANG KEC. KARANGANYAR KAB. PURBALINGGA",
+  "kab": "33.03",
+  "kec": "33.03.11",
+  "npsn": "20303506"
+ },
+ {
+  "input": "SD NEGERI LAMPER LOR Jl. Cempedak Raya 6 A Kec. Semarang Selatan Kota Semarang (depan masjid)",
+  "kab": "33.74",
+  "kec": "33.74.07",
+  "npsn": "20329268"
+ },
+ {
+  "input": "SD N 1 PALUMBUNGAN Jalan Raya Desa Palumbungan Kec. Bobotsari Kab. Purbalingga (depan masjid)",
+  "kab": "33.03",
+  "kec": "33.03.09",
+  "npsn": "20303510"
+ },
+ {
+  "input": "Jln. Raya Karangjati, Kec. Tarub, Kab. Tegal, Jawa Tengah",
+  "kab": "33.28",
+  "kec": "33.28.14",
+  "npsn": "20325156"
+ },
+ {
+  "input": "Kab. Sukoharjo, Kec. Sukoharjo, Sukoharjo",
+  "kab": "33.11",
+  "kec": "33.11.04",
+  "npsn": "20310718"
+ },
+ {
+  "input": "SD NEGERI 1 KEMBANGAN Jl. Bisma Rt 004 / 005 Kec. Bukateja Kab. Purbalingga (depan masjid)",
+  "kab": "33.03",
+  "kec": "33.03.02",
+  "npsn": "20303526"
+ },
+ {
+  "input": "Jl. Lurah Tjasbi, Wonokerto, Pekalongan, Jawa Tengah",
+  "kab": "33.26",
+  "kec": "33.26.19",
+  "npsn": "20323258"
+ },
+ {
+  "input": "jl. puring 42 kec. kuwarasan kab. kebumen",
+  "kab": "33.05",
+  "kec": "33.05.16",
+  "npsn": "20304947"
+ },
+ {
+  "input": "JL. MR. SARTONO NO. 30, Kec. Banjrasari, Kota Surakarta",
+  "kab": "33.72",
+  "kec": "33.72.05",
+  "npsn": "20327971"
+ },
+ {
+  "input": "Kab. Banyumas, Kec. Pekuncen, Jln Pramuka No. 645",
+  "kab": "33.02",
+  "kec": "33.02.16",
+  "npsn": "20302098"
+ },
+ {
+  "input": "Jl. Desa Sigerung, Kec. Sragi, Kab. Pekalongan",
+  "kab": "33.26",
+  "kec": "33.26.10",
+  "npsn": "20323242"
+ },
+ {
+  "input": "jl. sekolahan 01 kec. kalibagor kab. banyumas",
+  "kab": "33.02",
+  "kec": "33.02.10",
+  "npsn": "20302062"
+ },
+ {
+  "input": "Jetis Rt 3 Rw 3, Mojolaban, Sukoharjo, Jawa Tengah",
+  "kab": "33.11",
+  "kec": "33.11.08",
+  "npsn": "20330801"
+ },
+ {
+  "input": "Jl. Sutaraga No.4, Karangreja, Purbalingga, Jawa Tengah",
+  "kab": "33.03",
+  "kec": "33.03.10",
+  "npsn": "20303566"
+ },
+ {
+  "input": "SD NEGERI KEPANDEAN 02 Jl. Raya Kepandean Kec. Dukuhturi Kab. Tegal (depan masjid)",
+  "kab": "33.28",
+  "kec": "33.28.13",
+  "npsn": "20325124"
+ },
+ {
+  "input": "Kab. Purbalingga, Kec. Kaligondang, Desa Penaruban Rt 01 Rw 09",
+  "kab": "33.03",
+  "kec": "33.03.04",
+  "npsn": "20303574"
+ },
+ {
+  "input": "Kertaharja, Kec. Pagebrarang, Kab. Tegal",
+  "kab": "33.28",
+  "kec": "33.28.05",
+  "npsn": "20325136"
+ },
+ {
+  "input": "JL. YOSODIPURO NO. 95, Kec. Banjarsari, Kota Surakarta, Jawa Tengah",
+  "kab": "33.72",
+  "kec": "33.72.05",
+  "npsn": "20327981"
+ },
+ {
+  "input": "Dsn Glonggong Rt 01/rw 03, Toroh, Grobogan, Jawa Tengah",
+  "kab": "33.15",
+  "kec": "33.15.04",
+  "npsn": "20313722"
+ },
+ {
+  "input": "JL. KARANGGEDE - SOLO KEC. ANDONG KAB. BOYOLALI",
+  "kab": "33.09",
+  "kec": "33.09.16",
+  "npsn": "20308452"
+ },
+ {
+  "input": "JL. RAYA NOGOSARI, Kec. Nogsoari, Kab. Boyolali",
+  "kab": "33.09",
+  "kec": "33.09.12",
+  "npsn": "20308468"
+ },
+ {
+  "input": "Dukuh Garung, Kec. Watuukmpul, Kab. Pemalang",
+  "kab": "33.27",
+  "kec": "33.27.04",
+  "npsn": "20324792"
+ },
+ {
+  "input": "SD NEGERI 4 GUMELEM KULON Gumelem Kulon Kec. Susukan Kab. Banjarnegara (depan masjid)",
+  "kab": "33.04",
+  "kec": "33.04.01",
+  "npsn": "20304099"
+ },
+ {
   "input": "Wuluh, Botodayaan, Rongkop, Gunungkidul, Rongkop, Gunung Kidul, D.I. Yogyakarta",
   "kab": "34.03",
   "kec": "34.03.11",
@@ -898,6 +2788,216 @@
   "kab": "34.02",
   "kec": "34.02.11",
   "npsn": "20409869"
+ },
+ {
+  "input": "Sidowayah, Sentolo, Kulon Progo, D.I. Yogyakarta",
+  "kab": "34.01",
+  "kec": "34.01.06",
+  "npsn": "20402849"
+ },
+ {
+  "input": "Ngawis, Karangmojo, Gunungkidul, Karangmojo, Gunung Kidul, D.I. Yogyakarta",
+  "kab": "34.03",
+  "kec": "34.03.09",
+  "npsn": "20401968"
+ },
+ {
+  "input": "sumberjo ngawu playen gunungkidul kec. playen kab. gunung kidul",
+  "kab": "34.03",
+  "kec": "34.03.03",
+  "npsn": "20401912"
+ },
+ {
+  "input": "Nogosaren, Kec. Gapming, Kab. Sleman",
+  "kab": "34.04",
+  "kec": "34.04.01",
+  "npsn": "20400935"
+ },
+ {
+  "input": "Kab. Sleman, Kec. Sleman, Ngemplak",
+  "kab": "34.04",
+  "kec": "34.04.13",
+  "npsn": "20400945"
+ },
+ {
+  "input": "JL. KAWIJO 11, PENGASIH, KULON PROGO KEC. PENGASIH KAB. KULON PROGO",
+  "kab": "34.01",
+  "kec": "34.01.07",
+  "npsn": "20402788"
+ },
+ {
+  "input": "Bumirejo, Kec. Lednah, Kab. Kulon Progo",
+  "kab": "34.01",
+  "kec": "34.01.05",
+  "npsn": "20402740"
+ },
+ {
+  "input": "Worawari, Kec. Setnolo, Kab. Kulon Progo",
+  "kab": "34.01",
+  "kec": "34.01.06",
+  "npsn": "20402856"
+ },
+ {
+  "input": "PEDUKUHAN VII, Kec. Panjatan, Kab. Kulon Progo, D.I. Yogyakarta",
+  "kab": "34.01",
+  "kec": "34.01.03",
+  "npsn": "20403042"
+ },
+ {
+  "input": "SD NEGERI KRANGGAN Kranggan Kec. Galur Kab. Kulon Progo (depan masjid)",
+  "kab": "34.01",
+  "kec": "34.01.04",
+  "npsn": "20403054"
+ },
+ {
+  "input": "Panjatan, Kec. Patuk, Kab. Gunung Kidul, D.I. Yogyakarta",
+  "kab": "34.03",
+  "kec": "34.03.04",
+  "npsn": "20401913"
+ },
+ {
+  "input": "KARANGTENGAH NOGOTIRTO GAMPING SLEMAN, Gamping, Sleman, D.I. Yogyakarta",
+  "kab": "34.04",
+  "kec": "34.04.01",
+  "npsn": "20400934"
+ },
+ {
+  "input": "SD NEGERI SENDANGADI I JLN. MAGELANG KM 7,5 MLATI BENINGAN Kec. Mlati Kab. Sleman (depan masjid)",
+  "kab": "34.04",
+  "kec": "34.04.06",
+  "npsn": "20400958"
+ },
+ {
+  "input": "Kab. Kulon Progo, Kec. Kokap, Kalirejo",
+  "kab": "34.01",
+  "kec": "34.01.08",
+  "npsn": "20402741"
+ },
+ {
+  "input": "Kab. Kulon Progo, Kec. Galur, Wonopeti",
+  "kab": "34.01",
+  "kec": "34.01.04",
+  "npsn": "20402857"
+ },
+ {
+  "input": "HARGOREJO KEC. KOKAP KAB. KULON PROGO",
+  "kab": "34.01",
+  "kec": "34.01.08",
+  "npsn": "20402739"
+ },
+ {
+  "input": "Wirokerten, Kec. Banguntapan, Kab. Bantul, D.I. Yogyakarta",
+  "kab": "34.02",
+  "kec": "34.02.12",
+  "npsn": "20400438"
+ },
+ {
+  "input": "Kab. Kulon Progo, Kec. Wates, Jl. Sugiman No. 1 Wates",
+  "kab": "34.01",
+  "kec": "34.01.02",
+  "npsn": "20402847"
+ },
+ {
+  "input": "Barongan, Kec. Tepmel, Kab. Sleman",
+  "kab": "34.04",
+  "kec": "34.04.14",
+  "npsn": "20401424"
+ },
+ {
+  "input": "KRADENAN KEC. SENTOLO KAB. KULON PROGO",
+  "kab": "34.01",
+  "kec": "34.01.06",
+  "npsn": "20403053"
+ },
+ {
+  "input": "Tegalturi, Kec. Mlati, Kab. Sleman",
+  "kab": "34.04",
+  "kec": "34.04.06",
+  "npsn": "20400957"
+ },
+ {
+  "input": "dukuh sidomulyo pengasih kec. pengasih kab. kulon progo",
+  "kab": "34.01",
+  "kec": "34.01.07",
+  "npsn": "20402742"
+ },
+ {
+  "input": "Ngeplang, Kec. Setnolo, Kab. Kulon Progo",
+  "kab": "34.01",
+  "kec": "34.01.06",
+  "npsn": "20402738"
+ },
+ {
+  "input": "Kledokan, Kec. Depok, Kab. Sleman, D.I. Yogyakarta",
+  "kab": "34.04",
+  "kec": "34.04.07",
+  "npsn": "20401425"
+ },
+ {
+  "input": "Jl. Veteran No. 108, Yogyakarta, Umbulharjo, Yogyakarta, D.I. Yogyakarta",
+  "kab": "34.71",
+  "kec": "34.71.13",
+  "npsn": "20409865"
+ },
+ {
+  "input": "karangsari wetan kec. banguntapan kab. bantul",
+  "kab": "34.02",
+  "kec": "34.02.12",
+  "npsn": "20409879"
+ },
+ {
+  "input": "Kaligondang, Temon, Kulon Progo, D.I. Yogyakarta",
+  "kab": "34.01",
+  "kec": "34.01.01",
+  "npsn": "20402851"
+ },
+ {
+  "input": "Klegen Pengasih, Pengasih, Kulon Progo, D.I. Yogyakarta",
+  "kab": "34.01",
+  "kec": "34.01.07",
+  "npsn": "20403051"
+ },
+ {
+  "input": "Nyamplung, Kec. Gapming, Kab. Sleman",
+  "kab": "34.04",
+  "kec": "34.04.01",
+  "npsn": "20400941"
+ },
+ {
+  "input": "PANGGANG KEC. SEDAYU KAB. BANTUL",
+  "kab": "34.02",
+  "kec": "34.02.17",
+  "npsn": "20409866"
+ },
+ {
+  "input": "Kab. Kulon Progo, Kec. Temon, JL. RAYA WATES PURWOREJO",
+  "kab": "34.01",
+  "kec": "34.01.01",
+  "npsn": "20402784"
+ },
+ {
+  "input": "Jln.Purworejo KM 7, Kec. Wates, Kab. Kulon Progo, D.I. Yogyakarta",
+  "kab": "34.01",
+  "kec": "34.01.02",
+  "npsn": "20402744"
+ },
+ {
+  "input": "Kab. Kulon Progo, Kec. Kokap, Sekendal",
+  "kab": "34.01",
+  "kec": "34.01.08",
+  "npsn": "20402768"
+ },
+ {
+  "input": "tlogolelo hargomulyo kec. kokap kab. kulon progo",
+  "kab": "34.01",
+  "kec": "34.01.08",
+  "npsn": "20402852"
+ },
+ {
+  "input": "kepundung kec. girimulyo kab. kulon progo",
+  "kab": "34.01",
+  "kec": "34.01.09",
+  "npsn": "20403050"
  },
  {
   "input": "jalan ki ageng ratmojo kec. sawoo kab. ponorogo",
@@ -990,6 +3090,216 @@
   "npsn": "20527373"
  },
  {
+  "input": "Jl. Raya Wonotirto, Kec. Wontoirto, Kab. Blitar",
+  "kab": "35.05",
+  "kec": "35.05.08",
+  "npsn": "20514388"
+ },
+ {
+  "input": "SD NEGERI KEDUNGREJO Kedungrejo Kec. Winongan Kab. Pasuruan (depan masjid)",
+  "kab": "35.14",
+  "kec": "35.14.19",
+  "npsn": "20519760"
+ },
+ {
+  "input": "Jln. Kapten Tendean No.44, Taman, Madiun, Jawa Timur",
+  "kab": "35.77",
+  "kec": "35.77.03",
+  "npsn": "20534268"
+ },
+ {
+  "input": "SMKS AL AMIN NGETOS Jl. Padasmalang, Dsn. Manikan Kec. Ngetos Kab. Nganjuk (depan masjid)",
+  "kab": "35.18",
+  "kec": "35.18.02",
+  "npsn": "69727391"
+ },
+ {
+  "input": "Jl Abadi 182 Nglegok, Kec. Nglegok, Kab. Blitar, Jawa Timur",
+  "kab": "35.05",
+  "kec": "35.05.09",
+  "npsn": "20514336"
+ },
+ {
+  "input": "SMKS WIGHNESWARA WLINGI JL. RAYA TANGKIL WLINGI Kec. Wlingi Kab. Blitar (depan masjid)",
+  "kab": "35.05",
+  "kec": "35.05.17",
+  "npsn": "20514340"
+ },
+ {
+  "input": "JL. POND-PEST DARUL ULUM KEC. GANDING KAB. SUMENEP",
+  "kab": "35.29",
+  "kec": "35.29.10",
+  "npsn": "20583922"
+ },
+ {
+  "input": "Jl. Singajaya No. 1, Kec. Talun, Kab. Blitar",
+  "kab": "35.05",
+  "kec": "35.05.14",
+  "npsn": "20514356"
+ },
+ {
+  "input": "Jl. Ikan Gurami, Lowokwaru, Malang, Jawa Timur",
+  "kab": "35.73",
+  "kec": "35.73.05",
+  "npsn": "60726487"
+ },
+ {
+  "input": "SD N DUKUH KUPANG VII568 Jl. Dukuh Kupang XI No. 31 Kec. Dukuh Pakis Kota Surabaya (depan masjid)",
+  "kab": "35.78",
+  "kec": "35.78.21",
+  "npsn": "20532910"
+ },
+ {
+  "input": "SD NEGERI GELANG I Jl Amd Manunggal 3 Kec. Tulangan Kab. Sidoarjo (depan masjid)",
+  "kab": "35.15",
+  "kec": "35.15.09",
+  "npsn": "20502208"
+ },
+ {
+  "input": "Jl.Kyai Tambak Deres No.293, Bulak, Surabaya, Jawa Timur",
+  "kab": "35.78",
+  "kec": "35.78.29",
+  "npsn": "69906067"
+ },
+ {
+  "input": "Kab. Probolinggo, Kec. Sumberasih, JL. SINGO WONGSO",
+  "kab": "35.13",
+  "kec": "35.13.21",
+  "npsn": "20577388"
+ },
+ {
+  "input": "Jl. Imam Bonjol 02, Sananwetan, Blitar, Jawa Timur",
+  "kab": "35.72",
+  "kec": "35.72.03",
+  "npsn": "20535101"
+ },
+ {
+  "input": "SMP ISLAM IRTIQOIYAH JL. BANI QOMARIZZAMAN Kec. Krejengan Kab. Probolinggo (depan masjid)",
+  "kab": "35.13",
+  "kec": "35.13.15",
+  "npsn": "20546793"
+ },
+ {
+  "input": "Jl. Johar RT 01 RW 07 Sumberkunci, Ngajum, Malang, Jawa Timur",
+  "kab": "35.07",
+  "kec": "35.07.20",
+  "npsn": "20518660"
+ },
+ {
+  "input": "jl.slamet riyadi kec. kanigaran kota probolinggo",
+  "kab": "35.74",
+  "kec": "35.74.04",
+  "npsn": "20536281"
+ },
+ {
+  "input": "jl. imam bonjol no. 02 kec. paron kab. ngawi",
+  "kab": "35.21",
+  "kec": "35.21.10",
+  "npsn": "20508730"
+ },
+ {
+  "input": "DUSUN LABUHAN TIMUR, Kec. Srseeh, Kab. Sampang",
+  "kab": "35.27",
+  "kec": "35.27.01",
+  "npsn": "20528329"
+ },
+ {
+  "input": "Jl. Raya Penarukan, Kepanjen, Malang, Jawa Timur",
+  "kab": "35.07",
+  "kec": "35.07.13",
+  "npsn": "20565330"
+ },
+ {
+  "input": "Jl, Raya Kendit No. 318, Kec. Kendit, Kab. Situbondo, Jawa Timur",
+  "kab": "35.12",
+  "kec": "35.12.05",
+  "npsn": "20522470"
+ },
+ {
+  "input": "SD AL HIDAYAH Jl Letjen Suprapto VI/85b Kec. Sumbersari Kab. Jember (depan masjid)",
+  "kab": "35.09",
+  "kec": "35.09.21",
+  "npsn": "20574041"
+ },
+ {
+  "input": "Kab. Sampang, Kec. Ketapang, Bira Barat",
+  "kab": "35.27",
+  "kec": "35.27.12",
+  "npsn": "20528399"
+ },
+ {
+  "input": "SMP ISLAM PLUS NURUL HIKMAH Jln. Kanjeng Jimat RT. 06 Rejowinangun Kec. Trenggalek Kab. Trenggalek (depan masjid)",
+  "kab": "35.03",
+  "kec": "35.03.11",
+  "npsn": "20566595"
+ },
+ {
+  "input": "Kab. Bangkalan, Kec. Kamal, Jl. Raya Pendabah Atas",
+  "kab": "35.26",
+  "kec": "35.26.04",
+  "npsn": "20531287"
+ },
+ {
+  "input": "Jalan Raya Perreng No. 2, Kec. Burneh, Kab. Bangkalan, Jawa Timur",
+  "kab": "35.26",
+  "kec": "35.26.03",
+  "npsn": "20531297"
+ },
+ {
+  "input": "Widorokandang, Kec. Sidorejo, Kab. Magetan, Jawa Timur",
+  "kab": "35.20",
+  "kec": "35.20.18",
+  "npsn": "20509433"
+ },
+ {
+  "input": "SD NEGERI KALIMANIS 04 Jl. HV Worang No. 09 Kec. Doko Kab. Blitar (depan masjid)",
+  "kab": "35.05",
+  "kec": "35.05.18",
+  "npsn": "20514926"
+ },
+ {
+  "input": "DESA TUNGGUR KEC. LEMBEYAN KAB. MAGETAN",
+  "kab": "35.20",
+  "kec": "35.20.03",
+  "npsn": "20509423"
+ },
+ {
+  "input": "Jl PTPN XII Perkebunan Kalisepanjang, Glenmore, Banyuwangi, Jawa Timur",
+  "kab": "35.10",
+  "kec": "35.10.10",
+  "npsn": "20525477"
+ },
+ {
+  "input": "SD NEGERI KARANGBENDO 02 Karangbendo Rt.02 Rw.11 Kec. Ponggok Kab. Blitar (depan masjid)",
+  "kab": "35.05",
+  "kec": "35.05.06",
+  "npsn": "20514938"
+ },
+ {
+  "input": "JL. SIWALANPANJI, Buduran, Sidoarjo, Jawa Timur",
+  "kab": "35.15",
+  "kec": "35.15.15",
+  "npsn": "20501717"
+ },
+ {
+  "input": "Desa Sukodadi, Kec. Paiton, Kab. Probolinggo, Jawa Timur",
+  "kab": "35.13",
+  "kec": "35.13.12",
+  "npsn": "20547620"
+ },
+ {
+  "input": "Kota Surabaya, Kec. Lakarsantri, JL. LIDAH KULON LAKARSANTRI",
+  "kab": "35.78",
+  "kec": "35.78.18",
+  "npsn": "20532246"
+ },
+ {
+  "input": "JL. WIJAYAKUSUMA 48, Kec. Genteng, Kota Surabaya, Jawa Timur",
+  "kab": "35.78",
+  "kec": "35.78.07",
+  "npsn": "20532230"
+ },
+ {
   "input": "SMP NEGERI 3 CIKEUSAL Jl. Mongpok Ds. Mongpok Kec. Cikeusal Kec. Cikeusal Kab. Serang (depan masjid)",
   "kab": "36.04",
   "kec": "36.04.23",
@@ -1078,6 +3388,216 @@
   "kab": "36.71",
   "kec": "36.71.02",
   "npsn": "20607185"
+ },
+ {
+  "input": "Kab. Serang, Kec. Bandung, Kp. Pakishaji",
+  "kab": "36.04",
+  "kec": "36.04.34",
+  "npsn": "20605027"
+ },
+ {
+  "input": "LINGK. UNYUR RT 04 RW 01, Kec. Serang, Kota Serang, Banten",
+  "kab": "36.73",
+  "kec": "36.73.01",
+  "npsn": "20605037"
+ },
+ {
+  "input": "JL. RAYA PANDEGLANG KM 14 KEC. BAROS KAB. SERANG",
+  "kab": "36.04",
+  "kec": "36.04.22",
+  "npsn": "20605097"
+ },
+ {
+  "input": "Kp. Tanagara, Kec. Cadasari, Kab. Pandeglang, Banten",
+  "kab": "36.01",
+  "kec": "36.01.22",
+  "npsn": "20600394"
+ },
+ {
+  "input": "jl cibodas raya no 1 tanggerang kec. karawaci kota tangerang",
+  "kab": "36.71",
+  "kec": "36.71.07",
+  "npsn": "20607145"
+ },
+ {
+  "input": "Kp. Bonjong, Kec. Krnojo, Kab. Tangerang",
+  "kab": "36.03",
+  "kec": "36.03.07",
+  "npsn": "20604593"
+ },
+ {
+  "input": "Kp. Sarakan Rt.03/04 Desa Sukasari Kec. Rajeg Kab. Tangerang-Banten, Rajeg, Tangerang, Banten",
+  "kab": "36.03",
+  "kec": "36.03.11",
+  "npsn": "20622185"
+ },
+ {
+  "input": "KP. KADUBITUNG KEC. MENES KAB. PANDEGLANG",
+  "kab": "36.01",
+  "kec": "36.01.13",
+  "npsn": "20601134"
+ },
+ {
+  "input": "Jl. Saketi-Malingping km.09 Kp. Manglid, Kec. Boojng, Kab. Pandeglang",
+  "kab": "36.01",
+  "kec": "36.01.10",
+  "npsn": "20601122"
+ },
+ {
+  "input": "SD IT BANI ROSYIDIN KP. SOGE KARYA BAKTI Kec. Panimbang Kab. Pandeglang (depan masjid)",
+  "kab": "36.01",
+  "kec": "36.01.06",
+  "npsn": "69799891"
+ },
+ {
+  "input": "jl. madani no. x sambimanis kec. citangkil kec. citangkil kota cilegon",
+  "kab": "36.72",
+  "kec": "36.72.08",
+  "npsn": "20615879"
+ },
+ {
+  "input": "Jln. Raya Tanjung Pasir, Kec. Teluk naga, Kab. Tangerang, Banten",
+  "kab": "36.03",
+  "kec": "36.03.13",
+  "npsn": "20602686"
+ },
+ {
+  "input": "SMK AGATHOS Villa Grand Tomang 2 Cluster Venice Blok B1 No 12 -17 Kota Tangerang Kec. Periuk Kota Tangerang (depan masjid)",
+  "kab": "36.71",
+  "kec": "36.71.08",
+  "npsn": "69943399"
+ },
+ {
+  "input": "Jl. Sempureun Rt.04 Rw.01, Kec. Maja, Kab. Lebak, Banten",
+  "kab": "36.02",
+  "kec": "36.02.13",
+  "npsn": "20601942"
+ },
+ {
+  "input": "Jl. Raya Saketi Km. 1 No. 17, Kec. Malignping, Kab. Lebak",
+  "kab": "36.02",
+  "kec": "36.02.01",
+  "npsn": "20601894"
+ },
+ {
+  "input": "KP. LALEGON KEC. CURUG KOTA SERANG",
+  "kab": "36.73",
+  "kec": "36.73.04",
+  "npsn": "20605993"
+ },
+ {
+  "input": "Jl. Batutulis Cidanghyang, Kec. Munjul, Kab. Pandeglang, Banten",
+  "kab": "36.01",
+  "kec": "36.01.08",
+  "npsn": "20600539"
+ },
+ {
+  "input": "Kab. Serang, Kec. Bandung, Kp Kandangsapi",
+  "kab": "36.04",
+  "kec": "36.04.34",
+  "npsn": "20605943"
+ },
+ {
+  "input": "KP. BABAKAN KIARA KEC. CIGEULIS KAB. PANDEGLANG",
+  "kab": "36.01",
+  "kec": "36.01.05",
+  "npsn": "20600501"
+ },
+ {
+  "input": "kp. guha kec. rajeg kab. tangerang",
+  "kab": "36.03",
+  "kec": "36.03.11",
+  "npsn": "20602859"
+ },
+ {
+  "input": "Jl. Raya Kresek, Kresek, Tangerang, Banten",
+  "kab": "36.03",
+  "kec": "36.03.06",
+  "npsn": "20602765"
+ },
+ {
+  "input": "KP. PANDAT 01/02 KEC. MANDALAWANGI KAB. PANDEGLANG",
+  "kab": "36.01",
+  "kec": "36.01.17",
+  "npsn": "69942135"
+ },
+ {
+  "input": "Jl. Modern - Serdang Km. 5, Bandung, Serang, Banten",
+  "kab": "36.04",
+  "kec": "36.04.34",
+  "npsn": "20605048"
+ },
+ {
+  "input": "Jl. Dewi Sartika No. 3, Jombang, Cilegon, Banten",
+  "kab": "36.72",
+  "kec": "36.72.05",
+  "npsn": "20606428"
+ },
+ {
+  "input": "Kab. Serang, Kec. Kragilan, Jl. Inpres Rt 02/01",
+  "kab": "36.04",
+  "kec": "36.04.11",
+  "npsn": "20605056"
+ },
+ {
+  "input": "Jl. Merdeka Pabuaran Indah, Karawaci, Tangerang, Banten",
+  "kab": "36.71",
+  "kec": "36.71.07",
+  "npsn": "20607184"
+ },
+ {
+  "input": "SD NEGERI PAGERAGUNG Kp Simangu Cilik Kel. Pager Agung Kec. Walantaka Kota Serang Kec. Walantaka Kota Serang (depan masjid)",
+  "kab": "36.73",
+  "kec": "36.73.03",
+  "npsn": "20605024"
+ },
+ {
+  "input": "Kp. Lembur Asem, Pabuaran, Serang, Banten",
+  "kab": "36.04",
+  "kec": "36.04.28",
+  "npsn": "20605036"
+ },
+ {
+  "input": "Kab. Serang, Kec. Waringinkurung, JL. KOMP. TAMAN KRAKATAU BLOK B 8",
+  "kab": "36.04",
+  "kec": "36.04.06",
+  "npsn": "20605096"
+ },
+ {
+  "input": "Jl. Honoris Raya Blok J 10, Tangerang, Tangerang, Banten",
+  "kab": "36.71",
+  "kec": "36.71.01",
+  "npsn": "20607144"
+ },
+ {
+  "input": "Kab. Tangerang, Kec. Kosambi, Kp. Blimbing",
+  "kab": "36.03",
+  "kec": "36.03.14",
+  "npsn": "20604588"
+ },
+ {
+  "input": "Kp. Manungtung, Kec. Menes, Kab. Pandeglang, Banten",
+  "kab": "36.01",
+  "kec": "36.01.13",
+  "npsn": "20601135"
+ },
+ {
+  "input": "SD N CURUG 01 Kp Curug Kec. Cibaliung Kab. Pandeglang (depan masjid)",
+  "kab": "36.01",
+  "kec": "36.01.03",
+  "npsn": "20601121"
+ },
+ {
+  "input": "Jl. Raya Cikeusik Km 14 kmp. Muaradua, Kec. Cikuesik, Kab. Pandeglang",
+  "kab": "36.01",
+  "kec": "36.01.04",
+  "npsn": "20601145"
+ },
+ {
+  "input": "jl.desa sukaraja kec. warunggunung kab. lebak",
+  "kab": "36.02",
+  "kec": "36.02.15",
+  "npsn": "20607860"
  },
  {
   "input": "JLN. PURA DUKUH SARI , KAMPIAL ,BENOA KEC. KUTA SELATAN KAB. BADUNG",
@@ -1170,6 +3690,216 @@
   "npsn": "50103648"
  },
  {
+  "input": "semarapura kec. klungkung kab. klungkung",
+  "kab": "51.05",
+  "kec": "51.05.03",
+  "npsn": "50102355"
+ },
+ {
+  "input": "DUSUN BAJING KEC. KLUNGKUNG KAB. KLUNGKUNG",
+  "kab": "51.05",
+  "kec": "51.05.03",
+  "npsn": "50102325"
+ },
+ {
+  "input": "Jln.tunjung Tutur No 11 Peguyangan Kaja, Denpasar Utara, Denpasar, Bali",
+  "kab": "51.71",
+  "kec": "51.71.04",
+  "npsn": "50103188"
+ },
+ {
+  "input": "SMP NEGERI 6 NEGARA Jl. Awen Kec. Negara Kab. Jembrana (depan masjid)",
+  "kab": "51.01",
+  "kec": "51.01.01",
+  "npsn": "50105436"
+ },
+ {
+  "input": "JALAN GUNUNG AGUNG NO.77, Tabanan, Tabanan, Bali",
+  "kab": "51.02",
+  "kec": "51.02.05",
+  "npsn": "50105440"
+ },
+ {
+  "input": "SD NEGERI 8 KESIMAN Jln.sedap Malam Kesiman Kec. Denpasar Timur Kota Denpasar (depan masjid)",
+  "kab": "51.71",
+  "kec": "51.71.02",
+  "npsn": "50103108"
+ },
+ {
+  "input": "Jl. Cokroaminoto Gg. Angsoka, Denpasar Utara, Denpasar, Bali",
+  "kab": "51.71",
+  "kec": "51.71.04",
+  "npsn": "50103136"
+ },
+ {
+  "input": "Ban Kubu Karangasem, Kec. Kubu, Kab. Karang Asem",
+  "kab": "51.07",
+  "kec": "51.07.08",
+  "npsn": "50102813"
+ },
+ {
+  "input": "JL. RAYA PAYANGAN GIANYAR, Kec. Payangan, Kab. Gianyar, Bali",
+  "kab": "51.04",
+  "kec": "51.04.07",
+  "npsn": "50102080"
+ },
+ {
+  "input": "Br. Wijaya Kusuma, Kec. Kuta Selatan, Kab. Badung, Bali",
+  "kab": "51.03",
+  "kec": "51.03.05",
+  "npsn": "50101541"
+ },
+ {
+  "input": "Banjar Kaler, Manggis, Karang Asem, Bali",
+  "kab": "51.07",
+  "kec": "51.07.03",
+  "npsn": "50102936"
+ },
+ {
+  "input": "jalan gunung sari kec. karangasem kab. karang asem",
+  "kab": "51.07",
+  "kec": "51.07.04",
+  "npsn": "50102940"
+ },
+ {
+  "input": "SD NEGERI 3 DALUNG Jl Gst Ngurah Gentuh Kec. Kuta Utara Kab. Badung (depan masjid)",
+  "kab": "51.03",
+  "kec": "51.03.06",
+  "npsn": "50101895"
+ },
+ {
+  "input": "JLN.SEKAR SARI DENPASAR KEC. DENPASAR TIMUR KOTA DENPASAR",
+  "kab": "51.71",
+  "kec": "51.71.02",
+  "npsn": "50103649"
+ },
+ {
+  "input": "JL. PASIR PUTIH NO. 3 KEC. NUSAPENIDA KAB. KLUNGKUNG",
+  "kab": "51.05",
+  "kec": "51.05.01",
+  "npsn": "50102354"
+ },
+ {
+  "input": "Banjar Caruban, Kec. Nusaepnida, Kab. Klungkung",
+  "kab": "51.05",
+  "kec": "51.05.01",
+  "npsn": "50102326"
+ },
+ {
+  "input": "jl. sandat no. 5 kec. denpasar utara kota denpasar",
+  "kab": "51.71",
+  "kec": "51.71.04",
+  "npsn": "50103187"
+ },
+ {
+  "input": "Jl. Kusuma Bangsa II/25 Denpasar, Kec. Denpasra Utara, Kota Denpasar",
+  "kab": "51.71",
+  "kec": "51.71.04",
+  "npsn": "50105455"
+ },
+ {
+  "input": "JL. GUNUNG AGUNG KEC. DENPASAR UTARA KOTA DENPASAR",
+  "kab": "51.71",
+  "kec": "51.71.04",
+  "npsn": "50103137"
+ },
+ {
+  "input": "Jl. Raya Selumbung Manggis, Kec. Manggis, Kab. Karang Asem, Bali",
+  "kab": "51.07",
+  "kec": "51.07.03",
+  "npsn": "50102810"
+ },
+ {
+  "input": "JLN. SERMA MADE PIL NO 35 DENPASAR KEC. DENPASAR BARAT KOTA DENPASAR",
+  "kab": "51.71",
+  "kec": "51.71.03",
+  "npsn": "50103064"
+ },
+ {
+  "input": "SD NEGERI 1 BUDAKELING Budakeling Kec. Bebandem Kab. Karang Asem (depan masjid)",
+  "kab": "51.07",
+  "kec": "51.07.06",
+  "npsn": "50102939"
+ },
+ {
+  "input": "JL.BUKIT LEMPUYANG, Karangasem, Karang Asem, Bali",
+  "kab": "51.07",
+  "kec": "51.07.04",
+  "npsn": "50102941"
+ },
+ {
+  "input": "Br Seseh, Kec. Mengwi, Kab. Badung, Bali",
+  "kab": "51.03",
+  "kec": "51.03.02",
+  "npsn": "50101894"
+ },
+ {
+  "input": "Jalan Warapsari, Kec. Klungkung, Kab. Klungkung, Bali",
+  "kab": "51.05",
+  "kec": "51.05.03",
+  "npsn": "50102357"
+ },
+ {
+  "input": "SD NEGERI 3 TAKMUNG Dusun Losan Kec. Banjarangkan Kab. Klungkung (depan masjid)",
+  "kab": "51.05",
+  "kec": "51.05.02",
+  "npsn": "50102327"
+ },
+ {
+  "input": "Jl. Flamboyan No. 57, Klungkung, Klungkung, Bali",
+  "kab": "51.05",
+  "kec": "51.05.03",
+  "npsn": "50102337"
+ },
+ {
+  "input": "Jl.Raya Sesetan No. 62, Denpasar Selatan, Denpasar, Bali",
+  "kab": "51.71",
+  "kec": "51.71.01",
+  "npsn": "50103186"
+ },
+ {
+  "input": "Jl. Ginung Rinjani, Kec. Denpasar Barat, Kota Denpasar, Bali",
+  "kab": "51.71",
+  "kec": "51.71.03",
+  "npsn": "50103134"
+ },
+ {
+  "input": "pempatan rendang karangasem kec. rendang kab. karang asem",
+  "kab": "51.07",
+  "kec": "51.07.01",
+  "npsn": "50102811"
+ },
+ {
+  "input": "JL. PUCAK TEGEH MANUKAYA, TAMPAK SIRING, Kec. Tampa ksiring, Kab. Gianyar",
+  "kab": "51.04",
+  "kec": "51.04.04",
+  "npsn": "50102082"
+ },
+ {
+  "input": "kerta winangun ii / 5 denpasar kec. denpasar selatan kota denpasar",
+  "kab": "51.71",
+  "kec": "51.71.01",
+  "npsn": "50103065"
+ },
+ {
+  "input": "Bhuana Giri, Kec. Bebandem, Kab. Karang Asem, Bali",
+  "kab": "51.07",
+  "kec": "51.07.06",
+  "npsn": "50102938"
+ },
+ {
+  "input": "SD NEGERI 1 BUNGAYA Br. Dinas Beji Kec. Bebandem Kab. Karang Asem (depan masjid)",
+  "kab": "51.07",
+  "kec": "51.07.06",
+  "npsn": "50102942"
+ },
+ {
+  "input": "Karangasem, Karangasem, Karang Asem, Bali",
+  "kab": "51.07",
+  "kec": "51.07.04",
+  "npsn": "50103663"
+ },
+ {
   "input": "dusun sekokok kec. utan kab. sumbawa",
   "kab": "52.04",
   "kec": "52.04.06",
@@ -1198,6 +3928,78 @@
   "kab": "52.01",
   "kec": "52.01.14",
   "npsn": "50200319"
+ },
+ {
+  "input": "SLB AZAHRA Jalan Padat Karya Kec. Kempo Kab. Dompu (depan masjid)",
+  "kab": "52.05",
+  "kec": "52.05.02",
+  "npsn": "50220395"
+ },
+ {
+  "input": "Dasan Lendang, Kec. Sikur, Kab. Lombok Timur",
+  "kab": "52.03",
+  "kec": "52.03.04",
+  "npsn": "50219350"
+ },
+ {
+  "input": "MUARA HARAPAN KEC. PRINGGABAYA KAB. LOMBOK TIMUR",
+  "kab": "52.03",
+  "kec": "52.03.08",
+  "npsn": "69787732"
+ },
+ {
+  "input": "JL. LINTAS TENTE KARUMBU - LANGGUDU - BIMA, Kec. Langgudu, Kab. Bima, Nusa Tenggara Barat",
+  "kab": "52.06",
+  "kec": "52.06.11",
+  "npsn": "50205611"
+ },
+ {
+  "input": "Kaleo - Lambu - Bima, Lambu, Bima, Nusa Tenggara Barat",
+  "kab": "52.06",
+  "kec": "52.06.12",
+  "npsn": "50205669"
+ },
+ {
+  "input": "JL. TERUWAI-SENGKOL, Kec. Pujut, Kab. Lombok Tengah",
+  "kab": "52.02",
+  "kec": "52.02.04",
+  "npsn": "50201366"
+ },
+ {
+  "input": "SETILING KEC. BATUKLIANG UTARA KAB. LOMBOK TENGAH",
+  "kab": "52.02",
+  "kec": "52.02.12",
+  "npsn": "50201338"
+ },
+ {
+  "input": "Telagawaru, Kec. Praya, Kab. Lombok Tengah",
+  "kab": "52.02",
+  "kec": "52.02.01",
+  "npsn": "50201306"
+ },
+ {
+  "input": "LENDANG NANGKA, Masbagik, Lombok Timur, Nusa Tenggara Barat",
+  "kab": "52.03",
+  "kec": "52.03.05",
+  "npsn": "50202386"
+ },
+ {
+  "input": "ELONG- ELONG KEC. PRINGGASELA KAB. LOMBOK TIMUR",
+  "kab": "52.03",
+  "kec": "52.03.12",
+  "npsn": "50202318"
+ },
+ {
+  "input": "Timba Lepang, Kec. Aikmel, Kab. Lombok Timur, Nusa Tenggara Barat",
+  "kab": "52.03",
+  "kec": "52.03.09",
+  "npsn": "69931645"
+ },
+ {
+  "input": "Semongkat, Kec. Batualnteh, Kab. Sumbawa",
+  "kab": "52.04",
+  "kec": "52.04.07",
+  "npsn": "50203213"
  },
  {
   "input": "SDK MAROERAY Besikama KEC. MALAKA BARAT KAB. MALAKA (depan masjid)",
@@ -1230,6 +4032,78 @@
   "npsn": "69895865"
  },
  {
+  "input": "watubewa kec. wolowaru kab. ende",
+  "kab": "53.08",
+  "kec": "53.08.08",
+  "npsn": "50302832"
+ },
+ {
+  "input": "Jalan Gai Gadjo Nggela, Wolojita, Ende, Nusa Tenggara Timur",
+  "kab": "53.08",
+  "kec": "53.08.09",
+  "npsn": "50305427"
+ },
+ {
+  "input": "Nispukan, Insana, Timor Tengah Utara, Nusa Tenggara Timur",
+  "kab": "53.03",
+  "kec": "53.03.08",
+  "npsn": "50300923"
+ },
+ {
+  "input": "DETUARA, JALAN RAGHO RIWU KEC. DETUKELI KAB. ENDE",
+  "kab": "53.08",
+  "kec": "53.08.15",
+  "npsn": "50305407"
+ },
+ {
+  "input": "Kab. Manggarai Barat, Kec. Lembor, Cambir Bendera",
+  "kab": "53.15",
+  "kec": "53.15.03",
+  "npsn": "50304810"
+ },
+ {
+  "input": "Puu Weri, Kec. Loli, Kab. Sumba Barat",
+  "kab": "53.12",
+  "kec": "53.12.10",
+  "npsn": "50304102"
+ },
+ {
+  "input": "Sambi Koe-ds.watunggene, Kota Komba, Manggarai Timur, Nusa Tenggara Timur",
+  "kab": "53.19",
+  "kec": "53.19.06",
+  "npsn": "50308771"
+ },
+ {
+  "input": "golo kilit kec. sambi rampas kab. manggarai timur",
+  "kab": "53.19",
+  "kec": "53.19.04",
+  "npsn": "50308749"
+ },
+ {
+  "input": "Buburlulik, Kec. Tasifeot Barat, Kab. Belu",
+  "kab": "53.04",
+  "kec": "53.04.04",
+  "npsn": "50301373"
+ },
+ {
+  "input": "KAB. MALAKA, KEC. MALAKA TENGAH, Kakaniuk",
+  "kab": "53.21",
+  "kec": "53.21.01",
+  "npsn": "50301363"
+ },
+ {
+  "input": "Kab. Timor Tengah Selatan, Kec. Polen, Oelnunuh",
+  "kab": "53.02",
+  "kec": "53.02.13",
+  "npsn": "50307005"
+ },
+ {
+  "input": "UMA HAPI-KONDAMARA, Lewa, Sumba Timur, Nusa Tenggara Timur",
+  "kab": "53.11",
+  "kec": "53.11.03",
+  "npsn": "50305762"
+ },
+ {
   "input": "SDLB N 65 SANGGAU Jl. Dr. Setia Budi No. 58 Sanggau Kec. Kapuas Kab. Sanggau (depan masjid)",
   "kab": "61.03",
   "kec": "61.03.01",
@@ -1258,6 +4132,78 @@
   "kab": "61.01",
   "kec": "61.01.04",
   "npsn": "30100261"
+ },
+ {
+  "input": "SMP NEGERI 3 BELITANG HULU Dusun Mertawai Kec. Belitang Hulu Kab. Sekadau (depan masjid)",
+  "kab": "61.09",
+  "kec": "61.09.06",
+  "npsn": "30106570"
+ },
+ {
+  "input": "Kab. Landak, Kec. Mempawah Hulu, Jl Raya Karangan - Bakung No.18",
+  "kab": "61.08",
+  "kec": "61.08.02",
+  "npsn": "30104438"
+ },
+ {
+  "input": "SMP NEGERI 3 SEPONTI Jl. Raya Seponti-Teluk Batang Kec. Seponti Kab. Kayong Utara (depan masjid)",
+  "kab": "61.11",
+  "kec": "61.11.05",
+  "npsn": "30109550"
+ },
+ {
+  "input": "ALI ANYANG, Kec. Pontiaank Kota, Kota Pontianak",
+  "kab": "61.71",
+  "kec": "61.71.05",
+  "npsn": "30105239"
+ },
+ {
+  "input": "Dusun Pematang Buluh, Kec. Benua Kayong, Kab. Ketapang, Kalimantan Barat",
+  "kab": "61.04",
+  "kec": "61.04.18",
+  "npsn": "69882403"
+ },
+ {
+  "input": "jl. riam kec. kapuas kab. sanggau",
+  "kab": "61.03",
+  "kec": "61.03.01",
+  "npsn": "30101670"
+ },
+ {
+  "input": "Parit Percis, Kec. Sungia Raya, Kab. Kuburaya",
+  "kab": "61.12",
+  "kec": "61.12.01",
+  "npsn": "30112168"
+ },
+ {
+  "input": "Desa Mekar Utama, Kendawangan, Ketapang, Kalimantan Barat",
+  "kab": "61.04",
+  "kec": "61.04.04",
+  "npsn": "69873987"
+ },
+ {
+  "input": "kec. mentebah kec. mentebah kab. kapuas hulu",
+  "kab": "61.06",
+  "kec": "61.06.20",
+  "npsn": "30108093"
+ },
+ {
+  "input": "Kab. Sintang, Kec. Sintang, Jl.Timur 72.",
+  "kab": "61.05",
+  "kec": "61.05.01",
+  "npsn": "30102704"
+ },
+ {
+  "input": "Nanga Abai, Kec. Kayan Hulu, Kab. Sintang, Kalimantan Barat",
+  "kab": "61.05",
+  "kec": "61.05.09",
+  "npsn": "30102712"
+ },
+ {
+  "input": "Kab. Ketapang, Kec. Delta Pawan, Jl. Ade Irma Suryani No.7",
+  "kab": "61.04",
+  "kec": "61.04.16",
+  "npsn": "30103660"
  },
  {
   "input": "Tumbang Tariak, Kurun, Gunung Mas, Kalimantan Tengah",
@@ -1290,6 +4236,78 @@
   "npsn": "30207050"
  },
  {
+  "input": "jl. pelajar 111 kec. kapuas tengah kab. kapuas",
+  "kab": "62.03",
+  "kec": "62.03.11",
+  "npsn": "30200144"
+ },
+ {
+  "input": "TUMBANG UMAP RT 6 KEC. KAPUAS BARAT KAB. KAPUAS",
+  "kab": "62.03",
+  "kec": "62.03.05",
+  "npsn": "30200136"
+ },
+ {
+  "input": "Dusun Gunung Karasik, Kec. Awang, Kab. Barito Timur, Kalimantan Tengah",
+  "kab": "62.13",
+  "kec": "62.13.04",
+  "npsn": "69756260"
+ },
+ {
+  "input": "SMP NEGERI 9 PALANGKA RAYA Jl. Hiu Putih/tjilik Riwut Km. 7 Kec. Jekan Raya Kota Palangka Raya (depan masjid)",
+  "kab": "62.71",
+  "kec": "62.71.03",
+  "npsn": "30203439"
+ },
+ {
+  "input": "jl. dr. wahidin sudirohusodo kec. pahandut kota palangka raya",
+  "kab": "62.71",
+  "kec": "62.71.01",
+  "npsn": "30203441"
+ },
+ {
+  "input": "JL. TINGANG KM 3.5 KEC. JEKAN RAYA KOTA PALANGKA RAYA",
+  "kab": "62.71",
+  "kec": "62.71.03",
+  "npsn": "30203489"
+ },
+ {
+  "input": "muara ripung kec. dusun selatan kab. barito selatan",
+  "kab": "62.04",
+  "kec": "62.04.06",
+  "npsn": "30204130"
+ },
+ {
+  "input": "SD NEGERI TANGGA BATU Jl. Pendidikan Kec. Belantikan Raya Kab. Lamandau (depan masjid)",
+  "kab": "62.09",
+  "kec": "62.09.07",
+  "npsn": "30202920"
+ },
+ {
+  "input": "Kab. Katingan, Kec. Bukit Raya, Rantau Pandan",
+  "kab": "62.06",
+  "kec": "62.06.13",
+  "npsn": "30202628"
+ },
+ {
+  "input": "Desa Dandang, KEC. PASAK TALAWANG, Kab. Kapuas, Kalimantan Tengah",
+  "kab": "62.03",
+  "kec": "62.03.14",
+  "npsn": "30207051"
+ },
+ {
+  "input": "Kab. Kapuas, Kec. Kapuas Barat, Sei Paraya",
+  "kab": "62.03",
+  "kec": "62.03.05",
+  "npsn": "30200147"
+ },
+ {
+  "input": "Kab. Katingan, Kec. Katingan Tengah, Mirah Kalanaman",
+  "kab": "62.06",
+  "kec": "62.06.05",
+  "npsn": "30204224"
+ },
+ {
   "input": "Jl. Batung Cindai Alus Martapura, Martapura, Banjar, Kalimantan Selatan",
   "kab": "63.03",
   "kec": "63.03.05",
@@ -1318,6 +4336,78 @@
   "kab": "63.01",
   "kec": "63.01.10",
   "npsn": "30304936"
+ },
+ {
+  "input": "Jl. Ray 7, Kec. Jejangkit, Kab. Barito Kuala, Kalimantan Selatan",
+  "kab": "63.04",
+  "kec": "63.04.17",
+  "npsn": "30301018"
+ },
+ {
+  "input": "Jl.berunai Rt.02/01, Kec. Panypiatan, Kab. Tanah Laut",
+  "kab": "63.01",
+  "kec": "63.01.06",
+  "npsn": "30300851"
+ },
+ {
+  "input": "SD MUHAMMADIYAH Jl. Belahan Rt. 05 Kec. Martapura Kab. Banjar (depan masjid)",
+  "kab": "63.03",
+  "kec": "63.03.05",
+  "npsn": "30312213"
+ },
+ {
+  "input": "Jl. Kesehatan Rt.02, Kintap, Tanah Laut, Kalimantan Selatan",
+  "kab": "63.01",
+  "kec": "63.01.07",
+  "npsn": "30300819"
+ },
+ {
+  "input": "Kab. Tanah Laut, Kec. Pelaihari, Jl.matah II",
+  "kab": "63.01",
+  "kec": "63.01.03",
+  "npsn": "30300829"
+ },
+ {
+  "input": "Jl. Wisata Air Terjun Bajuin, Bajuin, Tanah Laut, Kalimantan Selatan",
+  "kab": "63.01",
+  "kec": "63.01.10",
+  "npsn": "30300585"
+ },
+ {
+  "input": "SMP NEGERI 2 DAHA UTARA Jl. KH. M. Thaib Kec. Daha Utara Kab. Hulu Sungai Selatan (depan masjid)",
+  "kab": "63.06",
+  "kec": "63.06.08",
+  "npsn": "30301793"
+ },
+ {
+  "input": "SD NEGERI KARANG JAWA MUKA 1 Jl. Brigjend. H. Hasan Basry Kec. Padang Batung Kab. Hulu Sungai Selatan (depan masjid)",
+  "kab": "63.06",
+  "kec": "63.06.02",
+  "npsn": "30301723"
+ },
+ {
+  "input": "upt.tni-al tambang ulang kec. tambang ulang kab. tanah laut",
+  "kab": "63.01",
+  "kec": "63.01.08",
+  "npsn": "30300636"
+ },
+ {
+  "input": "JL. PANYIPATAN KEC. PANYIPATAN KAB. TANAH LAUT",
+  "kab": "63.01",
+  "kec": "63.01.06",
+  "npsn": "30300620"
+ },
+ {
+  "input": "jl. raya telkom desa panggung baru kec. pelaihari kab. tanah laut",
+  "kab": "63.01",
+  "kec": "63.01.03",
+  "npsn": "30300656"
+ },
+ {
+  "input": "jl. provinsi kec. sungai loban kab. tanah bumbu",
+  "kab": "63.10",
+  "kec": "63.10.03",
+  "npsn": "69772945"
  },
  {
   "input": "Jl.negara Rt 13 Long Kali, Kec. Lon gKali, Kab. Paser",
@@ -1350,6 +4440,78 @@
   "npsn": "30400748"
  },
  {
+  "input": "jl. ade irma suryani no.14 kec. sungai pinang kota samarinda",
+  "kab": "64.72",
+  "kec": "64.72.08",
+  "npsn": "30403008"
+ },
+ {
+  "input": "Kamp. Long Pakaq Baru, Kec. LONG APHANGAI, KAB. MAHAKAM ULU",
+  "kab": "64.11",
+  "kec": "64.11.05",
+  "npsn": "69786871"
+ },
+ {
+  "input": "DESA MENAMANG KANAN KEC. MUARA KAMAN KAB. KUTAI KARTANEGARA",
+  "kab": "64.02",
+  "kec": "64.02.11",
+  "npsn": "30405046"
+ },
+ {
+  "input": "Jl. Propinsi KM.9 RT.02, Batu Engau, Paser, Kalimantan Timur",
+  "kab": "64.01",
+  "kec": "64.01.09",
+  "npsn": "30405372"
+ },
+ {
+  "input": "jl.kh ahmad dahlan kec. kuaro kab. paser",
+  "kab": "64.01",
+  "kec": "64.01.05",
+  "npsn": "30400141"
+ },
+ {
+  "input": "Jl Brigjen Katamso No. 40, Kec. Bontang Barat, Kota Bontang, Kalimantan Timur",
+  "kab": "64.74",
+  "kec": "64.74.03",
+  "npsn": "30404536"
+ },
+ {
+  "input": "JL. PROPINSI KM.27, Kec. Waru, Kab. Penajam Paser Utara, Kalimantan Timur",
+  "kab": "64.09",
+  "kec": "64.09.02",
+  "npsn": "30407270"
+ },
+ {
+  "input": "Kab. Kutai Timur, Kec. Batu Ampar, Jln. Patimura, RT II",
+  "kab": "64.08",
+  "kec": "64.08.17",
+  "npsn": "30400883"
+ },
+ {
+  "input": "Kab. Penajam Paser Utara, Kec. Penajam, Jl. Telaga RT. 08 Kelurahan Gunung Seteleng",
+  "kab": "64.09",
+  "kec": "64.09.01",
+  "npsn": "69786876"
+ },
+ {
+  "input": "Jl Kh Abdulllah Noor Rt 02 Dusun Handil pangulu, Kec. Maragn Kayu, Kab. Kutai Kartanegara",
+  "kab": "64.02",
+  "kec": "64.02.17",
+  "npsn": "30405049"
+ },
+ {
+  "input": "KP. LAHAM RT 04 KEC. LAHAM KAB. MAHAKAM ULU",
+  "kab": "64.11",
+  "kec": "64.11.03",
+  "npsn": "30406618"
+ },
+ {
+  "input": "SMP Negeri 40 Samarinda Jl. Slamet Riyadi Gg. Manunggal 6 RT.27 Kec. Sungai Kunjang Kota Samarinda (depan masjid)",
+  "kab": "64.72",
+  "kec": "64.72.06",
+  "npsn": "30404303"
+ },
+ {
   "input": "Jl. Tanjung Harapan, Sembakung, Nunukan, Kalimantan Utara",
   "kab": "65.03",
   "kec": "65.03.03",
@@ -1378,6 +4540,78 @@
   "kab": "65.01",
   "kec": "65.01.05",
   "npsn": "30402540"
+ },
+ {
+  "input": "Jln. H. Masykur No. 02, Tanjung Selor, Bulungan, Kalimantan Utara",
+  "kab": "65.01",
+  "kec": "65.01.05",
+  "npsn": "30402543"
+ },
+ {
+  "input": "Jl. Trans Kaltim, Desa Libang, Lumbis, Nunukan, Kalimantan Utara",
+  "kab": "65.03",
+  "kec": "65.03.04",
+  "npsn": "30402667"
+ },
+ {
+  "input": "manuk bungkul kec. sembakung kab. nunukan",
+  "kab": "65.03",
+  "kec": "65.03.03",
+  "npsn": "30402677"
+ },
+ {
+  "input": "JL. PEMBANGUNAN, Lumbis Ogong, Nunukan, Kalimantan Utara",
+  "kab": "65.03",
+  "kec": "65.03.15",
+  "npsn": "30402660"
+ },
+ {
+  "input": "jl.poros tinampak rt 001 kec. tulin onsoi kab. nunukan",
+  "kab": "65.03",
+  "kec": "65.03.14",
+  "npsn": "30402676"
+ },
+ {
+  "input": "Jl. Bhayangkara Rt. 09, Nunukan, Nunukan, Kalimantan Utara",
+  "kab": "65.03",
+  "kec": "65.03.02",
+  "npsn": "30402661"
+ },
+ {
+  "input": "jl. muh. atung rt. 003 desa liang bunyu kec.sebatik barat kec. sebatik barat kab. nunukan",
+  "kab": "65.03",
+  "kec": "65.03.08",
+  "npsn": "30402675"
+ },
+ {
+  "input": "Jln. Tanjung Pura RT.01, Sebatik Timur, Nunukan, Kalimantan Utara",
+  "kab": "65.03",
+  "kec": "65.03.10",
+  "npsn": "30402662"
+ },
+ {
+  "input": "jl. sudirman kec. nunukan kab. nunukan",
+  "kab": "65.03",
+  "kec": "65.03.02",
+  "npsn": "30402674"
+ },
+ {
+  "input": "Long Peso, Kec. Peso, Kab. Bulungan",
+  "kab": "65.01",
+  "kec": "65.01.07",
+  "npsn": "30402547"
+ },
+ {
+  "input": "Kekayap Sebuku, Kec. Seubku, Kab. Nunukan",
+  "kab": "65.03",
+  "kec": "65.03.06",
+  "npsn": "30402663"
+ },
+ {
+  "input": "Long Umung, Kec. Krayan, Kab. Nunukan, Kalimantan Utara",
+  "kab": "65.03",
+  "kec": "65.03.05",
+  "npsn": "30402672"
  },
  {
   "input": "Kab. Minahasa, Kec. Eris, Jalan Raya Desa Touliang Oki",
@@ -1410,6 +4644,78 @@
   "npsn": "40103208"
  },
  {
+  "input": "Kab. Kepulauan Talaud, Kec. Beo Utara, Lingkungan II Makatara Timur",
+  "kab": "71.04",
+  "kec": "71.04.14",
+  "npsn": "40101792"
+ },
+ {
+  "input": "MATUNGKAS KEC. DIMEMBE KAB. MINAHASA UTARA",
+  "kab": "71.06",
+  "kec": "71.06.05",
+  "npsn": "40102428"
+ },
+ {
+  "input": "Jaga 1, Desa Tonsewer, kecamatan Tompaso Barat, Tompaso, Minahasa, Sulawesi Utara",
+  "kab": "71.02",
+  "kec": "71.02.07",
+  "npsn": "40100781"
+ },
+ {
+  "input": "jalan siswa kec. sonder kab. minahasa",
+  "kab": "71.02",
+  "kec": "71.02.11",
+  "npsn": "40100948"
+ },
+ {
+  "input": "jl. larenggam kec. beo kab. kepulauan talaud",
+  "kab": "71.04",
+  "kec": "71.04.02",
+  "npsn": "40101759"
+ },
+ {
+  "input": "MELONGUANE KEC. MELONGUANE KAB. KEPULAUAN TALAUD",
+  "kab": "71.04",
+  "kec": "71.04.07",
+  "npsn": "40101761"
+ },
+ {
+  "input": "Karatung, Kec. Naunsa, Kab. Kepulauan Talaud",
+  "kab": "71.04",
+  "kec": "71.04.05",
+  "npsn": "40101729"
+ },
+ {
+  "input": "Karegesan, Kauditan, Minahasa Utara, Sulawesi Utara",
+  "kab": "71.06",
+  "kec": "71.06.02",
+  "npsn": "40102429"
+ },
+ {
+  "input": "TONDEGESAN, Kec. Kawangkoan, Kab. Minahasa, Sulawesi Utara",
+  "kab": "71.02",
+  "kec": "71.02.12",
+  "npsn": "40100780"
+ },
+ {
+  "input": "JALAN RAYA TOMOHON KEC. TOMOHON TIMUR KOTA TOMOHON",
+  "kab": "71.73",
+  "kec": "71.73.05",
+  "npsn": "40103210"
+ },
+ {
+  "input": "salibabu kec. salibabu kab. kepulauan talaud",
+  "kab": "71.04",
+  "kec": "71.04.11",
+  "npsn": "40101790"
+ },
+ {
+  "input": "Jaga VIII, Kec. Talwaaan, Kab. Minahasa Utara",
+  "kab": "71.06",
+  "kec": "71.06.09",
+  "npsn": "40102498"
+ },
+ {
   "input": "Kota Palu, Kec. Palu Barat, Jl. Kemiri No. 35",
   "kab": "72.71",
   "kec": "72.71.02",
@@ -1438,6 +4744,78 @@
   "kab": "72.09",
   "kec": "72.09.04",
   "npsn": "40203475"
+ },
+ {
+  "input": "DESA KAMALU KEC. OGODEIDE KAB. TOLITOLI",
+  "kab": "72.04",
+  "kec": "72.04.05",
+  "npsn": "40206281"
+ },
+ {
+  "input": "SD MUHAMMADIYAH 1 DONGGALA Jl.bioskop No.30 Kec. Banawa Kab. Donggala (depan masjid)",
+  "kab": "72.03",
+  "kec": "72.03.08",
+  "npsn": "40201003"
+ },
+ {
+  "input": "DESA BANAGAN KEC. DAMPAL UTARA KAB. TOLITOLI",
+  "kab": "72.04",
+  "kec": "72.04.02",
+  "npsn": "40202186"
+ },
+ {
+  "input": "Desa Bambapula, Kec. Dampa lUtara, Kab. Tolitoli",
+  "kab": "72.04",
+  "kec": "72.04.02",
+  "npsn": "40202194"
+ },
+ {
+  "input": "Kota Palu, Kec. Palu Barat, Jl. Danau Poso No. 8",
+  "kab": "72.71",
+  "kec": "72.71.02",
+  "npsn": "40203565"
+ },
+ {
+  "input": "SMAN 1 TINANGKUNG UTARA JL. TAMAN SISWA NO 1 Kec. Tinangkung Utara Kab. Banggai Kepulauan (depan masjid)",
+  "kab": "72.07",
+  "kec": "72.07.19",
+  "npsn": "40200254"
+ },
+ {
+  "input": "Kab. Banggai, Kec. Luwuk Timur, JL. SISWA NO 1 LOUK",
+  "kab": "72.01",
+  "kec": "72.01.11",
+  "npsn": "69937574"
+ },
+ {
+  "input": "SD NEGERI 2 DATARAN BULAN Desa Giri Mulyo Kec. Ampana Tete Kab. Tojo Una-Una (depan masjid)",
+  "kab": "72.09",
+  "kec": "72.09.04",
+  "npsn": "40203474"
+ },
+ {
+  "input": "JL. Brawijaya, Kec. Lamapsio, Kab. Tolitoli",
+  "kab": "72.04",
+  "kec": "72.04.06",
+  "npsn": "40202157"
+ },
+ {
+  "input": "JL.LEMO 64, Kec. Gaalng, Kab. Tolitoli",
+  "kab": "72.04",
+  "kec": "72.04.08",
+  "npsn": "40202187"
+ },
+ {
+  "input": "Kab. Tolitoli, Kec. Baolan, Jl. Yos Sudarso No. 169",
+  "kab": "72.04",
+  "kec": "72.04.07",
+  "npsn": "40202197"
+ },
+ {
+  "input": "SMP NEGERI 2 TOILI Jl. Laginda No. 1 Kec. Moilong Kab. Banggai (depan masjid)",
+  "kab": "72.01",
+  "kec": "72.01.14",
+  "npsn": "40201642"
  },
  {
   "input": "Padang-padang Kec. Belopa, Belopa, Luwu, Sulawesi Selatan",
@@ -1470,6 +4848,78 @@
   "npsn": "40313087"
  },
  {
+  "input": "SD NEGERI 402 SIMPELLU Lompokalola Kec. Pitumpanua Kab. Wajo (depan masjid)",
+  "kab": "73.13",
+  "kec": "73.13.10",
+  "npsn": "40303079"
+ },
+ {
+  "input": "Kab. Bulukumba, Kec. Ujung Loe, Paranyelling",
+  "kab": "73.02",
+  "kec": "73.02.09",
+  "npsn": "40313097"
+ },
+ {
+  "input": "TANDUNG LABO, Kec. Sanggalangi, Kab. Toraja Utara, Sulawesi Selatan",
+  "kab": "73.26",
+  "kec": "73.26.07",
+  "npsn": "40306493"
+ },
+ {
+  "input": "LABUANGPATU KEC. TANASITOLO KAB. WAJO",
+  "kab": "73.13",
+  "kec": "73.13.08",
+  "npsn": "40303089"
+ },
+ {
+  "input": "JL. JEND. A. YANI NO. 25 MAKASSAR KEC. UJUNG PANDANG KOTA MAKASSAR",
+  "kab": "73.71",
+  "kec": "73.71.04",
+  "npsn": "40307348"
+ },
+ {
+  "input": "JL. TERATAI NO. 24, Kec. Ujung Bulu, Kab. Bulukumba, Sulawesi Selatan",
+  "kab": "73.02",
+  "kec": "73.02.02",
+  "npsn": "40304253"
+ },
+ {
+  "input": "SMAN 1 WOTU JL. PAHLAWAN NO. 2 Kec. Wotu Kab. Luwu Timur (depan masjid)",
+  "kab": "73.24",
+  "kec": "73.24.06",
+  "npsn": "40310159"
+ },
+ {
+  "input": "ULU ALLA KEC. TOMPOBULU KAB. GOWA",
+  "kab": "73.06",
+  "kec": "73.06.03",
+  "npsn": "69946815"
+ },
+ {
+  "input": "SMP NEGERI 1 BONTOMANAI Jl. Pendidikan No.78 Polebunging Kec. Bontomanai Kab. Kepulauan Selayar (depan masjid)",
+  "kab": "73.01",
+  "kec": "73.01.04",
+  "npsn": "40304821"
+ },
+ {
+  "input": "Jl. Ontosapo No. 147, Bontomatene, Kepulauan Selayar, Sulawesi Selatan",
+  "kab": "73.01",
+  "kec": "73.01.03",
+  "npsn": "40304835"
+ },
+ {
+  "input": "Kab. Sinjai, Kec. Sinjai Utara, Jl. Bulu Lohe",
+  "kab": "73.07",
+  "kec": "73.07.05",
+  "npsn": "40304519"
+ },
+ {
+  "input": "PALLANTIKANG DESA PALLANTIKANG KEC. BANGKALA KAB. JENEPONTO",
+  "kab": "73.04",
+  "kec": "73.04.01",
+  "npsn": "40301845"
+ },
+ {
   "input": "Kab. Buton Tengah, Kec. Mawasangka, JALAN POROS MAWASANGKA GUMANANO",
   "kab": "74.14",
   "kec": "74.14.04",
@@ -1498,6 +4948,78 @@
   "kab": "74.72",
   "kec": "74.72.06",
   "npsn": "40402774"
+ },
+ {
+  "input": "Kalialia, Kec. Le-aLea, Kota Baubau",
+  "kab": "74.72",
+  "kec": "74.72.07",
+  "npsn": "40402742"
+ },
+ {
+  "input": "Kota Baubau, Kec. Bungi, Jln. Anoa Km 20",
+  "kab": "74.72",
+  "kec": "74.72.04",
+  "npsn": "40402758"
+ },
+ {
+  "input": "JALAN. RUSA NO.25, Kec. Unaaha, Kab. Konawe, Sulawesi Tenggara",
+  "kab": "74.02",
+  "kec": "74.02.02",
+  "npsn": "40400466"
+ },
+ {
+  "input": "SD NEGERI 1 WAWOROPE Dongkalaea Kec. Wawonii Utara Kab. Konawe Kepulauan (depan masjid)",
+  "kab": "74.12",
+  "kec": "74.12.02",
+  "npsn": "40400498"
+ },
+ {
+  "input": "Jln. Krakatau, Kec. Kapontori, Kab. Buton, Sulawesi Tenggara",
+  "kab": "74.04",
+  "kec": "74.04.22",
+  "npsn": "40404207"
+ },
+ {
+  "input": "DESA LAKOMEA KEC. RAROWATU KAB. BOMBANA",
+  "kab": "74.06",
+  "kec": "74.06.03",
+  "npsn": "40403769"
+ },
+ {
+  "input": "WANGGUDU, Asera, Konawe Utara, Sulawesi Tenggara",
+  "kab": "74.09",
+  "kec": "74.09.01",
+  "npsn": "60726488"
+ },
+ {
+  "input": "jl. poros kendari kolaka km 18 kec. anggalomoare kab. konawe",
+  "kab": "74.02",
+  "kec": "74.02.40",
+  "npsn": "40400419"
+ },
+ {
+  "input": "Jl. Poros Benua, Amonggedo, Konawe, Sulawesi Tenggara",
+  "kab": "74.02",
+  "kec": "74.02.28",
+  "npsn": "40400435"
+ },
+ {
+  "input": "lakaliba kec. lapandewa kab. buton selatan",
+  "kab": "74.15",
+  "kec": "74.15.03",
+  "npsn": "40401175"
+ },
+ {
+  "input": "SD NEGERI KABAURIA Jl.poros Baubau Pasarwajo Km.13 Kec. Sorawolio Kota Baubau (depan masjid)",
+  "kab": "74.72",
+  "kec": "74.72.03",
+  "npsn": "40402743"
+ },
+ {
+  "input": "Jln. Wolter Monginsidi No.56, Kec. Wawtoobi, Kab. Konawe",
+  "kab": "74.02",
+  "kec": "74.02.03",
+  "npsn": "40400499"
  },
  {
   "input": "jln. raja wadi palapa kec. tilango kab. gorontalo",
@@ -1530,6 +5052,78 @@
   "npsn": "40501365"
  },
  {
+  "input": "Jl. LPMP, Kec. Tilongkabila, Kab. Bone Bolango, Gorontalo",
+  "kab": "75.03",
+  "kec": "75.03.06",
+  "npsn": "40500933"
+ },
+ {
+  "input": "SD NEGERI 7 SUWAWA Jl. Hi.Nani Wartabone Kec. Suwawa Kab. Bone Bolango (depan masjid)",
+  "kab": "75.03",
+  "kec": "75.03.03",
+  "npsn": "40500923"
+ },
+ {
+  "input": "jln trans limboto raya kec. limboto barat kab. gorontalo",
+  "kab": "75.01",
+  "kec": "75.01.17",
+  "npsn": "69787752"
+ },
+ {
+  "input": "Kayumerah, Bongomeme, Gorontalo, Gorontalo",
+  "kab": "75.01",
+  "kec": "75.01.11",
+  "npsn": "40501480"
+ },
+ {
+  "input": "jln dulamayo kec. telaga biru kab. gorontalo",
+  "kab": "75.01",
+  "kec": "75.01.10",
+  "npsn": "40502411"
+ },
+ {
+  "input": "Jl. Suwawa N0. 56, Suwawa, Bone Bolango, Gorontalo",
+  "kab": "75.03",
+  "kec": "75.03.03",
+  "npsn": "40500880"
+ },
+ {
+  "input": "Jalan Abdul Gandi Pajuhi, Telaga Biru, Gorontalo, Gorontalo",
+  "kab": "75.01",
+  "kec": "75.01.10",
+  "npsn": "40500266"
+ },
+ {
+  "input": "jl. raja bobihu kec. dungaliyo kab. gorontalo",
+  "kab": "75.01",
+  "kec": "75.01.24",
+  "npsn": "40500278"
+ },
+ {
+  "input": "Jalan Kasmat Lahay, Tibawa, Gorontalo, Gorontalo",
+  "kab": "75.01",
+  "kec": "75.01.04",
+  "npsn": "40500286"
+ },
+ {
+  "input": "Gorontalo, Kec. Kota Selatan, Kota Gorontalo, Gorontalo",
+  "kab": "75.71",
+  "kec": "75.71.02",
+  "npsn": "40501354"
+ },
+ {
+  "input": "SD NEGERI 8 TILONGKABILA Bongoime Kec. Tilongkabila Kab. Bone Bolango (depan masjid)",
+  "kab": "75.03",
+  "kec": "75.03.06",
+  "npsn": "40500922"
+ },
+ {
+  "input": "jln. bendungan kec. mootilango kab. gorontalo",
+  "kab": "75.01",
+  "kec": "75.01.14",
+  "npsn": "69787753"
+ },
+ {
   "input": "Kab. Mamasa, Kec. Mambi, Salubulung",
   "kab": "76.03",
   "kec": "76.03.01",
@@ -1558,6 +5152,78 @@
   "kab": "76.02",
   "kec": "76.02.11",
   "npsn": "40604704"
+ },
+ {
+  "input": "Jl. Poros Majene N0.115, Kec. Matakali, Kab. Polewali Mandar, Sulawesi Barat",
+  "kab": "76.04",
+  "kec": "76.04.14",
+  "npsn": "40600876"
+ },
+ {
+  "input": "Dusun I Lambe Lotong, Campalagian, Polewali Mandar, Sulawesi Barat",
+  "kab": "76.04",
+  "kec": "76.04.02",
+  "npsn": "40600804"
+ },
+ {
+  "input": "Kambunong, Kec. KAORSSA, KAB. MAMUJU TENGAH",
+  "kab": "76.06",
+  "kec": "76.06.05",
+  "npsn": "40604705"
+ },
+ {
+  "input": "Kallan Baru, Kec. Bonehau, Kab. Mamuju, Sulawesi Barat",
+  "kab": "76.02",
+  "kec": "76.02.15",
+  "npsn": "40600321"
+ },
+ {
+  "input": "Kab. Polewali Mandar, Kec. Campalagian, jl poros majene",
+  "kab": "76.04",
+  "kec": "76.04.02",
+  "npsn": "40600877"
+ },
+ {
+  "input": "Jl.DG Rioso Tinambung, Kec. Tinambung, Kab. Polewali Mandar, Sulawesi Barat",
+  "kab": "76.04",
+  "kec": "76.04.01",
+  "npsn": "40600867"
+ },
+ {
+  "input": "Saluladeko, Kec. Tabluahan, Kab. Mamasa",
+  "kab": "76.03",
+  "kec": "76.03.05",
+  "npsn": "40602629"
+ },
+ {
+  "input": "Pulo Kambunong, Kec. KAORSSA, KAB. MAMUJU TENGAH",
+  "kab": "76.06",
+  "kec": "76.06.05",
+  "npsn": "40600209"
+ },
+ {
+  "input": "Dusun Ngalo, Kec. Tapalagn Barat, Kab. Mamuju",
+  "kab": "76.02",
+  "kec": "76.02.13",
+  "npsn": "40600289"
+ },
+ {
+  "input": "Kalubibing, Kec. Maumju, Kab. Mamuju",
+  "kab": "76.02",
+  "kec": "76.02.01",
+  "npsn": "40600322"
+ },
+ {
+  "input": "KAMPUNG TULU KEC. BALANIPA KAB. POLEWALI MANDAR",
+  "kab": "76.04",
+  "kec": "76.04.12",
+  "npsn": "40600878"
+ },
+ {
+  "input": "SD NEGERI TANAMBUAH Kampung Baru Kec. Sampaga Kab. Mamuju (depan masjid)",
+  "kab": "76.02",
+  "kec": "76.02.08",
+  "npsn": "40600288"
  },
  {
   "input": "JL. JENDERAL SUDIRMAN 97611 - LANGGUR, Kec. KeiK ecil, Kab. Maluku Tenggara",
@@ -1590,6 +5256,78 @@
   "npsn": "60103309"
  },
  {
+  "input": "Waereman, Kec. FENA ELISELA, Kab. Buru",
+  "kab": "81.04",
+  "kec": "81.04.13",
+  "npsn": "60103355"
+ },
+ {
+  "input": "Fatujuring, Aru Tengah, Kepulauan Aru, Maluku",
+  "kab": "81.07",
+  "kec": "81.07.03",
+  "npsn": "60101769"
+ },
+ {
+  "input": "Ohoililir, Manyeuw, Maluku Tenggara, Maluku",
+  "kab": "81.02",
+  "kec": "81.02.15",
+  "npsn": "60100875"
+ },
+ {
+  "input": "SD NASKAT OHOITOM Desa Ohoitom Kec. Kei Kecil Barat Kab. Maluku Tenggara (depan masjid)",
+  "kab": "81.02",
+  "kec": "81.02.14",
+  "npsn": "60100885"
+ },
+ {
+  "input": "SMP NEGERI SLEALALE SLEALALE Kec. Leksula Kab. Buru Selatan (depan masjid)",
+  "kab": "81.09",
+  "kec": "81.09.05",
+  "npsn": "69882400"
+ },
+ {
+  "input": "Mahu-Tehoru, Kec. Teohru, Kab. Maluku Tengah",
+  "kab": "81.01",
+  "kec": "81.01.11",
+  "npsn": "60100229"
+ },
+ {
+  "input": "desa wailana-lana kec. fena leisela kab. buru",
+  "kab": "81.04",
+  "kec": "81.04.13",
+  "npsn": "60103354"
+ },
+ {
+  "input": "desa soleh - pulau kelang kec. huamual belakang kab. seram bagian barat",
+  "kab": "81.06",
+  "kec": "81.06.04",
+  "npsn": "60103936"
+ },
+ {
+  "input": "Dusun Miskoko, Kec. Waplau, Kab. Buru, Maluku",
+  "kab": "81.04",
+  "kec": "81.04.06",
+  "npsn": "60103418"
+ },
+ {
+  "input": "ngilngof kec. manyeuw kab. maluku tenggara",
+  "kab": "81.02",
+  "kec": "81.02.15",
+  "npsn": "60100874"
+ },
+ {
+  "input": "DUSUN DUROA, Pulau Dullah Utara, Tual, Maluku",
+  "kab": "81.72",
+  "kec": "81.72.01",
+  "npsn": "60100882"
+ },
+ {
+  "input": "SMA NEGERI KILMURI Jl. Pendidikan Kilmury Kec. Bula Kab. Seram Bagian Timur (depan masjid)",
+  "kab": "81.05",
+  "kec": "81.05.01",
+  "npsn": "69878241"
+ },
+ {
   "input": "DESA Susupu, Sahu, Halmahera Barat, Maluku Utara",
   "kab": "82.01",
   "kec": "82.01.04",
@@ -1618,6 +5356,78 @@
   "kab": "82.05",
   "kec": "82.05.03",
   "npsn": "60200506"
+ },
+ {
+  "input": "Kab. Halmahera Selatan, Kec. Pulau Makian, Jl. Siswa",
+  "kab": "82.04",
+  "kec": "82.04.01",
+  "npsn": "60203302"
+ },
+ {
+  "input": "jln Gonzalo veloso, Kec. Toeblo, Kab. halmahera Utara",
+  "kab": "82.03",
+  "kec": "82.03.05",
+  "npsn": "60202856"
+ },
+ {
+  "input": "Kab. halmahera Utara, Kec. Tobelo, DESA RAWAJAYA",
+  "kab": "82.03",
+  "kec": "82.03.05",
+  "npsn": "60202844"
+ },
+ {
+  "input": "Jl. SISWA, Bacan Timur, Halmahera Selatan, Maluku Utara",
+  "kab": "82.04",
+  "kec": "82.04.07",
+  "npsn": "60203215"
+ },
+ {
+  "input": "Desa Sarau, Ibu Selatan, Halmahera Barat, Maluku Utara",
+  "kab": "82.01",
+  "kec": "82.01.08",
+  "npsn": "60202152"
+ },
+ {
+  "input": "totala jaya kec. loloda kab. halmahera barat",
+  "kab": "82.01",
+  "kec": "82.01.02",
+  "npsn": "60202168"
+ },
+ {
+  "input": "SD INPRES 9 HALMAHERA BARAT Marimabati Kec. Jailolo Kab. Halmahera Barat (depan masjid)",
+  "kab": "82.01",
+  "kec": "82.01.01",
+  "npsn": "60201944"
+ },
+ {
+  "input": "PATANI-BANEMO, Kec. Paatni, Kab. Halmahera Tengah",
+  "kab": "82.02",
+  "kec": "82.02.02",
+  "npsn": "60202632"
+ },
+ {
+  "input": "jl. taman siswa kec. taliabu timur selatan kab. pulau taliabu",
+  "kab": "82.08",
+  "kec": "82.08.06",
+  "npsn": "60200507"
+ },
+ {
+  "input": "Jl. Taman Siswa, Desa Nunca, Kec. Taliabu Utara, KAB. PULAU TALIABU, Maluku Utara",
+  "kab": "82.08",
+  "kec": "82.08.04",
+  "npsn": "69861203"
+ },
+ {
+  "input": "DESA GONGA PANTE, Kec. Tobel oTimur, Kab. halmahera Utara",
+  "kab": "82.03",
+  "kec": "82.03.12",
+  "npsn": "60202857"
+ },
+ {
+  "input": "Kab. halmahera Utara, Kec. Kao Barat, Sd Gmih Leleseng",
+  "kab": "82.03",
+  "kec": "82.03.21",
+  "npsn": "60202847"
  },
  {
   "input": "jalan raya wakre - korido kec. supiori timur kab. supiori",
@@ -1650,6 +5460,78 @@
   "npsn": "60300296"
  },
  {
+  "input": "jalan raya kemiri no. 45 kec. sentani kab. jayapura",
+  "kab": "91.03",
+  "kec": "91.03.01",
+  "npsn": "60300268"
+ },
+ {
+  "input": "Jalan Komba, Sentani, Jayapura, Papua",
+  "kab": "91.03",
+  "kec": "91.03.01",
+  "npsn": "60300236"
+ },
+ {
+  "input": "SD YPK KABUAENA Jalan Trans Yapen - Kabuena Kec. Angkaisera Kab. Kepulauan Yapen (depan masjid)",
+  "kab": "91.05",
+  "kec": "91.05.04",
+  "npsn": "60301353"
+ },
+ {
+  "input": "desa warido kec. numfor barat kab. biak numfor",
+  "kab": "91.06",
+  "kec": "91.06.04",
+  "npsn": "60300285"
+ },
+ {
+  "input": "AUKI -PADAIDO KEC. PADAIDO KAB. BIAK NUMFOR",
+  "kab": "91.06",
+  "kec": "91.06.10",
+  "npsn": "60300291"
+ },
+ {
+  "input": "Jln. Raya Kemiri No. 310, Kec. Setnani, Kab. Jayapura",
+  "kab": "91.03",
+  "kec": "91.03.01",
+  "npsn": "60300269"
+ },
+ {
+  "input": "Kab. Jayapura, Kec. Kaureh, Jln. Wahmo Kaureh",
+  "kab": "91.03",
+  "kec": "91.03.11",
+  "npsn": "60300221"
+ },
+ {
+  "input": "Jln. Kampung Tarfia Demta, Kec. Demta, Kab. Jayapura, Papua",
+  "kab": "91.03",
+  "kec": "91.03.10",
+  "npsn": "60300235"
+ },
+ {
+  "input": "Kab. Kepulauan Yapen, Kec. Yapen Utara, Kamp. Tindaret",
+  "kab": "91.05",
+  "kec": "91.05.07",
+  "npsn": "60301352"
+ },
+ {
+  "input": "Kab. Biak Numfor, Kec. Biak Barat, Desa Asaryendi/dedifu",
+  "kab": "91.06",
+  "kec": "91.06.08",
+  "npsn": "60300290"
+ },
+ {
+  "input": "SD YPK AMBAIDIRU Kamp. Ambaidiru Kec. Kosiwo Kab. Kepulauan Yapen (depan masjid)",
+  "kab": "91.05",
+  "kec": "91.05.06",
+  "npsn": "60301319"
+ },
+ {
+  "input": "Jalan Trans Yapen - Kainui, Angkaisera, Kepulauan Yapen, Papua",
+  "kab": "91.05",
+  "kec": "91.05.04",
+  "npsn": "60301351"
+ },
+ {
   "input": "KAMPUNG EKAM KEC. TOMU KAB. TELUK BINTUNI",
   "kab": "92.06",
   "kec": "92.06.19",
@@ -1678,6 +5560,78 @@
   "kab": "92.12",
   "kec": "92.12.06",
   "npsn": "69899998"
+ },
+ {
+  "input": "SD YPPK ST LAURENSIUS MENDOPMA Jl.raya Pasir Putih Mendopma Kec. Fak-fak Tengah Kab. Fak-Fak (depan masjid)",
+  "kab": "92.03",
+  "kec": "92.03.05",
+  "npsn": "69786675"
+ },
+ {
+  "input": "Kampung Athibo Manimeri, Manimeri, Teluk Bintuni, Papua Barat",
+  "kab": "92.06",
+  "kec": "92.06.11",
+  "npsn": "60401902"
+ },
+ {
+  "input": "KAMPUNG KAIBI KEC. WONDIBOY KAB. TELUK WONDAMA",
+  "kab": "92.07",
+  "kec": "92.07.04",
+  "npsn": "69888392"
+ },
+ {
+  "input": "Kab. Pegunungan Arfak, Kec. Hingk, Jalan Poros Hingk",
+  "kab": "92.12",
+  "kec": "92.12.10",
+  "npsn": "69943853"
+ },
+ {
+  "input": "Jln.Pendidikan Materabu Jaya SP.1, Kec. Suumri, Kab. Teluk Bintuni",
+  "kab": "92.06",
+  "kec": "92.06.14",
+  "npsn": "60401901"
+ },
+ {
+  "input": "BINTUNI BARAT KEC. BINTUNI KAB. TELUK BINTUNI",
+  "kab": "92.06",
+  "kec": "92.06.01",
+  "npsn": "60401916"
+ },
+ {
+  "input": "Sibena Permai, Kec. Tuihba, Kab. Teluk Bintuni",
+  "kab": "92.06",
+  "kec": "92.06.12",
+  "npsn": "60401900"
+ },
+ {
+  "input": "Kampung Aisandami, Teluk Duairi, Teluk Wondama, Papua Barat",
+  "kab": "92.07",
+  "kec": "92.07.03",
+  "npsn": "60401964"
+ },
+ {
+  "input": "Manimeri Kampung Argosigemerai, Kec. Bitnuni, Kab. Teluk Bintuni",
+  "kab": "92.06",
+  "kec": "92.06.01",
+  "npsn": "60401907"
+ },
+ {
+  "input": "kampung sakartemin kec. fak-fak tengah kab. fak-fak",
+  "kab": "92.03",
+  "kec": "92.03.05",
+  "npsn": "69926079"
+ },
+ {
+  "input": "Jl. Kampung waramui, Sidey, Manokwari, Papua Barat",
+  "kab": "92.02",
+  "kec": "92.02.21",
+  "npsn": "69903629"
+ },
+ {
+  "input": "SD INPRES SP IV MANIMERI Jln. Poros Manimeri Bintuni, SP IV Kampung Banjar Ausoy Kec. Manimeri Kab. Teluk Bintuni (depan masjid)",
+  "kab": "92.06",
+  "kec": "92.06.11",
+  "npsn": "60401906"
  },
  {
   "input": "PUMBISIN, Pantai Kasuari, Asmat, Papua",
@@ -1710,6 +5664,78 @@
   "npsn": "69946395"
  },
  {
+  "input": "pirimapun kec. pantai kasuari kab. asmat",
+  "kab": "93.04",
+  "kec": "93.04.06",
+  "npsn": "60303779"
+ },
+ {
+  "input": "JL. FRANS KAISIEPO, Agats, Asmat, Papua",
+  "kab": "93.04",
+  "kec": "93.04.01",
+  "npsn": "60304065"
+ },
+ {
+  "input": "Kab. Boven Digoel, Kec. Ki, KAMPUNG HOBUNANGGE",
+  "kab": "93.02",
+  "kec": "93.02.19",
+  "npsn": "69946394"
+ },
+ {
+  "input": "SD INPRES SANAPAI kampung sanapai Kec. Pantai Kasuari Kab. Asmat (depan masjid)",
+  "kab": "93.04",
+  "kec": "93.04.06",
+  "npsn": "60303766"
+ },
+ {
+  "input": "Kampung Amaru, Pantai Kasuari, Asmat, Papua",
+  "kab": "93.04",
+  "kec": "93.04.06",
+  "npsn": "60303778"
+ },
+ {
+  "input": "KAMPUNG MIRI, Jair, Boven Digoel, Papua",
+  "kab": "93.02",
+  "kec": "93.02.05",
+  "npsn": "69946397"
+ },
+ {
+  "input": "KAMPUNG KAWEM KEC. PANTAI KASUARI KAB. ASMAT",
+  "kab": "93.04",
+  "kec": "93.04.06",
+  "npsn": "60303767"
+ },
+ {
+  "input": "SMAN 1 AGATS JL. YOS SUDARSO Kec. Agats Kab. Asmat (depan masjid)",
+  "kab": "93.04",
+  "kec": "93.04.01",
+  "npsn": "60304063"
+ },
+ {
+  "input": "JALAN TRANS PAPUA TANAH MERAH - ASIKI, Kec. Madnobo, Kab. Boven Digoel",
+  "kab": "93.02",
+  "kec": "93.02.01",
+  "npsn": "69946396"
+ },
+ {
+  "input": "Kampung Buagani, Kec. Sawaerma, Kab. Asmat, Papua",
+  "kab": "93.04",
+  "kec": "93.04.03",
+  "npsn": "60303760"
+ },
+ {
+  "input": "Kampung Bawor Eseib, Pantai Kasuari, Asmat, Papua",
+  "kab": "93.04",
+  "kec": "93.04.06",
+  "npsn": "60303775"
+ },
+ {
+  "input": "jalan trans papua km. 01 tanah merah - asiki kec. mandobo kab. boven digoel",
+  "kab": "93.02",
+  "kec": "93.02.01",
+  "npsn": "69899367"
+ },
+ {
   "input": "Widuwakia, Kec. Tigi Barat, Kab. Deiyai, Papua",
   "kab": "94.08",
   "kec": "94.08.04",
@@ -1738,6 +5764,78 @@
   "kab": "94.01",
   "kec": "94.01.03",
   "npsn": "69787877"
+ },
+ {
+  "input": "Kampung Mupuruka, Mimika Barat Tengah, Mimika, Papua",
+  "kab": "94.04",
+  "kec": "94.04.12",
+  "npsn": "60302859"
+ },
+ {
+  "input": "Kampung Taumi, Wapoga, Nabire, Papua",
+  "kab": "94.01",
+  "kec": "94.01.11",
+  "npsn": "69787876"
+ },
+ {
+  "input": "bodatadi kec. aradide kab. paniai",
+  "kab": "94.03",
+  "kec": "94.03.03",
+  "npsn": "60302397"
+ },
+ {
+  "input": "Jln. Leo Mamiri Timika Papua, Mimika Baru, Mimika, Papua",
+  "kab": "94.04",
+  "kec": "94.04.01",
+  "npsn": "69787871"
+ },
+ {
+  "input": "Kuala Kencana, Kec. KualaK encana, Kab. Mimika",
+  "kab": "94.04",
+  "kec": "94.04.09",
+  "npsn": "60304062"
+ },
+ {
+  "input": "Damabagata, Kec. TigiT imur, Kab. Deiyai",
+  "kab": "94.08",
+  "kec": "94.08.02",
+  "npsn": "60302381"
+ },
+ {
+  "input": "Okaitadi, Paniai Barat, Paniai, Papua",
+  "kab": "94.03",
+  "kec": "94.03.02",
+  "npsn": "60302380"
+ },
+ {
+  "input": "jl. ahmad yani no 12 kec. mimika baru kab. mimika",
+  "kab": "94.04",
+  "kec": "94.04.01",
+  "npsn": "60304719"
+ },
+ {
+  "input": "jl. cenderawasih kokonao kec. mimika barat kab. mimika",
+  "kab": "94.04",
+  "kec": "94.04.04",
+  "npsn": "60302889"
+ },
+ {
+  "input": "Jln. Ampera Gang III No. 73, Nabire, Nabire, Papua",
+  "kab": "94.01",
+  "kec": "94.01.01",
+  "npsn": "69787872"
+ },
+ {
+  "input": "SD YPPGI Tenedagi Tenedagi Kec. Tigi Barat Kab. Deiyai (depan masjid)",
+  "kab": "94.08",
+  "kec": "94.08.04",
+  "npsn": "60302383"
+ },
+ {
+  "input": "Kab. Mimika, Kec. Mimika Baru, JL. YOS SUDARSO - SEMPAN",
+  "kab": "94.04",
+  "kec": "94.04.01",
+  "npsn": "60302886"
  },
  {
   "input": "Perabaga, Kec. Pelebaga, Kab. Jaya Wijaya, Papua",
@@ -1770,6 +5868,78 @@
   "npsn": "60301433"
  },
  {
+  "input": "Okpolbib, Kec. Okisbil, Kab. Pegunungan Bintang",
+  "kab": "95.02",
+  "kec": "95.02.01",
+  "npsn": "60302810"
+ },
+ {
+  "input": "SD INPRES PONTENIKMA PONTENIKMA Kec. Welarek Kab. Yalimo (depan masjid)",
+  "kab": "95.06",
+  "kec": "95.06.05",
+  "npsn": "60301454"
+ },
+ {
+  "input": "SMAN 1 BALINGGA JL. TRIKORA NO 1 BALINGGA Kec. Balingga Kab. Lanny Jaya (depan masjid)",
+  "kab": "95.07",
+  "kec": "95.07.07",
+  "npsn": "60304054"
+ },
+ {
+  "input": "SD INPRES POPUKOBA Jln.hitigima-popukba Kec. Walelagama Kab. Jaya Wijaya (depan masjid)",
+  "kab": "95.01",
+  "kec": "95.01.06",
+  "npsn": "60301455"
+ },
+ {
+  "input": "mabualem kec. welarek kab. yalimo",
+  "kab": "95.06",
+  "kec": "95.06.05",
+  "npsn": "60301425"
+ },
+ {
+  "input": "BANGGERI KEC. KARUBAGA KAB. TOLIKARA",
+  "kab": "95.04",
+  "kec": "95.04.01",
+  "npsn": "60302250"
+ },
+ {
+  "input": "Kab. Pegunungan Bintang, Kec. Kiwirok, Katopbakon",
+  "kab": "95.02",
+  "kec": "95.02.02",
+  "npsn": "60302808"
+ },
+ {
+  "input": "Jln. Dumpasik, Kec. Okbab, Kab. Pegunungan Bintang, Papua",
+  "kab": "95.02",
+  "kec": "95.02.25",
+  "npsn": "60302812"
+ },
+ {
+  "input": "Kab. Jaya Wijaya, Kec. Asologaima, Sd Inpres Ibele",
+  "kab": "95.01",
+  "kec": "95.01.03",
+  "npsn": "60301408"
+ },
+ {
+  "input": "Jln. Moai, Kec. Hubikosi, Kab. Jaya Wijaya, Papua",
+  "kab": "95.01",
+  "kec": "95.01.04",
+  "npsn": "60301436"
+ },
+ {
+  "input": "Kab. Tolikara, Kec. Goyage, Yemarima",
+  "kab": "95.04",
+  "kec": "95.04.05",
+  "npsn": "60302257"
+ },
+ {
+  "input": "Kab. Jaya Wijaya, Kec. Bolakme, Tagineri",
+  "kab": "95.01",
+  "kec": "95.01.05",
+  "npsn": "60301457"
+ },
+ {
   "input": "KAMPUNG AYATA, Aifat Timur, Maybrat, Papua Barat",
   "kab": "96.05",
   "kec": "96.05.03",
@@ -1798,5 +5968,77 @@
   "kab": "96.02",
   "kec": "96.02.04",
   "npsn": "60401670"
+ },
+ {
+  "input": "JL. JENDERAL SUDIRMAN, Kec. Sorong Manoi, Kota Sorong, Papua Barat",
+  "kab": "96.71",
+  "kec": "96.71.06",
+  "npsn": "69849633"
+ },
+ {
+  "input": "kampung susumuk kec. aifat kab. maybrat",
+  "kab": "96.05",
+  "kec": "96.05.01",
+  "npsn": "60401728"
+ },
+ {
+  "input": "Kampung Klamit, Kec. Sawiat, Kab. Sorong Selatan, Papua Barat",
+  "kab": "96.02",
+  "kec": "96.02.03",
+  "npsn": "60401673"
+ },
+ {
+  "input": "KAMPUNG ISOGO KEC. INANWATAN KAB. SORONG SELATAN",
+  "kab": "96.02",
+  "kec": "96.02.02",
+  "npsn": "60401672"
+ },
+ {
+  "input": "kampung kocuwer kec. aifat kab. maybrat",
+  "kab": "96.05",
+  "kec": "96.05.01",
+  "npsn": "60401677"
+ },
+ {
+  "input": "Kampung Mogibi, Kec. Inanwatan, Kab. Sorong Selatan, Papua Barat",
+  "kab": "96.02",
+  "kec": "96.02.02",
+  "npsn": "60401676"
+ },
+ {
+  "input": "KAMPUNG BOLDON KEC. WAYER KAB. SORONG SELATAN",
+  "kab": "96.02",
+  "kec": "96.02.07",
+  "npsn": "60401679"
+ },
+ {
+  "input": "JL. SORONG KLAYILI, Klayili, Sorong, Papua Barat",
+  "kab": "96.01",
+  "kec": "96.01.15",
+  "npsn": "69854720"
+ },
+ {
+  "input": "JL. RAJAWALI, Sorong Utara, Sorong, Papua Barat",
+  "kab": "96.71",
+  "kec": "96.71.05",
+  "npsn": "60404133"
+ },
+ {
+  "input": "Kota Sorong, Kec. Sorong Utara, JL. RAWA INDAH KM. 9,5",
+  "kab": "96.71",
+  "kec": "96.71.05",
+  "npsn": "60404132"
+ },
+ {
+  "input": "KAMPUNG ABIDON, Kec. Kepulauan Ayau, Kab. Raja Ampat, Papua Barat",
+  "kab": "96.03",
+  "kec": "96.03.23",
+  "npsn": "60404144"
+ },
+ {
+  "input": "KAMPUNG KLAFDALIM, Kec. Moiesgen, Kab. Sorong",
+  "kab": "96.01",
+  "kec": "96.01.17",
+  "npsn": "69854740"
  }
 ]

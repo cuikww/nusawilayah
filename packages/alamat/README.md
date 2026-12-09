@@ -44,8 +44,8 @@ A field that is not found is `null`; nothing is guessed. Low-confidence results 
 
 1. Phone, RT/RW, house number, block and postal code are cut out with patterns.
 2. The rest is normalized and abbreviations are expanded (`Jl`, `Kec`, `Kab`, `Bar.`, `Jaksel`, `Jogja`, ...; see [`src/kamus.json`](src/kamus.json), contributions welcome).
-3. Region names (current and former) are looked up exactly. Typos are matched fuzzily, but kecamatan and desa only inside the kabupaten and kecamatan already found, never across all 83,762 villages.
-4. Each candidate region is scored by how much of its hierarchy the text supports, plus the postal code. A village name with nothing above it counts for little, because the same names recur across Indonesia; `"Bandung"` alone is flagged ambiguous between Kota and Kabupaten.
+3. Region names (current and former) are looked up exactly. Spacing is ignored (`Bagan Sinembah` finds Bagansinembah) and typos are matched fuzzily, but kecamatan and desa only inside the kabupaten and kecamatan already found, never across all 83,762 villages.
+4. Each candidate region is scored by how much of its hierarchy the text supports, plus the postal code. Text that a reading leaves unexplained counts against it: a name labeled "kec."/"desa"/"kab." that it does not use, or a second kecamatan of the same kabupaten. A village name with nothing above it counts for little, because the same names recur across Indonesia; `"Bandung"` alone is flagged ambiguous between Kota and Kabupaten.
 
 ## Fill a picker from a pasted address
 
@@ -78,20 +78,20 @@ createParser({ provinces: ['51'] })      // only Bali: ~100 KB gzip (national in
 ## Accuracy
 
 <!-- bench:start -->
-| Metric | [Public school addresses](bench/sekolah.json) | [Hand-written](bench/cases.json) | v0.1 target |
+| Metric | [Public school addresses](bench/sekolah.json) | [Hand-written](bench/cases.json) | v0.3 target |
 | --- | --- | --- | --- |
-| Addresses | 300 | 44 | 300 |
-| kabupaten/kota | 100% | 100% | ≥ 95% |
-| kecamatan | 98% | 100% | ≥ 85% |
-| desa/kelurahan | not labeled | 100% | not measured yet |
-| confidently wrong (confidence ≥ 0.9 but wrong) | 0% | 0% | ≤ 3% |
+| Addresses | 1007 | 44 | 1,000 |
+| kabupaten/kota | 100% | 100% | ≥ 97% |
+| kecamatan | 98.6% | 100% | ≥ 92% |
+| desa/kelurahan | not labeled | 100% | ≥ 80% |
+| confidently wrong (confidence ≥ 0.9 but wrong) | 0.1% | 0% | ≤ 1% |
 <!-- bench:end -->
 
-CI fails below the v0.1 targets or when any metric drops more than 1 point below [`bench/baseline.json`](bench/baseline.json). After an intended change, run `pnpm bench:update` to rewrite the baseline and this table.
+CI fails below the PRD's v0.3 targets or when any metric drops more than 1 point below [`bench/baseline.json`](bench/baseline.json). After an intended change, run `pnpm bench:update` to rewrite the baseline and this table.
 
-**Public school addresses** ([`bench/sekolah.json`](bench/sekolah.json)): 300 schools from Dapodik, in every provinsi, with more for Jawa, Bali and Sumatra. Each input is the school's real street address plus its kecamatan and kabupaten/kota, rewritten in rotating styles (neat, lowercase without commas, reversed order, without level words, a typo, with the school name and a landmark, all caps). Labels are Dapodik's kecamatan and kabupaten/kota names matched to Kemendagri codes by exact name, independently of the parser. Dapodik has no desa/kelurahan, so that level is not labeled here. Rebuild it with `pnpm bench:sekolah <sekolah_indonesia.json>`. Source: [wahyusmktel/API-Sekolah-Indonesia](https://github.com/wahyusmktel/API-Sekolah-Indonesia) (MIT, © 2026 wahyusmktel), from Dapodik.
+**Public school addresses** ([`bench/sekolah.json`](bench/sekolah.json)): 1,007 schools from Dapodik, in every provinsi, with more for Jawa, Bali and Sumatra. Each input is the school's real street address plus its kecamatan and kabupaten/kota, rewritten in rotating styles (neat, lowercase without commas, reversed order, without level words, a typo, with the school name and a landmark, all caps). Labels are Dapodik's kecamatan and kabupaten/kota names matched to Kemendagri codes by exact name, independently of the parser. Dapodik has no desa/kelurahan, so that level is not labeled here. Rebuild it with `pnpm bench:sekolah <sekolah_indonesia.json>`. Source: [wahyusmktel/API-Sekolah-Indonesia](https://github.com/wahyusmktel/API-Sekolah-Indonesia) (MIT, © 2026 wahyusmktel), from Dapodik.
 
-Most misses on this set are kecamatan that have since been split: Dapodik still lists the old kecamatan, while the village named in the address is now in the new one. The parser gives those results low confidence.
+Most misses on this set are addresses that contradict their label: kecamatan split since Dapodik recorded them (the village named in the address is now in the new kecamatan), or an address that names two kecamatan. The parser gives those results confidence below 0.9. The one confident miss names "kecamatan Tompaso Barat" while Dapodik lists Tompaso; the parser follows the text.
 
 **Hand-written** ([`bench/cases.json`](bench/cases.json)): 44 synthetic addresses over real region names, written alongside the parser, so its numbers are optimistic. It is the only set with desa/kelurahan labels.
 
