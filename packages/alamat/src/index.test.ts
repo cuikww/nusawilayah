@@ -1,6 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { beforeAll, describe, expect, it } from 'vitest';
 import cases from '../bench/cases.json';
+import jakarta from '../bench/jakarta.json';
 import sekolah from '../bench/sekolah.json';
 import { createParser, format, type Parser } from './index.ts';
 import KODEPOS_PREFIX from './kodepos-prefix.ts';
@@ -95,11 +96,11 @@ it('kodepos-prefix.ts matches the data (run `pnpm kodepos-prefix` if not)', asyn
   for (const [prov, prefixes] of Object.entries(want)) expect(KODEPOS_PREFIX[prov]).toEqual([...prefixes].sort());
 });
 
-// Accuracy gate on two labeled sets: bench/sekolah.json (1,007 public school addresses, Dapodik) and bench/cases.json
-// (hand-written, with desa/kelurahan labels). Each must meet the PRD's v0.3 targets and stay within 1 point of
+// Accuracy gate on three labeled sets: bench/sekolah.json (1,007 public school addresses, Dapodik), bench/jakarta.json
+// (266 Jakarta schools, one per kelurahan, with kelurahan labels) and bench/cases.json (hand-written). Each must meet the PRD's v0.3 targets and stay within 1 point of
 // bench/baseline.json. After an intended change: `pnpm bench:update` rewrites the baseline and the table in README.md.
 type Case = { input: string; kab: string; kec?: string; kel?: string };
-const SETS: Record<string, Case[]> = { sekolah, cases };
+const SETS: Record<string, Case[]> = { sekolah, jakarta, cases };
 type Report = { cases: number; kabkota: number; kecamatan: number; kelurahan: number | null; confidentlyWrong: number };
 
 function measure(set: Case[]): Report {
@@ -125,15 +126,16 @@ it('meets the accuracy targets on the labeled sets', async () => {
   if ((import.meta as ImportMeta & { env: { MODE: string } }).env.MODE === 'baseline') {
     await writeFile(baselineUrl, `${JSON.stringify(reports, null, 2)}\n`);
     const pct = (x: number | null) => (x === null ? 'not labeled' : `${Math.round(x * 1000) / 10}%`);
-    const { sekolah: s, cases: c } = reports;
+    const sets = [reports.sekolah, reports.jakarta, reports.cases];
+    const row = (label: string, f: (r: Report) => string, target: string) => `| ${label} | ${sets.map(f).join(' | ')} | ${target} |`;
     const table = [
-      '| Metric | [Public school addresses](bench/sekolah.json) | [Hand-written](bench/cases.json) | v0.3 target |',
-      '| --- | --- | --- | --- |',
-      `| Addresses | ${s.cases} | ${c.cases} | 1,000 |`,
-      `| kabupaten/kota | ${pct(s.kabkota)} | ${pct(c.kabkota)} | ≥ 97% |`,
-      `| kecamatan | ${pct(s.kecamatan)} | ${pct(c.kecamatan)} | ≥ 92% |`,
-      `| desa/kelurahan | ${pct(s.kelurahan)} | ${pct(c.kelurahan)} | ≥ 80% |`,
-      `| confidently wrong (confidence ≥ 0.9 but wrong) | ${pct(s.confidentlyWrong)} | ${pct(c.confidentlyWrong)} | ≤ 1% |`,
+      '| Metric | [Public schools, Indonesia](bench/sekolah.json) | [Public schools, Jakarta](bench/jakarta.json) | [Hand-written](bench/cases.json) | v0.3 target |',
+      '| --- | --- | --- | --- | --- |',
+      row('Addresses', (r) => String(r.cases), '1,000'),
+      row('kabupaten/kota', (r) => pct(r.kabkota), '≥ 97%'),
+      row('kecamatan', (r) => pct(r.kecamatan), '≥ 92%'),
+      row('desa/kelurahan', (r) => pct(r.kelurahan), '≥ 80%'),
+      row('confidently wrong (confidence ≥ 0.9 but wrong)', (r) => pct(r.confidentlyWrong), '≤ 1%'),
     ].join('\n');
     const readme = await readFile(readmeUrl, 'utf8');
     await writeFile(readmeUrl, readme.replace(/(<!-- bench:start -->)[\s\S]*?(<!-- bench:end -->)/, `$1\n${table}\n$2`));

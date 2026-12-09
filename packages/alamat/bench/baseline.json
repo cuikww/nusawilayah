@@ -6,6 +6,13 @@
     "kelurahan": null,
     "confidentlyWrong": 0.0009930486593843098
   },
+  "jakarta": {
+    "cases": 266,
+    "kabkota": 1,
+    "kecamatan": 1,
+    "kelurahan": 0.9924812030075187,
+    "confidentlyWrong": 0
+  },
   "cases": {
     "cases": 44,
     "kabkota": 1,

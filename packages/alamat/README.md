@@ -78,13 +78,13 @@ createParser({ provinces: ['51'] })      // only Bali: ~100 KB gzip (national in
 ## Accuracy
 
 <!-- bench:start -->
-| Metric | [Public school addresses](bench/sekolah.json) | [Hand-written](bench/cases.json) | v0.3 target |
-| --- | --- | --- | --- |
-| Addresses | 1007 | 44 | 1,000 |
-| kabupaten/kota | 100% | 100% | ≥ 97% |
-| kecamatan | 98.6% | 100% | ≥ 92% |
-| desa/kelurahan | not labeled | 100% | ≥ 80% |
-| confidently wrong (confidence ≥ 0.9 but wrong) | 0.1% | 0% | ≤ 1% |
+| Metric | [Public schools, Indonesia](bench/sekolah.json) | [Public schools, Jakarta](bench/jakarta.json) | [Hand-written](bench/cases.json) | v0.3 target |
+| --- | --- | --- | --- | --- |
+| Addresses | 1007 | 266 | 44 | 1,000 |
+| kabupaten/kota | 100% | 100% | 100% | ≥ 97% |
+| kecamatan | 98.6% | 100% | 100% | ≥ 92% |
+| desa/kelurahan | not labeled | 99.2% | 100% | ≥ 80% |
+| confidently wrong (confidence ≥ 0.9 but wrong) | 0.1% | 0% | 0% | ≤ 1% |
 <!-- bench:end -->
 
 CI fails below the PRD's v0.3 targets or when any metric drops more than 1 point below [`bench/baseline.json`](bench/baseline.json). After an intended change, run `pnpm bench:update` to rewrite the baseline and this table.
@@ -93,7 +93,9 @@ CI fails below the PRD's v0.3 targets or when any metric drops more than 1 point
 
 Most misses on this set are addresses that contradict their label: kecamatan split since Dapodik recorded them (the village named in the address is now in the new kecamatan), or an address that names two kecamatan. The parser gives those results confidence below 0.9. The one confident miss names "kecamatan Tompaso Barat" while Dapodik lists Tompaso; the parser follows the text.
 
-**Hand-written** ([`bench/cases.json`](bench/cases.json)): 44 synthetic addresses over real region names, written alongside the parser, so its numbers are optimistic. It is the only set with desa/kelurahan labels.
+**Public schools, Jakarta** ([`bench/jakarta.json`](bench/jakarta.json)): one school per kelurahan from DKI Jakarta's "Database Sekolah" (2024), covering 266 of Jakarta's 267 kelurahan, with kelurahan labels. Same method: the real street address, region names matched by exact name, rotating styles, one of them without the kecamatan (inferred from the kelurahan). School names are left out. Rebuild it with `pnpm bench:jakarta <database-sekolah.csv>`. Source: [Satu Data Jakarta, via data.go.id](https://data.go.id/dataset/dataset/database-sekolah); the portal states no licence. Jakarta's kelurahan names are distinctive, so desa/kelurahan accuracy elsewhere in Indonesia, where village names repeat, is likely lower.
+
+**Hand-written** ([`bench/cases.json`](bench/cases.json)): 44 synthetic addresses over real region names, written alongside the parser, so its numbers are optimistic.
 
 Failing addresses are welcome: [open an issue](https://github.com/cuikww/nusawilayah/issues/new?template=alamat-gagal.yml), or add the input and the correct codes to `bench/cases.json` in a PR.
 

@@ -1,0 +1,1864 @@
+[
+ {
+  "input": "PULAU PRAMUKA RT 003/05, Kel. Pulau Panggang, Kec. Kepulauan Seribu Utara, Kepulauan Seribu",
+  "kab": "31.01",
+  "kec": "31.01.01",
+  "kel": "31.01.01.1001",
+  "npsn": "20107185"
+ },
+ {
+  "input": "pulau kelapa rt.02 rw.01 pulau kelapa kepulauan seribu utara kepulauan seribu",
+  "kab": "31.01",
+  "kec": "31.01.01",
+  "kel": "31.01.01.1002",
+  "npsn": "69768549"
+ },
+ {
+  "input": "Kepulauan Seribu, Kepulauan Seribu Utara, Pulau Harapan, PULAU SABIRA RT. 001/003",
+  "kab": "31.01",
+  "kec": "31.01.01",
+  "kel": "31.01.01.1003",
+  "npsn": "69768551"
+ },
+ {
+  "input": "jl. pulau nirwana rt. 002/03 pulau untung jawa kepulauan seribu selatan kepulauan seribu",
+  "kab": "31.01",
+  "kec": "31.01.02",
+  "kel": "31.01.02.1001",
+  "npsn": "69768536"
+ },
+ {
+  "input": "LAPANGAN HIJAU KEL. PULAU TIDUNG KEC. KEPULAUAN SERIBU SELATAN KEPULAUAN SERIBU",
+  "kab": "31.01",
+  "kec": "31.01.02",
+  "kel": "31.01.02.1002",
+  "npsn": "69768539"
+ },
+ {
+  "input": "PULAU LANCANG, Pulau Pari, Kepulauan Seribu, DKI Jakarta",
+  "kab": "31.01",
+  "kec": "31.01.02",
+  "kel": "31.01.02.1003",
+  "npsn": "69768544"
+ },
+ {
+  "input": "JL BATU III RT 008/ RW 001 KEL. GAMBIR KEC. GAMBIR JAKARTA PUSAT",
+  "kab": "31.71",
+  "kec": "31.71.01",
+  "kel": "31.71.01.1001",
+  "npsn": "69974460"
+ },
+ {
+  "input": "jl. taman cilamaya cideng gambir jakarta pusat",
+  "kab": "31.71",
+  "kec": "31.71.01",
+  "kel": "31.71.01.1002",
+  "npsn": "69820339"
+ },
+ {
+  "input": "jl. kh hasyim ashari no. 26 rt. 001/rw.007 petojo utara gambir jakarta pusat",
+  "kab": "31.71",
+  "kec": "31.71.01",
+  "kel": "31.71.01.1003",
+  "npsn": "70025781"
+ },
+ {
+  "input": "JL. ABDUL MUIS NO. 44, Petojo Selatan, Jakarta Pusat, DKI Jakarta",
+  "kab": "31.71",
+  "kec": "31.71.01",
+  "kel": "31.71.01.1004",
+  "npsn": "20100108"
+ },
+ {
+  "input": "Jl. Ir. H. Juanda No. 29, Kebon Kelapa, Gambir, Jakpus",
+  "kab": "31.71",
+  "kec": "31.71.01",
+  "kel": "31.71.01.1005",
+  "npsn": "69995721"
+ },
+ {
+  "input": "Jl. Setiakawan III/25, Duri Pulo, Gambir, Jakpus",
+  "kab": "31.71",
+  "kec": "31.71.01",
+  "kel": "31.71.01.1006",
+  "npsn": "20106421"
+ },
+ {
+  "input": "JL. KARTINI RAYA NO. 10 - 11 KEL. PASAR BARU KEC. SAWAH BESAR JAKARTA PUSAT",
+  "kab": "31.71",
+  "kec": "31.71.02",
+  "kel": "31.71.02.1001",
+  "npsn": "20106371"
+ },
+ {
+  "input": "JL. D GG VIII RT 010 RW 05 NO 28 KEL. KARANG ANYAR KEC. SAWAH BESAR JAKARTA PUSAT",
+  "kab": "31.71",
+  "kec": "31.71.02",
+  "kel": "31.71.02.1002",
+  "npsn": "69971242"
+ },
+ {
+  "input": "jl. dwi warna raya no. 1-3 kartini sawah besar jakarta pusat",
+  "kab": "31.71",
+  "kec": "31.71.02",
+  "kel": "31.71.02.1003",
+  "npsn": "20106432"
+ },
+ {
+  "input": "JL. RAJAWALI SELATAN 2 NO. 1, Gunung Sahari Utara, Sawah Besar, Jakpus",
+  "kab": "31.71",
+  "kec": "31.71.02",
+  "kel": "31.71.02.1004",
+  "npsn": "20107258"
+ },
+ {
+  "input": "Jl. Mangga Besar Raya No. 135, Mangga Dua Selatan, Jakarta Pusat, DKI Jakarta",
+  "kab": "31.71",
+  "kec": "31.71.02",
+  "kel": "31.71.02.1005",
+  "npsn": "69820380"
+ },
+ {
+  "input": "JL. KEPU DALAM X KEL. KEMAYORAN KEC. KEMAYORAN JAKARTA PUSAT",
+  "kab": "31.71",
+  "kec": "31.71.03",
+  "kel": "31.71.03.1001",
+  "npsn": "20104626"
+ },
+ {
+  "input": "jl. kebon kosong raya no. 25 kebon kosong kemayoran jakarta pusat",
+  "kab": "31.71",
+  "kec": "31.71.03",
+  "kel": "31.71.03.1002",
+  "npsn": "70010985"
+ },
+ {
+  "input": "Jl.Cempaka Wangi III No.1 Kel. Harapna Mulia Kec. Kemayoran",
+  "kab": "31.71",
+  "kec": "31.71.03",
+  "kel": "31.71.03.1003",
+  "npsn": "69820326"
+ },
+ {
+  "input": "Jakarta Pusat, Kemayoran, Serdang, Jl. Lapangan Pors Rt. 015/04",
+  "kab": "31.71",
+  "kec": "31.71.03",
+  "kel": "31.71.03.1004",
+  "npsn": "20104676"
+ },
+ {
+  "input": "JL. GARUDA NO. 33 KEMAYORAN, Gunung Sahari Selatan, Kemayoran, Jakpus",
+  "kab": "31.71",
+  "kec": "31.71.03",
+  "kel": "31.71.03.1005",
+  "npsn": "20100115"
+ },
+ {
+  "input": "JL. CEMPAKA BARU TIMUR RAYA I NO,1 JAKARTA, Cempaka Baru, Jakarta Pusat, DKI Jakarta",
+  "kab": "31.71",
+  "kec": "31.71.03",
+  "kel": "31.71.03.1006",
+  "npsn": "20177910"
+ },
+ {
+  "input": "Jl. Ranjau No. 13, Sumur Batu, Kemayoran, Jakpus",
+  "kab": "31.71",
+  "kec": "31.71.03",
+  "kel": "31.71.03.1007",
+  "npsn": "20104818"
+ },
+ {
+  "input": "JL. KALIBARU TIMUR V NO.1, Kel. Utan Panjang, Kec. Kemayoran, Jakarta Pusat",
+  "kab": "31.71",
+  "kec": "31.71.03",
+  "kel": "31.71.03.1008",
+  "npsn": "20100185"
+ },
+ {
+  "input": "Jl. Abdul Rahman Saleh I/ 8, Kel. Senen, Kec. Senen, Jakarta Pusat",
+  "kab": "31.71",
+  "kec": "31.71.04",
+  "kel": "31.71.04.1001",
+  "npsn": "20104674"
+ },
+ {
+  "input": "JL. KRAMAT RAYA NO. 134 KEL. KENARI KEC. SENEN JAKARTA PUSAT",
+  "kab": "31.71",
+  "kec": "31.71.04",
+  "kel": "31.71.04.1002",
+  "npsn": "20106435"
+ },
+ {
+  "input": "Jl. Salemba Raya No. 15 Pasar Kenari, Paseban, Senen, Jakpus",
+  "kab": "31.71",
+  "kec": "31.71.04",
+  "kel": "31.71.04.1003",
+  "npsn": "69989245"
+ },
+ {
+  "input": "Jl. Kramat Raya No. 67, Kel. Kramat, Kec. Senen, Jakarta Pusat",
+  "kab": "31.71",
+  "kec": "31.71.04",
+  "kel": "31.71.04.1004",
+  "npsn": "20106434"
+ },
+ {
+  "input": "Jl. Kembang Raya No.24 RT.009/002, Kwitang, Jakarta Pusat, DKI Jakarta",
+  "kab": "31.71",
+  "kec": "31.71.04",
+  "kel": "31.71.04.1005",
+  "npsn": "69940341"
+ },
+ {
+  "input": "JL. KALIBARU TIMUR V / 13-15 KEL. BUNGUR KEC. SENEN JAKARTA PUSAT",
+  "kab": "31.71",
+  "kec": "31.71.04",
+  "kel": "31.71.04.1006",
+  "npsn": "20106362"
+ },
+ {
+  "input": "Jl. Rawasari Barat 7 Kel. Cempaka uPtih Timur Kec. Cempaka Putih",
+  "kab": "31.71",
+  "kec": "31.71.05",
+  "kel": "31.71.05.1001",
+  "npsn": "20109461"
+ },
+ {
+  "input": "Jl. Cempaka Putih Barat XIV No. F15, RT. 006 RW. 012, Kel. Cempaka Putih Barat, Kec. Cempaka Putih, Jakarta Pusat",
+  "kab": "31.71",
+  "kec": "31.71.05",
+  "kel": "31.71.05.1002",
+  "npsn": "70011371"
+ },
+ {
+  "input": "Jl. Percetakan Negara Xi. A, Rawasari, Jakarta Pusat, DKI Jakarta",
+  "kab": "31.71",
+  "kec": "31.71.05",
+  "kel": "31.71.05.1003",
+  "npsn": "20104671"
+ },
+ {
+  "input": "Jl. Anyer No. 7, Menteng, Menteng, Jakpus",
+  "kab": "31.71",
+  "kec": "31.71.06",
+  "kel": "31.71.06.1001",
+  "npsn": "20106443"
+ },
+ {
+  "input": "JL. Matraman Dalam II RT.003 RW.008 Kel. Pegagnsaan Kec. Menteng",
+  "kab": "31.71",
+  "kec": "31.71.06",
+  "kel": "31.71.06.1002",
+  "npsn": "69961008"
+ },
+ {
+  "input": "JL. CIKINI RAYA 74-76 KEL. CIKINI KEC. MENTENG JAKARTA PUSAT",
+  "kab": "31.71",
+  "kec": "31.71.06",
+  "kel": "31.71.06.1003",
+  "npsn": "20106427"
+ },
+ {
+  "input": "JL. Dr. GSSY Ratulangi No.5, Gondangdia, Jakarta Pusat, DKI Jakarta",
+  "kab": "31.71",
+  "kec": "31.71.06",
+  "kel": "31.71.06.1004",
+  "npsn": "20106425"
+ },
+ {
+  "input": "Jl. Menteng Raya 64, Kebon Sirih, Jakarta Pusat, DKI Jakarta",
+  "kab": "31.71",
+  "kec": "31.71.06",
+  "kel": "31.71.06.1005",
+  "npsn": "20106369"
+ },
+ {
+  "input": "sentral senayan i gf - 101a jl. asia afrika rt. 001 rw. 001 jakarta pusat gelora tanah abang jakarta pusat",
+  "kab": "31.71",
+  "kec": "31.71.07",
+  "kel": "31.71.07.1001",
+  "npsn": "70048584"
+ },
+ {
+  "input": "JL. GATOT SUBROTO KAV 35-39, Kel. Bendungan Hilir, Kec. Tanah Abang, Jakarta Pusat",
+  "kab": "31.71",
+  "kec": "31.71.07",
+  "kel": "31.71.07.1002",
+  "npsn": "P9926238"
+ },
+ {
+  "input": "JL. KARET PASAR BARU TIMUR II, Kel. Karet Tengsin, Kec. Tanah Abang, Jakarta Pusat",
+  "kab": "31.71",
+  "kec": "31.71.07",
+  "kel": "31.71.07.1003",
+  "npsn": "20100167"
+ },
+ {
+  "input": "Jl. Petamburan V/67, Kel. Petamburan, Kec. Tanah Abang, Jakarta Pusat",
+  "kab": "31.71",
+  "kec": "31.71.07",
+  "kel": "31.71.07.1004",
+  "npsn": "20106437"
+ },
+ {
+  "input": "JL. SABENI NO. 12 KEL. KEBON MELATI KEC. TANAH ABANG JAKARTA PUSAT",
+  "kab": "31.71",
+  "kec": "31.71.07",
+  "kel": "31.71.07.1005",
+  "npsn": "20104607"
+ },
+ {
+  "input": "Jakarta Pusat, Tanah Abang, Kebon Kacang, JL. KH. MAS MANSYUR NO.25",
+  "kab": "31.71",
+  "kec": "31.71.07",
+  "kel": "31.71.07.1006",
+  "npsn": "20100118"
+ },
+ {
+  "input": "Jl. Hati Suci No. 7 Kel. Kampugn Bali Kec. Tanah Abang",
+  "kab": "31.71",
+  "kec": "31.71.07",
+  "kel": "31.71.07.1007",
+  "npsn": "20104573"
+ },
+ {
+  "input": "Jl. Percetakan Negara I Kel. Joha rBaru Kec. Johar Baru",
+  "kab": "31.71",
+  "kec": "31.71.08",
+  "kel": "31.71.08.1001",
+  "npsn": "20106420"
+ },
+ {
+  "input": "jl kampung rawa sawah i no. 20 rt.003 rw.006 kampung rawa johar baru jakarta pusat",
+  "kab": "31.71",
+  "kec": "31.71.08",
+  "kel": "31.71.08.1002",
+  "npsn": "20109922"
+ },
+ {
+  "input": "jl. topaz rt.005 rw.002 galur johar baru jakarta pusat",
+  "kab": "31.71",
+  "kec": "31.71.08",
+  "kel": "31.71.08.1003",
+  "npsn": "69974452"
+ },
+ {
+  "input": "JL. KRESNA NO.22 KEL. TANAH TINGGI KEC. JOHAR BARU JAKARTA PUSAT",
+  "kab": "31.71",
+  "kec": "31.71.08",
+  "kel": "31.71.08.1004",
+  "npsn": "20106426"
+ },
+ {
+  "input": "JL. BANDENGAN UTARA 80 KEL. PENJARINGAN KEC. PENJARINGAN JAKARTA UTARA",
+  "kab": "31.72",
+  "kec": "31.72.01",
+  "kel": "31.72.01.1001",
+  "npsn": "20100770"
+ },
+ {
+  "input": "JL. PURI NIAGA GRISENDA F2/5 PANTAI INDAH TIMUR, Kel. Kamal Muara, Kec. Penjaringan, Jakarta Utara",
+  "kab": "31.72",
+  "kec": "31.72.01",
+  "kel": "31.72.01.1002",
+  "npsn": "P9908831"
+ },
+ {
+  "input": "Jakarta Utara, Penjaringan, Kapuk Muara, Villa Kapuk Mas Selatan I Blok H4 No.1",
+  "kab": "31.72",
+  "kec": "31.72.01",
+  "kel": "31.72.01.1003",
+  "npsn": "20106483"
+ },
+ {
+  "input": "Jl. Moa No.52-52A Teluk Gong Jakarta Utara Kel. Pejgaalan Kec. Penjaringan",
+  "kab": "31.72",
+  "kec": "31.72.01",
+  "kel": "31.72.01.1004",
+  "npsn": "20177832"
+ },
+ {
+  "input": "Jl. Pluit Timur Blok B1, Pluit, Penjaringan, Jakut",
+  "kab": "31.72",
+  "kec": "31.72.01",
+  "kel": "31.72.01.1005",
+  "npsn": "20106528"
+ },
+ {
+  "input": "Muara Bahari Gg. Bak Air II/29 Rt.002/013, Kel. Tanjung Priok, Kec. Tanjung Priok, Jakarta Utara",
+  "kab": "31.72",
+  "kec": "31.72.02",
+  "kel": "31.72.02.1001",
+  "npsn": "20105046"
+ },
+ {
+  "input": "Jl. Sunter Jaya VI No. 16 Kel. Suntre Jaya Kec. Tanjung Priok",
+  "kab": "31.72",
+  "kec": "31.72.02",
+  "kel": "31.72.02.1002",
+  "npsn": "20106451"
+ },
+ {
+  "input": "JL.SUNTER BISMA XIV BLOK C/6, Kel. Papanggo, Kec. Tanjung Priok, Jakarta Utara",
+  "kab": "31.72",
+  "kec": "31.72.02",
+  "kel": "31.72.02.1003",
+  "npsn": "69857017"
+ },
+ {
+  "input": "Jl. Gadang I No.21 Kel. Sunga iBambu Kec. Tanjung Priok",
+  "kab": "31.72",
+  "kec": "31.72.02",
+  "kel": "31.72.02.1004",
+  "npsn": "20105026"
+ },
+ {
+  "input": "JL. LAGOA KANAL KOMP. TNI AD KEL. KEBON BAWANG KEC. TANJUNG PRIOK JAKARTA UTARA",
+  "kab": "31.72",
+  "kec": "31.72.02",
+  "kel": "31.72.02.1005",
+  "npsn": "20105041"
+ },
+ {
+  "input": "JL. SUNTER PERMAI RAYA NO 8, Sunter Agung, Tanjung Priok, Jakut",
+  "kab": "31.72",
+  "kec": "31.72.02",
+  "kel": "31.72.02.1006",
+  "npsn": "20105055"
+ },
+ {
+  "input": "Jl. Warakas Iv Gg. 18 No. 35 Rt. 05/13, Warakas, Tanjung Priok, Jakut",
+  "kab": "31.72",
+  "kec": "31.72.02",
+  "kel": "31.72.02.1007",
+  "npsn": "20105010"
+ },
+ {
+  "input": "JL. YOS SUDARSO LORONG 100 KEL. KOJA KEC. KOJA JAKARTA UTARA",
+  "kab": "31.72",
+  "kec": "31.72.03",
+  "kel": "31.72.03.1001",
+  "npsn": "20105112"
+ },
+ {
+  "input": "Jl. Kramat Jaya Gg.VIII Blok R, Tugu Utara, Jakarta Utara, DKI Jakarta",
+  "kab": "31.72",
+  "kec": "31.72.03",
+  "kel": "31.72.03.1002",
+  "npsn": "20104963"
+ },
+ {
+  "input": "JL. LAGOA GG. III NO.1-3-5 KEL. LAGOA KEC. KOJA JAKARTA UTARA",
+  "kab": "31.72",
+  "kec": "31.72.03",
+  "kel": "31.72.03.1003",
+  "npsn": "20105054"
+ },
+ {
+  "input": "Jl. Seroja No. 2, Rawa Badak Utara, Jakarta Utara, DKI Jakarta",
+  "kab": "31.72",
+  "kec": "31.72.03",
+  "kel": "31.72.03.1004",
+  "npsn": "20104976"
+ },
+ {
+  "input": "Jl. Pegangsaan Dua No 21, Tugu Selatan, Koja, Jakut",
+  "kab": "31.72",
+  "kec": "31.72.03",
+  "kel": "31.72.03.1005",
+  "npsn": "20109251"
+ },
+ {
+  "input": "Jl. Bandar II No. 28, Rawa Badak Selatan, Koja, Jakut",
+  "kab": "31.72",
+  "kec": "31.72.03",
+  "kel": "31.72.03.1006",
+  "npsn": "20105113"
+ },
+ {
+  "input": "Jl. Kelapa Dua No. 7 RT.014/03 Kel. Cilnicing Kec. Cilincing",
+  "kab": "31.72",
+  "kec": "31.72.04",
+  "kel": "31.72.04.1001",
+  "npsn": "20105011"
+ },
+ {
+  "input": "jl. camar rt.010 rw.006 sukapura cilincing jakarta utara",
+  "kab": "31.72",
+  "kec": "31.72.04",
+  "kel": "31.72.04.1002",
+  "npsn": "70045023"
+ },
+ {
+  "input": "Jl. Marunda Baru Iv No. 1, Kel. Marunda, Kec. Cilincing, Jakarta Utara",
+  "kab": "31.72",
+  "kec": "31.72.04",
+  "kel": "31.72.04.1003",
+  "npsn": "20100766"
+ },
+ {
+  "input": "Jl. Kalibaru Timur VI C Rt.013 Rw.013 No.24, Kel. Kalibaru, Kec. Cilincing, Jakarta Utara",
+  "kab": "31.72",
+  "kec": "31.72.04",
+  "kel": "31.72.04.1004",
+  "npsn": "69910769"
+ },
+ {
+  "input": "semper timur semper timur cilincing jakarta utara",
+  "kab": "31.72",
+  "kec": "31.72.04",
+  "kel": "31.72.04.1005",
+  "npsn": "20105047"
+ },
+ {
+  "input": "Jl. Raya Rorotan No.1 Rt. 01/10, Rorotan, Jakarta Utara, DKI Jakarta",
+  "kab": "31.72",
+  "kec": "31.72.04",
+  "kel": "31.72.04.1006",
+  "npsn": "20106452"
+ },
+ {
+  "input": "Jakarta Utara, Cilincing, Semper Barat, Jl. Tipar Timur",
+  "kab": "31.72",
+  "kec": "31.72.04",
+  "kel": "31.72.04.1007",
+  "npsn": "20105025"
+ },
+ {
+  "input": "Jl. Pademangan Ujung Blok D Kel. Pademanagn Timur Kec. Pademangan",
+  "kab": "31.72",
+  "kec": "31.72.05",
+  "kel": "31.72.05.1001",
+  "npsn": "20105040"
+ },
+ {
+  "input": "Jl. Budi Mulia Rt.008 Rw.011 No. 135A, Kel. Pademangan Barat, Kec. Pademangan, Jakarta Utara",
+  "kab": "31.72",
+  "kec": "31.72.05",
+  "kel": "31.72.05.1002",
+  "npsn": "69857158"
+ },
+ {
+  "input": "Jl. Lodan Dalam II / 17, Ancol, Jakarta Utara, DKI Jakarta",
+  "kab": "31.72",
+  "kec": "31.72.05",
+  "kel": "31.72.05.1003",
+  "npsn": "20105029"
+ },
+ {
+  "input": "JL. PERINTIS KEMERDEKAAN Kel. Kelapa Gdaing Timur Kec. Kelapa Gading",
+  "kab": "31.72",
+  "kec": "31.72.06",
+  "kel": "31.72.06.1001",
+  "npsn": "20100775"
+ },
+ {
+  "input": "Kp. Rawa Indah No.30 Rt.007 Rw.03, Pegangsaan Dua, Jakarta Utara, DKI Jakarta",
+  "kab": "31.72",
+  "kec": "31.72.06",
+  "kel": "31.72.06.1002",
+  "npsn": "69962511"
+ },
+ {
+  "input": "Jakarta Utara, Kelapa Gading, Kelapa Gading Barat, Jl. Tangguh Raya Komplek TNI-AL",
+  "kab": "31.72",
+  "kec": "31.72.06",
+  "kel": "31.72.06.1003",
+  "npsn": "20106524"
+ },
+ {
+  "input": "PULO HARAPAN INDAH, Cengkareng Barat, Jakarta Barat, DKI Jakarta",
+  "kab": "31.73",
+  "kec": "31.73.01",
+  "kel": "31.73.01.1001",
+  "npsn": "20112446"
+ },
+ {
+  "input": "jl. kosambi selatan raya  no. 1 duri kosambi cengkareng jakarta barat",
+  "kab": "31.73",
+  "kec": "31.73.01",
+  "kel": "31.73.01.1002",
+  "npsn": "20101613"
+ },
+ {
+  "input": "Jakarta Barat, Cengkareng, Rawa Buaya, JL. CARINA SAYANG BLOK Z/6-9",
+  "kab": "31.73",
+  "kec": "31.73.01",
+  "kel": "31.73.01.1003",
+  "npsn": "20110933"
+ },
+ {
+  "input": "Jl. Zamrud RT 012/007, Kedaung Kali Angke, Jakarta Barat, DKI Jakarta",
+  "kab": "31.73",
+  "kec": "31.73.01",
+  "kel": "31.73.01.1004",
+  "npsn": "20101971"
+ },
+ {
+  "input": "JL. TAMAN CENGKARENG INDAH, Kapuk, Jakarta Barat, DKI Jakarta",
+  "kab": "31.73",
+  "kec": "31.73.01",
+  "kel": "31.73.01.1005",
+  "npsn": "20110918"
+ },
+ {
+  "input": "jalan akasia v rt 015/012 no.18 cengkareng timur cengkareng jakarta barat",
+  "kab": "31.73",
+  "kec": "31.73.01",
+  "kel": "31.73.01.1006",
+  "npsn": "20177830"
+ },
+ {
+  "input": "JL. DR. SUSILO I/388 Kel. Grgool Kec. Grogol Petamburan",
+  "kab": "31.73",
+  "kec": "31.73.02",
+  "kel": "31.73.02.1001",
+  "npsn": "20110905"
+ },
+ {
+  "input": "JL. TG. DUREN BARAT III, Tanjung Duren Utara, Jakarta Barat, DKI Jakarta",
+  "kab": "31.73",
+  "kec": "31.73.02",
+  "kel": "31.73.02.1002",
+  "npsn": "20111056"
+ },
+ {
+  "input": "Jl. Rawa Kepa XIII No.1 RT.003/013, Tomang, Grogol Petamburan, Jakbar",
+  "kab": "31.73",
+  "kec": "31.73.02",
+  "kel": "31.73.02.1003",
+  "npsn": "69981533"
+ },
+ {
+  "input": "JL. SATRIA IV BLOK C NO.54-55 RT.009/04 KEL. JELAMBAR KEC. GROGOL PETAMBURAN JAKARTA BARAT",
+  "kab": "31.73",
+  "kec": "31.73.02",
+  "kel": "31.73.02.1004",
+  "npsn": "20111041"
+ },
+ {
+  "input": "JL. TG. DUREN DALAM IV/25 Kel. Tanjung Druen Selatan Kec. Grogol Petamburan",
+  "kab": "31.73",
+  "kec": "31.73.02",
+  "kel": "31.73.02.1005",
+  "npsn": "20110989"
+ },
+ {
+  "input": "Jl. Seni Budaya VI No. 4, Kel. Jelambar Baru, Kec. Grogol Petamburan, Jakarta Barat",
+  "kab": "31.73",
+  "kec": "31.73.02",
+  "kel": "31.73.02.1006",
+  "npsn": "20105659"
+ },
+ {
+  "input": "JL. DAMAI I NO. 12 KEL. WIJAYA KUSUMA KEC. GROGOL PETAMBURAN JAKARTA BARAT",
+  "kab": "31.73",
+  "kec": "31.73.02",
+  "kel": "31.73.02.1007",
+  "npsn": "20111052"
+ },
+ {
+  "input": "JL. MANGGA BESAR VI SEL. NO. 84, Kel. Taman Sari, Kec. Taman Sari, Jakarta Barat",
+  "kab": "31.73",
+  "kec": "31.73.03",
+  "kel": "31.73.03.1001",
+  "npsn": "20111055"
+ },
+ {
+  "input": "JL. TALIB I NO. 35-37, Krukut, Taman Sari, Jakbar",
+  "kab": "31.73",
+  "kec": "31.73.03",
+  "kel": "31.73.03.1002",
+  "npsn": "20101608"
+ },
+ {
+  "input": "Jl.Kebon Jeruk VII No. 5, Maphar, Taman Sari, Jakbar",
+  "kab": "31.73",
+  "kec": "31.73.03",
+  "kel": "31.73.03.1003",
+  "npsn": "20105401"
+ },
+ {
+  "input": "Jakarta Barat, Taman Sari, Tangki, JL. MANGGA BESAR RAYA NO. 39",
+  "kab": "31.73",
+  "kec": "31.73.03",
+  "kel": "31.73.03.1004",
+  "npsn": "20110902"
+ },
+ {
+  "input": "Jakarta Barat, Taman Sari, Mangga Besar, Jl. Sekolah Tangki No. 141",
+  "kab": "31.73",
+  "kec": "31.73.03",
+  "kel": "31.73.03.1005",
+  "npsn": "20105393"
+ },
+ {
+  "input": "Jakarta Barat, Taman Sari, Keagungan, Jl.Keadilan Raya",
+  "kab": "31.73",
+  "kec": "31.73.03",
+  "kel": "31.73.03.1006",
+  "npsn": "69790616"
+ },
+ {
+  "input": "Jl. Kemenangan Dalam 8 No. 1a, Kel. Glodok, Kec. Taman Sari, Jakarta Barat",
+  "kab": "31.73",
+  "kec": "31.73.03",
+  "kel": "31.73.03.1007",
+  "npsn": "20109576"
+ },
+ {
+  "input": "Jl. P. Jayakarta No. 1, Pinangsia, Jakarta Barat, DKI Jakarta",
+  "kab": "31.73",
+  "kec": "31.73.03",
+  "kel": "31.73.03.1008",
+  "npsn": "20105657"
+ },
+ {
+  "input": "EKS SDN TAMBORA 01, 02,03 JL.PERNIAGAAN NO 31 KELURAHAN TAMBORA Kel. Tabmora Kec. Tambora",
+  "kab": "31.73",
+  "kec": "31.73.04",
+  "kel": "31.73.04.1001",
+  "npsn": "69988567"
+ },
+ {
+  "input": "jl. kalianyar v no.28 rt 009/03 kali anyar tambora jakarta barat",
+  "kab": "31.73",
+  "kec": "31.73.04",
+  "kel": "31.73.04.1002",
+  "npsn": "69790668"
+ },
+ {
+  "input": "JL. DURI RAYA KEL. DURI UTARA KEC. TAMBORA JAKARTA BARAT",
+  "kab": "31.73",
+  "kec": "31.73.04",
+  "kel": "31.73.04.1003",
+  "npsn": "20101662"
+ },
+ {
+  "input": "Jl. Tanah Sareal XVIII No. 17a, Kel. Tanah Sereal, Kec. Tambora, Jakarta Barat",
+  "kab": "31.73",
+  "kec": "31.73.04",
+  "kel": "31.73.04.1004",
+  "npsn": "20105653"
+ },
+ {
+  "input": "JL. K. H. MOCH MANSYUR NO. 19-21-25, Kel. Krendang, Kec. Tambora, Jakarta Barat",
+  "kab": "31.73",
+  "kec": "31.73.04",
+  "kel": "31.73.04.1005",
+  "npsn": "20101687"
+ },
+ {
+  "input": "Jembatan besi II No.26, Kel. Jembatan Besi, Kec. Tambora, Jakarta Barat",
+  "kab": "31.73",
+  "kec": "31.73.04",
+  "kel": "31.73.04.1006",
+  "npsn": "20110931"
+ },
+ {
+  "input": "Jl. Samarasa I Dalam No. 50, Angke, Tambora, Jakbar",
+  "kab": "31.73",
+  "kec": "31.73.04",
+  "kel": "31.73.04.1007",
+  "npsn": "20105640"
+ },
+ {
+  "input": "JL. SAWAH LIO IV NO. 8-B, Jembatan Lima, Tambora, Jakbar",
+  "kab": "31.73",
+  "kec": "31.73.04",
+  "kel": "31.73.04.1008",
+  "npsn": "20110930"
+ },
+ {
+  "input": "Jl. Mesjid Pekojan No. 161-163 Kel. Peokjan Kec. Tambora",
+  "kab": "31.73",
+  "kec": "31.73.04",
+  "kel": "31.73.04.1009",
+  "npsn": "20105463"
+ },
+ {
+  "input": "Jl. Tiang Bendera II No.120 AA, Roa Malaka, Tambora, Jakbar",
+  "kab": "31.73",
+  "kec": "31.73.04",
+  "kel": "31.73.04.1010",
+  "npsn": "20105604"
+ },
+ {
+  "input": "Jl. Duri Selatan V No. 29, Duri Selatan, Jakarta Barat, DKI Jakarta",
+  "kab": "31.73",
+  "kec": "31.73.04",
+  "kel": "31.73.04.1011",
+  "npsn": "20105648"
+ },
+ {
+  "input": "JALAN CITRUN NO.14A RT 03/ RW 010, Kel. Kebon Jeruk, Kec. Kebon Jeruk, Jakarta Barat",
+  "kab": "31.73",
+  "kec": "31.73.05",
+  "kel": "31.73.05.1001",
+  "npsn": "20177835"
+ },
+ {
+  "input": "JL. HARUN RAYA RT. 008/07 No 49, Sukabumi Utara, Jakarta Barat, DKI Jakarta",
+  "kab": "31.73",
+  "kec": "31.73.05",
+  "kel": "31.73.05.1002",
+  "npsn": "20101188"
+ },
+ {
+  "input": "JL. PAHLAWAN III RT.002/05 NO.46, Kel. Sukabumi Selatan, Kec. Kebon Jeruk, Jakarta Barat",
+  "kab": "31.73",
+  "kec": "31.73.05",
+  "kel": "31.73.05.1003",
+  "npsn": "20110998"
+ },
+ {
+  "input": "Jakarta Barat, Kebon Jeruk, Kelapa Dua, Jl. Sasak I no.17 RT.003/02",
+  "kab": "31.73",
+  "kec": "31.73.05",
+  "kel": "31.73.05.1004",
+  "npsn": "69856700"
+ },
+ {
+  "input": "Komplek Greenville Blok X No.1-1 RT.12/9 Kel. Dur iKepa Kec. Kebon Jeruk",
+  "kab": "31.73",
+  "kec": "31.73.05",
+  "kel": "31.73.05.1005",
+  "npsn": "70000089"
+ },
+ {
+  "input": "Jakarta Barat, Kebon Jeruk, Kedoya Utara, Jl. Surya Utama No. 88i, Sunrise Garden",
+  "kab": "31.73",
+  "kec": "31.73.05",
+  "kel": "31.73.05.1006",
+  "npsn": "20111040"
+ },
+ {
+  "input": "jl. puri kembangan no. 2 kedoya selatan kebon jeruk jakarta barat",
+  "kab": "31.73",
+  "kec": "31.73.05",
+  "kel": "31.73.05.1007",
+  "npsn": "20101670"
+ },
+ {
+  "input": "bulak teko jln. kamboja ii no. 83 rt/rw: 001/011 kalideres kalideres jakarta barat",
+  "kab": "31.73",
+  "kec": "31.73.06",
+  "kel": "31.73.06.1001",
+  "npsn": "70003205"
+ },
+ {
+  "input": "Jakarta Barat, Kalideres, Semanan, Jl. Daan Mogot KM 16, RT. 009, RW. 001",
+  "kab": "31.73",
+  "kec": "31.73.06",
+  "kel": "31.73.06.1002",
+  "npsn": "70046362"
+ },
+ {
+  "input": "JL. KAPUK KAMAL RT. 001/01 Kel. Tega lAlur Kec. Kalideres",
+  "kab": "31.73",
+  "kec": "31.73.06",
+  "kel": "31.73.06.1003",
+  "npsn": "20111058"
+ },
+ {
+  "input": "Jakarta Barat, Kalideres, Kamal, Jl. Prepedan Dalam Rt. 012/09 No. 38",
+  "kab": "31.73",
+  "kec": "31.73.06",
+  "kel": "31.73.06.1004",
+  "npsn": "20106850"
+ },
+ {
+  "input": "JL. PETA UTARA BARU NO. 4, Pegadungan, Jakarta Barat, DKI Jakarta",
+  "kab": "31.73",
+  "kec": "31.73.06",
+  "kel": "31.73.06.1005",
+  "npsn": "20111057"
+ },
+ {
+  "input": "JL. H. JUNAIDINO.79 RT. 001 RW. 017 KEL. PALMERAH KEC. PAL MERAH JAKARTA BARAT",
+  "kab": "31.73",
+  "kec": "31.73.07",
+  "kel": "31.73.07.1001",
+  "npsn": "20101601"
+ },
+ {
+  "input": "Jakarta Barat, Pal Merah, Slipi, JL. X-III AIPDA KS TUBUN II/III NO 7",
+  "kab": "31.73",
+  "kec": "31.73.07",
+  "kel": "31.73.07.1002",
+  "npsn": "69774558"
+ },
+ {
+  "input": "Jl. Kota Bambu Utara II No. 08, Kota Bambu Utara, Jakarta Barat, DKI Jakarta",
+  "kab": "31.73",
+  "kec": "31.73.07",
+  "kel": "31.73.07.1003",
+  "npsn": "20101637"
+ },
+ {
+  "input": "Jl. Semangka III No.10 RT.014/008, Jatipulo, Jakarta Barat, DKI Jakarta",
+  "kab": "31.73",
+  "kec": "31.73.07",
+  "kel": "31.73.07.1004",
+  "npsn": "69981538"
+ },
+ {
+  "input": "jl. sakti iv kemanggisan kemanggisan pal merah jakarta barat",
+  "kab": "31.73",
+  "kec": "31.73.07",
+  "kel": "31.73.07.1005",
+  "npsn": "20110908"
+ },
+ {
+  "input": "jl. kota bambu selatan vi no. 3 kota bambu selatan pal merah jakarta barat",
+  "kab": "31.73",
+  "kec": "31.73.07",
+  "kel": "31.73.07.1006",
+  "npsn": "20111036"
+ },
+ {
+  "input": "Jl. H. Mading RT 006 RW 02 No.58 Kel. Kembanagn Utara Kec. Kembangan",
+  "kab": "31.73",
+  "kec": "31.73.08",
+  "kel": "31.73.08.1001",
+  "npsn": "69892692"
+ },
+ {
+  "input": "JL. TAMAN MERUYA ILIR BLOK E7, Meruya Utara, Jakarta Barat, DKI Jakarta",
+  "kab": "31.73",
+  "kec": "31.73.08",
+  "kel": "31.73.08.1002",
+  "npsn": "20111034"
+ },
+ {
+  "input": "Jl.Taman Villa Meruya Blok D1 No.1, Meruya Selatan, Kembangan, Jakbar",
+  "kab": "31.73",
+  "kec": "31.73.08",
+  "kel": "31.73.08.1003",
+  "npsn": "20177837"
+ },
+ {
+  "input": "Taman Kebon Jeruk Blok G 7 Kel. Sregnseng Kec. Kembangan",
+  "kab": "31.73",
+  "kec": "31.73.08",
+  "kel": "31.73.08.1004",
+  "npsn": "20105641"
+ },
+ {
+  "input": "Jakarta Barat, Kembangan, Joglo, Jl. Amd Joglo Rt 11/6",
+  "kab": "31.73",
+  "kec": "31.73.08",
+  "kel": "31.73.08.1005",
+  "npsn": "20108940"
+ },
+ {
+  "input": "JL. PURI INDAH BLOK I, Kembangan Selatan, Jakarta Barat, DKI Jakarta",
+  "kab": "31.73",
+  "kec": "31.73.08",
+  "kel": "31.73.08.1006",
+  "npsn": "20109467"
+ },
+ {
+  "input": "jl. tebet timur i f /14 a tebet timur tebet jakarta selatan",
+  "kab": "31.74",
+  "kec": "31.74.01",
+  "kel": "31.74.01.1001",
+  "npsn": "20102259"
+ },
+ {
+  "input": "JL. TEBET DALAM III A KEL. TEBET BARAT KEC. TEBET JAKARTA SELATAN",
+  "kab": "31.74",
+  "kec": "31.74.01",
+  "kel": "31.74.01.1002",
+  "npsn": "20107274"
+ },
+ {
+  "input": "JL. Prof. Dr. Supomo, SH. RT. 005/001, Menteng Dalam, Jakarta Selatan, DKI Jakarta",
+  "kab": "31.74",
+  "kec": "31.74.01",
+  "kel": "31.74.01.1003",
+  "npsn": "69988460"
+ },
+ {
+  "input": "JL. H. KEBON BARU Kel. Kebo nBaru Kec. Tebet",
+  "kab": "31.74",
+  "kec": "31.74.01",
+  "kel": "31.74.01.1004",
+  "npsn": "20102213"
+ },
+ {
+  "input": "Jl. Kp. Melayu Kecil I No. 38, Bukit Duri, Jakarta Selatan, DKI Jakarta",
+  "kab": "31.74",
+  "kec": "31.74.01",
+  "kel": "31.74.01.1005",
+  "npsn": "20106314"
+ },
+ {
+  "input": "JL. HANJUANG NO.16 RT 003 RW 006 KEL. MANGGARAI SELATAN KEC. TEBET JAKARTA SELATAN",
+  "kab": "31.74",
+  "kec": "31.74.01",
+  "kel": "31.74.01.1006",
+  "npsn": "70010672"
+ },
+ {
+  "input": "jl. manggarai selatan ii manggarai tebet jakarta selatan",
+  "kab": "31.74",
+  "kec": "31.74.01",
+  "kel": "31.74.01.1007",
+  "npsn": "20102289"
+ },
+ {
+  "input": "SETIABUDI II Kel. Seti aBudi Kec. Setiabudi",
+  "kab": "31.74",
+  "kec": "31.74.02",
+  "kel": "31.74.02.1001",
+  "npsn": "20102216"
+ },
+ {
+  "input": "JL LONTAR III RT 003/015 KEL. KARET SEMANGGI KEC. SETIABUDI JAKARTA SELATAN",
+  "kab": "31.74",
+  "kec": "31.74.02",
+  "kel": "31.74.02.1002",
+  "npsn": "69785899"
+ },
+ {
+  "input": "Jakarta Selatan, Setiabudi, Karet Kuningan, JL. KARET BELAKANG RAYA NO 4",
+  "kab": "31.74",
+  "kec": "31.74.02",
+  "kel": "31.74.02.1003",
+  "npsn": "20109252"
+ },
+ {
+  "input": "Jl. Karet Belakang, Karet, Setiabudi, Jaksel",
+  "kab": "31.74",
+  "kec": "31.74.02",
+  "kel": "31.74.02.1004",
+  "npsn": "20102983"
+ },
+ {
+  "input": "JL. MINANGKABAU DALAM KEL. MENTENG ATAS KEC. SETIABUDI JAKARTA SELATAN",
+  "kab": "31.74",
+  "kec": "31.74.02",
+  "kel": "31.74.02.1005",
+  "npsn": "20102211"
+ },
+ {
+  "input": "Jakarta Selatan, Setiabudi, Pasar Manggis, Jl. Bukit Tinggi No. 3",
+  "kab": "31.74",
+  "kec": "31.74.02",
+  "kel": "31.74.02.1006",
+  "npsn": "20106259"
+ },
+ {
+  "input": "halimun no 2 guntur setiabudi jakarta selatan",
+  "kab": "31.74",
+  "kec": "31.74.02",
+  "kel": "31.74.02.1007",
+  "npsn": "69831047"
+ },
+ {
+  "input": "Jl. Hr. Rasuna Said Kav.x2-2, Kuningan Timur, Setiabudi, Jaksel",
+  "kab": "31.74",
+  "kec": "31.74.02",
+  "kel": "31.74.02.1008",
+  "npsn": "20106281"
+ },
+ {
+  "input": "MAMPANG PRAPATAN, Kel. Mampang Prapatan, Kec. Mampang Prapatan, Jakarta Selatan",
+  "kab": "31.74",
+  "kec": "31.74.03",
+  "kel": "31.74.03.1001",
+  "npsn": "69830959"
+ },
+ {
+  "input": "Jakarta Selatan, Mampang Prapatan, Bangka, JL KEMANG SELATAN I L-1",
+  "kab": "31.74",
+  "kec": "31.74.03",
+  "kel": "31.74.03.1002",
+  "npsn": "69857866"
+ },
+ {
+  "input": "JL. PONDOK KARYA BLOK i/9, Pela Mampang, Mampang Prapatan, Jaksel",
+  "kab": "31.74",
+  "kec": "31.74.03",
+  "kel": "31.74.03.1003",
+  "npsn": "69830955"
+ },
+ {
+  "input": "MAMPANG PRAPATAN XIV RT 04/04 KEL. TEGAL PARANG KEC. MAMPANG PRAPATAN JAKARTA SELATAN",
+  "kab": "31.74",
+  "kec": "31.74.03",
+  "kel": "31.74.03.1004",
+  "npsn": "69830958"
+ },
+ {
+  "input": "JL. KUNINGAN BARAT I NO. 28 RT 012 RW 001 KEL. KUNINGAN BARAT KEC. MAMPANG PRAPATAN JAKARTA SELATAN",
+  "kab": "31.74",
+  "kec": "31.74.03",
+  "kel": "31.74.03.1005",
+  "npsn": "69913240"
+ },
+ {
+  "input": "Jakarta Selatan, Pasar Minggu, Pasar Minggu, Jl. Raya Tanjung Barat No.28",
+  "kab": "31.74",
+  "kec": "31.74.04",
+  "kel": "31.74.04.1001",
+  "npsn": "P2966616"
+ },
+ {
+  "input": "Jakarta Selatan, Pasar Minggu, Jati Padang, MANGGASARI NO 41",
+  "kab": "31.74",
+  "kec": "31.74.04",
+  "kel": "31.74.04.1002",
+  "npsn": "69830779"
+ },
+ {
+  "input": "AMPERA RAYA KOMPLEK IPDN, Cilandak Timur, Pasar Minggu, Jaksel",
+  "kab": "31.74",
+  "kec": "31.74.04",
+  "kel": "31.74.04.1003",
+  "npsn": "69830760"
+ },
+ {
+  "input": "JL. WARUNG JATI RT 001/01 KEL. RAGUNAN KEC. PASAR MINGGU JAKARTA SELATAN",
+  "kab": "31.74",
+  "kec": "31.74.04",
+  "kel": "31.74.04.1004",
+  "npsn": "20102134"
+ },
+ {
+  "input": "Jl. H. Jaidi No. 1 Rt 010 Rw 011 Kel. Pejatne Timur Kec. Pasar Minggu",
+  "kab": "31.74",
+  "kec": "31.74.04",
+  "kel": "31.74.04.1005",
+  "npsn": "69777697"
+ },
+ {
+  "input": "MASJID AL-FAJRI RT12 RW01, Pejaten Barat, Jakarta Selatan, DKI Jakarta",
+  "kab": "31.74",
+  "kec": "31.74.04",
+  "kel": "31.74.04.1006",
+  "npsn": "69830789"
+ },
+ {
+  "input": "H MURSID NO 16 Kel. Kebgausan Kec. Pasar Minggu",
+  "kab": "31.74",
+  "kec": "31.74.04",
+  "kel": "31.74.04.1007",
+  "npsn": "69830767"
+ },
+ {
+  "input": "JL. SULTAN ISKANDAR MUDA NO. 98, Kel. Kebayoran Lama Utara, Kec. Kebayoran Lama, Jakarta Selatan",
+  "kab": "31.74",
+  "kec": "31.74.05",
+  "kel": "31.74.05.1001",
+  "npsn": "20177916"
+ },
+ {
+  "input": "H.BANAN N0 1 KOMP.DEPLU, Pondok Pinang, Jakarta Selatan, DKI Jakarta",
+  "kab": "31.74",
+  "kec": "31.74.05",
+  "kel": "31.74.05.1002",
+  "npsn": "69830890"
+ },
+ {
+  "input": "jl. panjang cipulir rt. 008 rw. 009 cipulir kebayoran lama jakarta selatan",
+  "kab": "31.74",
+  "kec": "31.74.05",
+  "kel": "31.74.05.1003",
+  "npsn": "20106303"
+ },
+ {
+  "input": "Jl. Kemandoran I No. 65, Grogol Utara, Jakarta Selatan, DKI Jakarta",
+  "kab": "31.74",
+  "kec": "31.74.05",
+  "kel": "31.74.05.1004",
+  "npsn": "20105919"
+ },
+ {
+  "input": "Jl. Kubur Islam Kel. GrogolS elatan Kec. Kebayoran Lama",
+  "kab": "31.74",
+  "kec": "31.74.05",
+  "kel": "31.74.05.1005",
+  "npsn": "20105900"
+ },
+ {
+  "input": "Jl. Bungur II, Kel. Kebayoran Lama Selatan, Kec. Kebayoran Lama, Jakarta Selatan",
+  "kab": "31.74",
+  "kec": "31.74.05",
+  "kel": "31.74.05.1006",
+  "npsn": "20105969"
+ },
+ {
+  "input": "JL. MELATI NO. 25 CILANDAK, Cilandak Barat, Jakarta Selatan, DKI Jakarta",
+  "kab": "31.74",
+  "kec": "31.74.06",
+  "kel": "31.74.06.1001",
+  "npsn": "20109254"
+ },
+ {
+  "input": "Jl. H. Nudin No. 71, RT. 005, RW. 003, Lebak Bulus, Cilandak, Jaksel",
+  "kab": "31.74",
+  "kec": "31.74.06",
+  "kel": "31.74.06.1002",
+  "npsn": "70028498"
+ },
+ {
+  "input": "jl. margasatwa raya no. 1 pondok labu cilandak jakarta selatan",
+  "kab": "31.74",
+  "kec": "31.74.06",
+  "kel": "31.74.06.1003",
+  "npsn": "20102214"
+ },
+ {
+  "input": "Jl. Haji Nawi 21 Kel. Gandari aSelatan Kec. Cilandak",
+  "kab": "31.74",
+  "kec": "31.74.06",
+  "kel": "31.74.06.1004",
+  "npsn": "20106310"
+ },
+ {
+  "input": "Jl. Pangeran Antasari No : 44, RT. 007, RW. 007, Cipete Selatan, Cilandak, Jaksel",
+  "kab": "31.74",
+  "kec": "31.74.06",
+  "kel": "31.74.06.1005",
+  "npsn": "70029380"
+ },
+ {
+  "input": "jalan wijaya i blok o komp masjid syarif hidayatullah melawai kebayoran baru jakarta selatan",
+  "kab": "31.74",
+  "kec": "31.74.07",
+  "kel": "31.74.07.1001",
+  "npsn": "20107307"
+ },
+ {
+  "input": "Jl. Pakubuwono VI No.6 Rt. 008/04 Kel. Guunng Kec. Kebayoran Baru",
+  "kab": "31.74",
+  "kec": "31.74.07",
+  "kel": "31.74.07.1002",
+  "npsn": "69947976"
+ },
+ {
+  "input": "Jakarta Selatan, Kebayoran Baru, Kramat Pela, JL. LIMAU I NO. 3",
+  "kab": "31.74",
+  "kec": "31.74.07",
+  "kel": "31.74.07.1003",
+  "npsn": "20111660"
+ },
+ {
+  "input": "JL. PATTIMURA BLOK I NO 2 Kel. Seolng Kec. Kebayoran Baru",
+  "kab": "31.74",
+  "kec": "31.74.07",
+  "kel": "31.74.07.1004",
+  "npsn": "69883513"
+ },
+ {
+  "input": "Jakarta Selatan, Kebayoran Baru, Rawa Barat, JL. SURYO NO. 35",
+  "kab": "31.74",
+  "kec": "31.74.07",
+  "kel": "31.74.07.1005",
+  "npsn": "20111404"
+ },
+ {
+  "input": "jl. brawijaya xii pulo kebayoran baru jakarta selatan",
+  "kab": "31.74",
+  "kec": "31.74.07",
+  "kel": "31.74.07.1007",
+  "npsn": "20109298"
+ },
+ {
+  "input": "JL. PRAPANCA RAYA NO. 9, Petogogan, Kebayoran Baru, Jaksel",
+  "kab": "31.74",
+  "kec": "31.74.07",
+  "kel": "31.74.07.1008",
+  "npsn": "69991042"
+ },
+ {
+  "input": "JL. MASJID DARUSSALAM, Gandaria Utara, Kebayoran Baru, Jaksel",
+  "kab": "31.74",
+  "kec": "31.74.07",
+  "kel": "31.74.07.1009",
+  "npsn": "20102210"
+ },
+ {
+  "input": "Jakarta Selatan, Kebayoran Baru, Cipete Utara, Jl. H. Jian Rt. 004/03 No. 6",
+  "kab": "31.74",
+  "kec": "31.74.07",
+  "kel": "31.74.07.1010",
+  "npsn": "69917278"
+ },
+ {
+  "input": "PANCORAN TIMUR 20 KEL. PANCORAN KEC. PANCORAN JAKARTA SELATAN",
+  "kab": "31.74",
+  "kec": "31.74.08",
+  "kel": "31.74.08.1001",
+  "npsn": "69830983"
+ },
+ {
+  "input": "JL. KALIBATA TENGAH NO.8 KEL. KALIBATA KEC. PANCORAN JAKARTA SELATAN",
+  "kab": "31.74",
+  "kec": "31.74.08",
+  "kel": "31.74.08.1002",
+  "npsn": "20105951"
+ },
+ {
+  "input": "JL. RAWAJATI TIMUR II NO.11C RT.02/RW.02 PANCORAN JAKARTA SELATAN KEL. RAWAJATI KEC. PANCORAN JAKARTA SELATAN",
+  "kab": "31.74",
+  "kec": "31.74.08",
+  "kel": "31.74.08.1003",
+  "npsn": "P2966619"
+ },
+ {
+  "input": "JL. DUREN BANGKA NO. 36, Duren Tiga, Jakarta Selatan, DKI Jakarta",
+  "kab": "31.74",
+  "kec": "31.74.08",
+  "kel": "31.74.08.1004",
+  "npsn": "69830980"
+ },
+ {
+  "input": "jl. pengadegan timur 1 pengadegan pancoran jakarta selatan",
+  "kab": "31.74",
+  "kec": "31.74.08",
+  "kel": "31.74.08.1005",
+  "npsn": "69989277"
+ },
+ {
+  "input": "Jakarta Selatan, Pancoran, Cikoko, Cikoko Barat IV Rt. 002 Rw. 005",
+  "kab": "31.74",
+  "kec": "31.74.08",
+  "kel": "31.74.08.1006",
+  "npsn": "69822384"
+ },
+ {
+  "input": "Jl. Jagakarsa Gg. Rukun Kel. Jagkaarsa Kec. Jagakarsa",
+  "kab": "31.74",
+  "kec": "31.74.09",
+  "kel": "31.74.09.1001",
+  "npsn": "69831054"
+ },
+ {
+  "input": "Jl. Teratai No. 626 Nurul Falah RT. 006 RW. 016 Kel. Srengsneg Sawah Kec. Jagakarsa",
+  "kab": "31.74",
+  "kec": "31.74.09",
+  "kel": "31.74.09.1002",
+  "npsn": "69973009"
+ },
+ {
+  "input": "Jl. Damai II No. 1, RT. 006/02, Ciganjur, Jakarta Selatan, DKI Jakarta",
+  "kab": "31.74",
+  "kec": "31.74.09",
+  "kel": "31.74.09.1003",
+  "npsn": "69820660"
+ },
+ {
+  "input": "Jakarta Selatan, Jagakarsa, Lenteng Agung, JL. RAYA LENTENG AGUNG",
+  "kab": "31.74",
+  "kec": "31.74.09",
+  "kel": "31.74.09.1004",
+  "npsn": "20102212"
+ },
+ {
+  "input": "Jakarta Selatan, Jagakarsa, Tanjung Barat, JL. Gintung Gg. Rambutan",
+  "kab": "31.74",
+  "kec": "31.74.09",
+  "kel": "31.74.09.1005",
+  "npsn": "69831057"
+ },
+ {
+  "input": "JL. H. DAMONG RT. 007 RW. 001 KEL. CIPEDAK KEC. JAGAKARSA JAKARTA SELATAN",
+  "kab": "31.74",
+  "kec": "31.74.09",
+  "kel": "31.74.09.1006",
+  "npsn": "69785532"
+ },
+ {
+  "input": "Komplek Kodam Bintaro Jl. Satria No. 1 RT. 011/05, Kel. Pesanggrahan, Kec. Pesanggrahan, Jakarta Selatan",
+  "kab": "31.74",
+  "kec": "31.74.10",
+  "kel": "31.74.10.1001",
+  "npsn": "69907248"
+ },
+ {
+  "input": "JL. H. Muhi Anggrek 1 No. 6 RT 011 RW 03, Bintaro, Pesanggrahan, Jaksel",
+  "kab": "31.74",
+  "kec": "31.74.10",
+  "kel": "31.74.10.1002",
+  "npsn": "69979789"
+ },
+ {
+  "input": "Jl. Duku No. 5B, Petukangan Utara, Jakarta Selatan, DKI Jakarta",
+  "kab": "31.74",
+  "kec": "31.74.10",
+  "kel": "31.74.10.1003",
+  "npsn": "69830869"
+ },
+ {
+  "input": "jalan pulo indah vii no. 25a rt. 010 rw. 005 petukangan selatan pesanggrahan jakarta selatan",
+  "kab": "31.74",
+  "kec": "31.74.10",
+  "kel": "31.74.10.1004",
+  "npsn": "70036676"
+ },
+ {
+  "input": "jl. kampung baru v ulujami pesanggrahan jakarta selatan",
+  "kab": "31.74",
+  "kec": "31.74.10",
+  "kel": "31.74.10.1005",
+  "npsn": "20102208"
+ },
+ {
+  "input": "Jakarta Timur, Matraman, Pisangan Baru, Jl. Pisangan Baru Timur No. 4A",
+  "kab": "31.75",
+  "kec": "31.75.01",
+  "kel": "31.75.01.1001",
+  "npsn": "20107128"
+ },
+ {
+  "input": "Jl. Nanas 1 015/010 Kel. Utan Kyau Utara Kec. Matraman",
+  "kab": "31.75",
+  "kec": "31.75.01",
+  "kel": "31.75.01.1002",
+  "npsn": "20107158"
+ },
+ {
+  "input": "Jl. KH. A. Dahlan No. 20, Kel. Kayu Manis, Kec. Matraman, Jakarta Timur",
+  "kab": "31.75",
+  "kec": "31.75.01",
+  "kel": "31.75.01.1003",
+  "npsn": "20107120"
+ },
+ {
+  "input": "Jakarta Timur, Matraman, Palmeriam, Jl. Penegak I RT.004 RW.001",
+  "kab": "31.75",
+  "kec": "31.75.01",
+  "kel": "31.75.01.1004",
+  "npsn": "69928209"
+ },
+ {
+  "input": "Jl. Slamet Riyadi 3 N0. 3, Kebon Manggis, Matraman, Jaktim",
+  "kab": "31.75",
+  "kec": "31.75.01",
+  "kel": "31.75.01.1005",
+  "npsn": "20107134"
+ },
+ {
+  "input": "JL. KAYU MANIS TIMUR NO. 19 KEL. UTAN KAYU SELATAN KEC. MATRAMAN JAKARTA TIMUR",
+  "kab": "31.75",
+  "kec": "31.75.01",
+  "kel": "31.75.01.1006",
+  "npsn": "20103439"
+ },
+ {
+  "input": "Jl. Raya Bekasi Timur No.21, Sisi Jalan Layang Klender, Kel. Pulo Gadung, Kec. Pulogadung, Jakarta Timur",
+  "kab": "31.75",
+  "kec": "31.75.02",
+  "kel": "31.75.02.1001",
+  "npsn": "20107209"
+ },
+ {
+  "input": "ASRAMAH BRIMOB CIP ATS Kel. Pisangna Timur Kec. Pulogadung",
+  "kab": "31.75",
+  "kec": "31.75.02",
+  "kel": "31.75.02.1002",
+  "npsn": "20109722"
+ },
+ {
+  "input": "Jakarta Timur, Pulogadung, Cipinang, JL. CIPINANG LONTAR I RT.009 RW.08",
+  "kab": "31.75",
+  "kec": "31.75.02",
+  "kel": "31.75.02.1003",
+  "npsn": "69972553"
+ },
+ {
+  "input": "JL.JATINEGARA KAUM RT.010 RW.03 NO. 27 KEL. JATINEGARA KAUM KEC. PULOGADUNG JAKARTA TIMUR",
+  "kab": "31.75",
+  "kec": "31.75.02",
+  "kel": "31.75.02.1004",
+  "npsn": "20109732"
+ },
+ {
+  "input": "JL. WISMA JAYA BLOK J/6 RT.005 RW.011, Rawamangun, Pulogadung, Jaktim",
+  "kab": "31.75",
+  "kec": "31.75.02",
+  "kel": "31.75.02.1005",
+  "npsn": "69820766"
+ },
+ {
+  "input": "jl. pulo mas jaya pacuan kuda kayu putih pulogadung jakarta timur",
+  "kab": "31.75",
+  "kec": "31.75.02",
+  "kel": "31.75.02.1006",
+  "npsn": "20109455"
+ },
+ {
+  "input": "JL.ALBZIA RAYA BLOK 6-7 Kel. Jati Kec. Pulogadung",
+  "kab": "31.75",
+  "kec": "31.75.02",
+  "kel": "31.75.02.1007",
+  "npsn": "20109723"
+ },
+ {
+  "input": "jl. jatinegara barat kampung pulo rt.001 rw.002 kampung melayu jatinegara jakarta timur",
+  "kab": "31.75",
+  "kec": "31.75.03",
+  "kel": "31.75.03.1001",
+  "npsn": "69971720"
+ },
+ {
+  "input": "jl. h. hasbi no. 25 rt. 009 rw. 009 bidara cina jatinegara jakarta timur",
+  "kab": "31.75",
+  "kec": "31.75.03",
+  "kel": "31.75.03.1002",
+  "npsn": "70041730"
+ },
+ {
+  "input": "Jl Matraman Raya No 226, Bali Mester, Jatinegara, Jaktim",
+  "kab": "31.75",
+  "kec": "31.75.03",
+  "kel": "31.75.03.1003",
+  "npsn": "20108665"
+ },
+ {
+  "input": "Jakarta Timur, Jatinegara, Rawa Bunga, Jl. Bekasi Timur IX No. 4",
+  "kab": "31.75",
+  "kec": "31.75.03",
+  "kel": "31.75.03.1004",
+  "npsn": "20108657"
+ },
+ {
+  "input": "jl. cawang baru no.543 cipinang cempedak jatinegara jakarta timur",
+  "kab": "31.75",
+  "kec": "31.75.03",
+  "kel": "31.75.03.1005",
+  "npsn": "20103431"
+ },
+ {
+  "input": "jl. cipinang muara no.12 cipinang muara jatinegara jakarta timur",
+  "kab": "31.75",
+  "kec": "31.75.03",
+  "kel": "31.75.03.1006",
+  "npsn": "20107136"
+ },
+ {
+  "input": "Jakarta Timur, Jatinegara, Cipinang Besar Selatan, Jl. Griya Wartawan Rt.008/05",
+  "kab": "31.75",
+  "kec": "31.75.03",
+  "kel": "31.75.03.1007",
+  "npsn": "20109280"
+ },
+ {
+  "input": "Jl. Cipinang Pulo Maja RT.015 RW.011, Cipinang Besar Utara, Jatinegara, Jaktim",
+  "kab": "31.75",
+  "kec": "31.75.03",
+  "kel": "31.75.03.1008",
+  "npsn": "69820792"
+ },
+ {
+  "input": "JALAN KELAPA GADING III/38, Kramatjati, Kramatjati, Jaktim",
+  "kab": "31.75",
+  "kec": "31.75.04",
+  "kel": "31.75.04.1001",
+  "npsn": "20110099"
+ },
+ {
+  "input": "JALAN TAIMAN UJUNG NO. 37 RT 06/04 KEL. TENGAH Kel. Tegnah Kec. Kramatjati",
+  "kab": "31.75",
+  "kec": "31.75.04",
+  "kel": "31.75.04.1002",
+  "npsn": "20110096"
+ },
+ {
+  "input": "Jl. Bumi Pratama Blok C No. 16, Dukuh, Jakarta Timur, DKI Jakarta",
+  "kab": "31.75",
+  "kec": "31.75.04",
+  "kel": "31.75.04.1003",
+  "npsn": "69764532"
+ },
+ {
+  "input": "Jl.Raya Condet No.27 Kav. 7 Rt.001 Rw.003, Kel. Batu Ampar, Kec. Kramatjati, Jakarta Timur",
+  "kab": "31.75",
+  "kec": "31.75.04",
+  "kel": "31.75.04.1004",
+  "npsn": "69988318"
+ },
+ {
+  "input": "Jl jembatan 1 GG. ASTAWANA NO. 68, Balekambang, Kramatjati, Jaktim",
+  "kab": "31.75",
+  "kec": "31.75.04",
+  "kel": "31.75.04.1005",
+  "npsn": "20110068"
+ },
+ {
+  "input": "Jln. Swadaya No.22 RT.005 RW.004 Cililitan, Kramat Jati, Kel. Cililitan, Kec. Kramatjati, Jakarta Timur",
+  "kab": "31.75",
+  "kec": "31.75.04",
+  "kel": "31.75.04.1006",
+  "npsn": "69820793"
+ },
+ {
+  "input": "JL. DEWI SARTIKA NO.200 CAWANG KEL. CAWANG KEC. KRAMATJATI JAKARTA TIMUR",
+  "kab": "31.75",
+  "kec": "31.75.04",
+  "kel": "31.75.04.1007",
+  "npsn": "20107156"
+ },
+ {
+  "input": "Jl. Surilang No. 8, Gedong, Pasar Rebo, Jaktim",
+  "kab": "31.75",
+  "kec": "31.75.05",
+  "kel": "31.75.05.1001",
+  "npsn": "20108822"
+ },
+ {
+  "input": "JL. SATYA 4 NO. 1 KOMPLEK KOPASSUS, Kel. Baru, Kec. Pasar Rebo, Jakarta Timur",
+  "kab": "31.75",
+  "kec": "31.75.05",
+  "kel": "31.75.05.1002",
+  "npsn": "20110010"
+ },
+ {
+  "input": "Jl. Raya Bogor Km. 24,5, Cijantung, Pasar Rebo, Jaktim",
+  "kab": "31.75",
+  "kec": "31.75.05",
+  "kel": "31.75.05.1003",
+  "npsn": "20107139"
+ },
+ {
+  "input": "KALISARI RAYA II NO.11 K. Kel. Kalsiari Kec. Pasar Rebo",
+  "kab": "31.75",
+  "kec": "31.75.05",
+  "kel": "31.75.05.1004",
+  "npsn": "69820758"
+ },
+ {
+  "input": "Jl. Raya Bogor KM 28,5, Kel. Pekayon, Kec. Pasar Rebo, Jakarta Timur",
+  "kab": "31.75",
+  "kec": "31.75.05",
+  "kel": "31.75.05.1005",
+  "npsn": "20108829"
+ },
+ {
+  "input": "Jl. Dr. KRT RADJIMAN WIDYODININGRAT, RT. 002, RW. 05 Kel. Jatiengara Kec. Cakung",
+  "kab": "31.75",
+  "kec": "31.75.06",
+  "kel": "31.75.06.1001",
+  "npsn": "70041481"
+ },
+ {
+  "input": "JL. KRT RADJIMAN WIDYODININGRAT KP. PETUKANGAN RT. 009 RW. 004 NO. 5 Kel. RawaT erate Kec. Cakung",
+  "kab": "31.75",
+  "kec": "31.75.06",
+  "kel": "31.75.06.1002",
+  "npsn": "69975008"
+ },
+ {
+  "input": "Jakarta Timur, Cakung, Penggilingan, JL. PENGGILINGAN NO. 1 RT.011 RW.07",
+  "kab": "31.75",
+  "kec": "31.75.06",
+  "kel": "31.75.06.1003",
+  "npsn": "69971811"
+ },
+ {
+  "input": "JL. KAYU TINGGI NO. 14 RT.003 RW.012 KEL. CAKUNG TIMUR KEC. CAKUNG JAKARTA TIMUR",
+  "kab": "31.75",
+  "kec": "31.75.06",
+  "kel": "31.75.06.1004",
+  "npsn": "69985446"
+ },
+ {
+  "input": "Jl. Raya Pulo Gebang No.99, Pulo Gebang, Jakarta Timur, DKI Jakarta",
+  "kab": "31.75",
+  "kec": "31.75.06",
+  "kel": "31.75.06.1005",
+  "npsn": "20107127"
+ },
+ {
+  "input": "JL. RAYA BEKASI KM. 26 KEL. UJUNG MENTENG KEC. CAKUNG JAKARTA TIMUR",
+  "kab": "31.75",
+  "kec": "31.75.06",
+  "kel": "31.75.06.1006",
+  "npsn": "20103500"
+ },
+ {
+  "input": "jl. p. komarudin kp. buaran rt.002 rw.003 cakung barat cakung jakarta timur",
+  "kab": "31.75",
+  "kec": "31.75.06",
+  "kel": "31.75.06.1007",
+  "npsn": "69975034"
+ },
+ {
+  "input": "jl. naga raya no.20 rt.008/013 duren sawit duren sawit jakarta timur",
+  "kab": "31.75",
+  "kec": "31.75.07",
+  "kel": "31.75.07.1001",
+  "npsn": "20112480"
+ },
+ {
+  "input": "JL. KEAMANAN, RT.002, RW.005, PONDOK BAMBU, DUREN SAWIT, JAKARTA TIMUR KEL. PONDOK BAMBU KEC. DUREN SAWIT JAKARTA TIMUR",
+  "kab": "31.75",
+  "kec": "31.75.07",
+  "kel": "31.75.07.1002",
+  "npsn": "70037289"
+ },
+ {
+  "input": "Jl. Buaran I Kav. PTB Blok L3 No.6-8, Kel. Klender, Kec. Duren Sawit, Jakarta Timur",
+  "kab": "31.75",
+  "kec": "31.75.07",
+  "kel": "31.75.07.1003",
+  "npsn": "69962692"
+ },
+ {
+  "input": "BALAI RW.07 JL. KELAPA SAWIT RAYA RT.007/007, Pondok Kelapa, Jakarta Timur, DKI Jakarta",
+  "kab": "31.75",
+  "kec": "31.75.07",
+  "kel": "31.75.07.1004",
+  "npsn": "70000076"
+ },
+ {
+  "input": "Jakarta Timur, Duren Sawit, Malaka Sari, Jl. Delima II Blok C Perumnas Klender",
+  "kab": "31.75",
+  "kec": "31.75.07",
+  "kel": "31.75.07.1005",
+  "npsn": "20107121"
+ },
+ {
+  "input": "jl. taman malaka utara blok c1 no. 12 kav. dki malaka jaya duren sawit jakarta timur",
+  "kab": "31.75",
+  "kec": "31.75.07",
+  "kel": "31.75.07.1006",
+  "npsn": "20110044"
+ },
+ {
+  "input": "Jl. Robusta Raya P. 5, Kel. Pondok Kopi, Kec. Duren Sawit, Jakarta Timur",
+  "kab": "31.75",
+  "kec": "31.75.07",
+  "kel": "31.75.07.1007",
+  "npsn": "20108656"
+ },
+ {
+  "input": "JL. PUSDIKLAT DEPNAKER KEL. MAKASAR KEC. MAKASAR JAKARTA TIMUR",
+  "kab": "31.75",
+  "kec": "31.75.08",
+  "kel": "31.75.08.1001",
+  "npsn": "20103506"
+ },
+ {
+  "input": "Jalan Kampung Pulo, Gang Damai I RT. 004 RW. 004, Pinangranti, Makasar, Jaktim",
+  "kab": "31.75",
+  "kec": "31.75.08",
+  "kel": "31.75.08.1002",
+  "npsn": "69820799"
+ },
+ {
+  "input": "JL. SD INPRES KEL. KEBON PALA KEC. MAKASAR JAKARTA TIMUR",
+  "kab": "31.75",
+  "kec": "31.75.08",
+  "kel": "31.75.08.1003",
+  "npsn": "20104122"
+ },
+ {
+  "input": "Jl. Maphilindo Komplek Dwikora Kel. Halim Peradna Kusuma Kec. Makasar",
+  "kab": "31.75",
+  "kec": "31.75.08",
+  "kel": "31.75.08.1004",
+  "npsn": "69994900"
+ },
+ {
+  "input": "JL. MANUNGGAL I KOMP. KODAM NO.17, Kel. Cipinang Melayu, Kec. Makasar, Jakarta Timur",
+  "kab": "31.75",
+  "kec": "31.75.08",
+  "kel": "31.75.08.1005",
+  "npsn": "20112433"
+ },
+ {
+  "input": "JL. RAYA BOGOR KM. 25 KEL. CIRACAS KEC. CIRACAS JAKARTA TIMUR",
+  "kab": "31.75",
+  "kec": "31.75.09",
+  "kel": "31.75.09.1001",
+  "npsn": "20108696"
+ },
+ {
+  "input": "Jakarta Timur, Ciracas, Cibubur, H. SHOLIHIN",
+  "kab": "31.75",
+  "kec": "31.75.09",
+  "kel": "31.75.09.1002",
+  "npsn": "69820759"
+ },
+ {
+  "input": "Jakarta Timur, Ciracas, Kelapa Dua Wetan, Jl. Lapangan Tembak",
+  "kab": "31.75",
+  "kec": "31.75.09",
+  "kel": "31.75.09.1003",
+  "npsn": "20104099"
+ },
+ {
+  "input": "MALAKA NO. 8 RT.04/01, Susukan, Ciracas, Jaktim",
+  "kab": "31.75",
+  "kec": "31.75.09",
+  "kel": "31.75.09.1004",
+  "npsn": "69820779"
+ },
+ {
+  "input": "Jakarta Timur, Ciracas, Rambutan, JL. Mahakam NO.26",
+  "kab": "31.75",
+  "kec": "31.75.09",
+  "kel": "31.75.09.1005",
+  "npsn": "69758983"
+ },
+ {
+  "input": "Jl. Raya Cipayung Kel. Cipyaung Kec. Cipayung",
+  "kab": "31.75",
+  "kec": "31.75.10",
+  "kel": "31.75.10.1001",
+  "npsn": "20107133"
+ },
+ {
+  "input": "jl. as-syafiiyah no. 37 cilangkap cipayung jakarta timur",
+  "kab": "31.75",
+  "kec": "31.75.10",
+  "kel": "31.75.10.1002",
+  "npsn": "20177915"
+ },
+ {
+  "input": "Jakarta Timur, Cipayung, Pondok Ranggon, Jl. Swadaya I No.12 RT.09 RW.001",
+  "kab": "31.75",
+  "kec": "31.75.10",
+  "kel": "31.75.10.1003",
+  "npsn": "P9996200"
+ },
+ {
+  "input": "jl raya malaka no. 1d munjul cipayung munjul cipayung jakarta timur",
+  "kab": "31.75",
+  "kec": "31.75.10",
+  "kel": "31.75.10.1004",
+  "npsn": "20107187"
+ },
+ {
+  "input": "Jl. Puskesmas No.27 A, Kel. Setu, Kec. Cipayung, Jakarta Timur",
+  "kab": "31.75",
+  "kec": "31.75.10",
+  "kel": "31.75.10.1005",
+  "npsn": "69820764"
+ },
+ {
+  "input": "Jl. PPA Bambu Apus RT.006/01, Kel. Bambu Apus, Kec. Cipayung, Jakarta Timur",
+  "kab": "31.75",
+  "kec": "31.75.10",
+  "kel": "31.75.10.1006",
+  "npsn": "20109479"
+ },
+ {
+  "input": "Jln. Masjid Al-Umar Rt. 01/ Rw. 12, Kel. Lubang Buaya, Kec. Cipayung, Jakarta Timur",
+  "kab": "31.75",
+  "kec": "31.75.10",
+  "kel": "31.75.10.1007",
+  "npsn": "69868008"
+ },
+ {
+  "input": "SMP 222 Rt 008/02 Ceger Cipayung Jakarta Timur, Ceger, Jakarta Timur, DKI Jakarta",
+  "kab": "31.75",
+  "kec": "31.75.10",
+  "kel": "31.75.10.1008",
+  "npsn": "20103632"
+ }
+]
