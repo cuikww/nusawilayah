@@ -33,3 +33,16 @@ pre { background: #f0f2f5; border-radius: 8px; padding: 0.9rem 1rem; overflow: a
 .guides a:hover, .guides a:focus-visible { border-color: var(--accent); }
 .guides span { color: var(--muted); font-size: 0.95rem; }
 footer { padding-top: 1rem; padding-bottom: 3rem; color: var(--muted); font-size: 0.9rem; }
+/* alamat.html */
+.sr-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.alamat-input { width: 100%; box-sizing: border-box; font: inherit; border: 1px solid #767676; border-radius: 6px; padding: 0.6rem 0.75rem; }
+.alamat-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-top: 0.75rem; }
+.alamat-actions button, .alamat-table button { min-height: 40px; font: inherit; padding: 0 1rem; border-radius: 6px; border: 1px solid var(--accent); background: #fff; color: var(--accent); cursor: pointer; }
+.alamat-actions button:first-child { background: var(--accent); color: #fff; }
+.alamat-actions button:disabled { opacity: 0.6; cursor: wait; }
+.alamat-table { overflow: auto; }
+.alamat-table table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.alamat-table th, .alamat-table td { text-align: left; padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.alamat-table tr[aria-selected='true'] { background: #eef4ff; }
+.yakin { color: #1a7f37; font-weight: 600; }
+.tinjau { color: #9a4b00; font-weight: 600; }

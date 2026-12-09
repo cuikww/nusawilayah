@@ -9,6 +9,7 @@
     "typecheck": "tsc -p ."
   },
   "dependencies": {
+    "@nusawilayah/alamat": "workspace:^",
     "@nusawilayah/core": "workspace:^",
     "@nusawilayah/geo": "workspace:^",
     "@nusawilayah/react": "workspace:^",
