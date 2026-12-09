@@ -8,5 +8,5 @@ export default defineConfig({
   plugins: [react()],
   publicDir: '../../packages/data/dist',
   base: process.env.BASE ?? '/',
-  build: { rollupOptions: { input: ['index.html', 'unduh.html'] } },
+  build: { rollupOptions: { input: ['index.html', 'unduh.html', 'alamat.html'] } },
 });

@@ -40,5 +40,11 @@
     ],
     "gzip": true,
     "limit": "8 KB"
+  },
+  {
+    "name": "@nusawilayah/alamat (PRD: 15 KB)",
+    "path": "packages/alamat/dist/index.js",
+    "gzip": true,
+    "limit": "15 KB"
   }
 ]

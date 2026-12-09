@@ -1,0 +1,16 @@
+{
+  "sekolah": {
+    "cases": 300,
+    "kabkota": 1,
+    "kecamatan": 0.98,
+    "kelurahan": null,
+    "confidentlyWrong": 0
+  },
+  "cases": {
+    "cases": 44,
+    "kabkota": 1,
+    "kecamatan": 1,
+    "kelurahan": 1,
+    "confidentlyWrong": 0
+  }
+}

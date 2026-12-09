@@ -25,6 +25,10 @@ jobs:
       - run: pnpm test
       # Bundle budgets (.size-limit.json); fails the PR when a package grows past its limit
       - run: pnpm size
+      # @nusawilayah/alamat in Bun and Deno (PRD runtimes)
+      - uses: oven-sh/setup-bun@v2
+      - uses: denoland/setup-deno@v2
+      - run: pnpm --filter @nusawilayah/alamat test:runtimes
       # Real-browser test of the example app (uses the runner's installed Chrome)
       - run: pnpm --filter example-vite e2e
       # Docs + playground (IndexedDB cache, axe) and Next.js App Router (server-rendered provinsi, plain form submit)

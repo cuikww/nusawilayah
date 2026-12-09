@@ -26,7 +26,7 @@
 | --- | --- |
 | ![Cascade mode: Bali, Kabupaten Badung, Kuta, Tuban, postal code 80361](docs/images/cascade.png) | ![Search mode: typing "denpasar" lists Kota Denpasar and its districts](docs/images/search.png) |
 
-**Try it in the [playground](https://cuikww.github.io/nusawilayah/)**. No code? [Download a map](https://cuikww.github.io/nusawilayah/unduh.html) of any provinsi, kabupaten/kota or kecamatan as SVG, PNG or GeoJSON, in your own colours. Or run it yourself: `pnpm install && pnpm build && pnpm --filter docs dev`.
+**Try it in the [playground](https://cuikww.github.io/nusawilayah/)**. No code? [Download a map](https://cuikww.github.io/nusawilayah/unduh.html) of any provinsi, kabupaten/kota or kecamatan as SVG, PNG or GeoJSON, in your own colours, or [parse a list of addresses](https://cuikww.github.io/nusawilayah/alamat.html) into region codes. Or run it yourself: `pnpm install && pnpm build && pnpm --filter docs dev`.
 
 ## Contents
 
@@ -48,6 +48,7 @@
 | --- | --- | --- |
 | [`@nusawilayah/react`](packages/react) | `<WilayahPicker>` component and `useWilayah` hook | ~3 KB gzip |
 | [`@nusawilayah/core`](packages/core) | Headless client: data loading, cache, search, cascade state. No dependencies | ~3.5 KB gzip |
+| [`@nusawilayah/alamat`](packages/alamat) | Address parser: free text to provinsi..desa codes, postal code, street, RT/RW. Offline | ~6 KB gzip |
 | [`@nusawilayah/data`](packages/data) | The data: split JSON, a SQLite database and CSV files | loaded on demand |
 | [`@nusawilayah/map-react`](packages/map-react), [`geo`](packages/geo), [`geo-data`](packages/geo-data) | `<PetaIndonesia>`, headless map projection, boundaries (v0.3, CC BY 3.0 IGO) | ~2.5 KB gzip |
 
