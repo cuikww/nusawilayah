@@ -551,7 +551,7 @@ Releases use [Changesets](https://github.com/changesets/changesets):
 
 ### Contributing
 
-Issues and pull requests are welcome. Please run `pnpm build && pnpm test && pnpm typecheck` before opening a PR, and add a changeset if a published package changes. Ports to other languages should follow [docs/SPEC.md](docs/SPEC.md).
+Issues and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). Report security problems privately ([SECURITY.md](SECURITY.md)); accessibility commitments and known limits are in [ACCESSIBILITY.md](ACCESSIBILITY.md).
 
 ## License and attribution
 
