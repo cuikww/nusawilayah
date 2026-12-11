@@ -6,6 +6,7 @@ import '@nusawilayah/react/style.css';
 import { StrictMode, useEffect, useMemo, useState, type MouseEvent } from 'react';
 import { createRoot } from 'react-dom/client';
 import { CREDIT, loadScene, slug, THEMES, toGeoJson, toPng, toSvg, type Scene, type Style, type View } from './peta.ts';
+import { SiteNav } from './nav.tsx';
 import './site.css';
 import './unduh.css';
 
@@ -142,8 +143,8 @@ function Unduh() {
 
   return (
     <>
+      <SiteNav page="unduh" />
       <header className="u-top">
-        <a href={import.meta.env.BASE_URL} className="u-brand">nusawilayah</a>
         <div>
           <h1>Unduh Peta Wilayah Indonesia</h1>
           <p>Gratis, tanpa daftar. Pilih provinsi, kabupaten/kota, atau kecamatan, atur warnanya, lalu unduh sebagai SVG, PNG, atau GeoJSON.</p>
