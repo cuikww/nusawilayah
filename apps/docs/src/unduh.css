@@ -1,8 +1,6 @@
 /* Download page: settings on the left, a large sticky preview on the right; stacked with the preview first on narrow screens. */
-body { background: linear-gradient(180deg, #eaf1fb 0, var(--bg) 22rem); }
 .u-top { display: flex; gap: 1.5rem; align-items: flex-start; max-width: 80rem; padding-top: 2rem; padding-bottom: 1.25rem; }
-.u-brand { font-weight: 800; letter-spacing: -0.02em; text-decoration: none; padding: 0.35rem 0.7rem; border-radius: 999px; background: var(--accent); color: #fff; white-space: nowrap; margin-top: 0.35rem; }
-.u-top h1 { margin: 0; font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.02em; line-height: 1.2; }
+.u-top h1 { margin: 0; font-family: var(--serif); font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.02em; line-height: 1.2; }
 .u-top p { margin: 0.4rem 0 0; color: var(--muted); max-width: 44rem; }
 
 .u-layout { max-width: 80rem; display: grid; grid-template-columns: 22rem minmax(0, 1fr); gap: 1.5rem; align-items: start; }
@@ -84,3 +82,4 @@ footer { max-width: 80rem; margin-top: 2rem; }
 .u-back { margin-top: 0.5rem; font: inherit; font-weight: 600; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 0.35rem 0.9rem; cursor: pointer; }
 .u-back:hover { border-color: var(--accent); }
 .u-link:focus-visible, .u-back:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.topbar-in { max-width: 80rem; } /* this page is wider than the others */

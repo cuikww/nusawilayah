@@ -6,6 +6,7 @@ import { WilayahPicker } from '@nusawilayah/react';
 import '@nusawilayah/react/style.css';
 import { StrictMode, useEffect, useState, type ChangeEvent } from 'react';
 import { createRoot } from 'react-dom/client';
+import { SiteNav } from './nav.tsx';
 import './site.css';
 
 const wilayah = createWilayah({ baseUrl: import.meta.env.BASE_URL, cache: 'indexeddb' });
@@ -89,17 +90,17 @@ function Urai() {
   const r = rows[selected];
   return (
     <>
-      <header className="hero">
+      <SiteNav page="alamat" />
+      <header className="page-head">
         <h1>Urai Alamat</h1>
         <p className="lead">
           Tempel alamat bebas, satu per baris, atau unggah CSV (kolom pertama). Hasilnya provinsi, kabupaten/kota, kecamatan dan
           kelurahan/desa dengan kode Kemendagri, plus kode pos, jalan dan RT/RW. Semua diproses di browser Anda: alamat tidak dikirim ke
           mana pun.
         </p>
-        <nav aria-label="Tautan" className="links">
-          <a href={import.meta.env.BASE_URL}>nusawilayah</a>
-          <a href="https://www.npmjs.com/package/@nusawilayah/alamat">@nusawilayah/alamat</a>
-        </nav>
+        <p className="note">
+          Untuk developer: <a href="https://www.npmjs.com/package/@nusawilayah/alamat">@nusawilayah/alamat</a> melakukan hal yang sama di kode Anda.
+        </p>
       </header>
       <main>
         <section aria-labelledby="masukan" className="card">

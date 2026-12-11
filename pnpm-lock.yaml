@@ -38,6 +38,9 @@ importers:
       '@nusawilayah/geo':
         specifier: workspace:^
         version: link:../../packages/geo
+      '@nusawilayah/map-react':
+        specifier: workspace:^
+        version: link:../../packages/map-react
       '@nusawilayah/react':
         specifier: workspace:^
         version: link:../../packages/react
